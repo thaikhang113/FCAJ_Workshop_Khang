@@ -1,0 +1,130 @@
+{
+  "candidateName": "Workshop Candidate E2E 2",
+  "jobId": "demo-machso-frontend-intern",
+  "applicationId": "7b69c028785591b1fc2b9fe4d6a906b17b94f46fe8f75816ce9ee89918cfb04d",
+  "candidateId": "c3f248fd-35b4-46fb-b2dd-83a509277144",
+  "fileKey": "d80b5f02-31e2-4a14-a1f1-d1de17f6df35.pdf",
+  "submittedAt": "2026-11-30T07:19:35.370Z",
+  "reviewedAt": "2026-11-30T07:19:37.464Z",
+  "reviewState": "completed",
+  "budgetLimitUsd": 0.1,
+  "state": "Submission, completed review, HR persisted transition and candidate notification observed; original CV download remains unresolved from run 1",
+  "hrStatus": "reviewing",
+  "hrStatusVisibleAt": "2026-11-30 14:30 UTC+07",
+  "candidateConfirmedStatus": "reviewing",
+  "candidateUnreadNotifications": 1,
+  "hrChangedAt": "2026-11-30T07:30:28.527Z",
+  "hrStatusRequestId": "08f844fe-e22f-4e3a-9c2b-97c6a83106b4",
+  "s3": {
+    "lastModified": "2026-11-30T07:19:36Z",
+    "etag": "30f3fd7a63279d33cf9ceffaca83daa7",
+    "crc32": "zzO+/w==",
+    "encryption": "SSE-S3",
+    "contentType": "application/pdf"
+  },
+  "worker": {
+    "stream": "2026/11/30/[$LATEST]6b563f9c56d14a7784a6a0de9cb126ff",
+    "requestId": "d970ef20-5004-4645-9088-79df38bac3c1",
+    "start": "2026-11-30T07:19:36.375Z",
+    "end": "2026-11-30T07:19:37.605Z",
+    "durationMs": 1229.61,
+    "billedDurationMs": 1698,
+    "maxMemoryMB": 118,
+    "initDurationMs": 468.27,
+    "correlation": "time window and DynamoDB item; applicationId absent from successful worker log"
+  },
+  "images": [
+    {
+      "file": "56-run2-candidate-signed-in.jpg",
+      "sha256": "882581cbeedd9888f211abe5b7d6e4135a7188a2e6263152b069b1bbf395f006",
+      "dimensions": [
+        987,
+        712
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "57-run2-pdf-ready.jpg",
+      "sha256": "63aa23669b1e37195e10c48fc68ca4c107dd938d9088a674c423569a68fb965f",
+      "dimensions": [
+        1264,
+        1492
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "58-run2-application-submitted.jpg",
+      "sha256": "fdc2c89537d0dbe73aa5978e4da71930969d24cf1ef37b81d82c7c57fc017e1b",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "59-run2-dynamodb-review.jpg",
+      "sha256": "30a66f70cace9ba8eeaeb91e2275c5ea7047c74175f0821d28437a5861ebee4c",
+      "dimensions": [
+        987,
+        712
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "60-run2-hr-review.jpg",
+      "sha256": "3b6bd3c06d07aff40d57331efb93629fa751346a5ce9a50b4cca2104cddbfcd5",
+      "dimensions": [
+        787,
+        2216
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "61-run2-hr-status-persisted.jpg",
+      "sha256": "54809e00fcf0ffec46d172c590ac8f4be8caa9b9c390ff5cf016c67b556b2a30",
+      "dimensions": [
+        787,
+        2270
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "62-run2-candidate-status-notification.jpg",
+      "sha256": "2610580c1b78d7486905e1b2b2ad4e8c2f50e6a39c0a0cc9ef63b1357365d5fe",
+      "dimensions": [
+        787,
+        806
+      ],
+      "redactionRectangles": 0
+    },
+    {
+      "file": "63-run2-dynamodb-status-history.jpg",
+      "sha256": "aa4fe5e6e54e49f8c467797e7b06f0bc793dcf8055eebf6d5e2cc4bea0612307",
+      "dimensions": [
+        1264,
+        1232
+      ],
+      "redactionRectangles": 1
+    },
+    {
+      "file": "64-run2-s3-object.jpg",
+      "sha256": "e0b2fdd1a161244491fedfb4ac0caa3f0edb08572990c26d484d08cffcb099bc",
+      "dimensions": [
+        1264,
+        2705
+      ],
+      "redactionRectangles": 2
+    },
+    {
+      "file": "65-run2-worker-log.jpg",
+      "sha256": "a7a11e924e9b0aceb416e79670a1da79d4ed66337ff22212390f4ddd6e66339d",
+      "dimensions": [
+        1264,
+        720
+      ],
+      "redactionRectangles": 1
+    }
+  ],
+  "hrScoreObserved": "0/100; four evidence quotes require HR confirmation",
+  "downloadResult": "Run 2 not attempted; run 1 authentication failure remains unresolved"
+}

@@ -1,115 +1,117 @@
 ---
 title: "Proposal"
-date: 2024-01-01
+date: 2026-11-30T00:00:00+07:00
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-In this section, you need to summarize the contents of the workshop that you **plan** to conduct.
-
-# IoT Weather Platform for Lab Research
-## A Unified AWS Serverless Solution for Real-Time Weather Monitoring
+# JD Match CV — A serverless recruitment platform
 
 ### 1. Executive Summary
-The IoT Weather Platform is designed for the ITea Lab team in Ho Chi Minh City to enhance weather data collection and analysis. It supports up to 5 weather stations, with potential scalability to 10-15, utilizing Raspberry Pi edge devices with ESP32 sensors to transmit data via MQTT. The platform leverages AWS Serverless services to deliver real-time monitoring, predictive analytics, and cost efficiency, with access restricted to 5 lab members via Amazon Cognito.
+
+JD Match CV supports public job discovery, candidate CV/application management, and company-scoped recruitment. Its purpose is to keep JDs, document versions, statuses, and communication together for HR review. The running approach uses rubrics/keywords and text evidence requiring human confirmation. No deployed NLP model or unmeasured accuracy is claimed.
 
 ### 2. Problem Statement
-### What’s the Problem?
-Current weather stations require manual data collection, becoming unmanageable with multiple units. There is no centralized system for real-time data or analytics, and third-party platforms are costly and overly complex.
 
-### The Solution
-The platform uses AWS IoT Core to ingest MQTT data, AWS Lambda and API Gateway for processing, Amazon S3 for storage (including a data lake), and AWS Glue Crawlers and ETL jobs to extract, transform, and load data from the S3 data lake to another S3 bucket for analysis. AWS Amplify with Next.js provides the web interface, and Amazon Cognito ensures secure access. Similar to Thingsboard and CoreIoT, users can register new devices and manage connections, though this platform operates on a smaller scale and is designed for private use. Key features include real-time dashboards, trend analysis, and low operational costs.
-
-### Benefits and Return on Investment
-The solution establishes a foundational resource for lab members to develop a larger IoT platform, serving as a study resource, and provides a data foundation for AI enthusiasts for model training or analysis. It reduces manual reporting for each station via a centralized platform, simplifying management and maintenance, and improves data reliability. Monthly costs are $0.66 USD per the AWS Pricing Calculator, with a 12-month total of $7.92 USD. All IoT equipment costs are covered by the existing weather station setup, eliminating additional development expenses. The break-even period of 6-12 months is achieved through significant time savings from reduced manual work.
+CVs and JDs are often fragmented; changing criteria after receiving applications undermines consistency. Inappropriate document sharing exposes private information. Keyword scores cannot establish whether experience claims are truthful. This project addresses workflow, access control, and traceability; recruiters verify claims and make hiring decisions.
 
 ### 3. Solution Architecture
-The platform employs a serverless AWS architecture to manage data from 5 Raspberry Pi-based stations, scalable to 15. Data is ingested via AWS IoT Core, stored in an S3 data lake, and processed by AWS Glue Crawlers and ETL jobs to transform and load it into another S3 bucket for analysis. Lambda and API Gateway handle additional processing, while Amplify with Next.js hosts the dashboard, secured by Cognito. The architecture is detailed below:
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+![JD Match CV — deployed architecture](../images/jd-match-cv/current-architecture-draft.svg)
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+*JD Match CV architecture deployed in Singapore (ap-southeast-1).*
 
-### AWS Services Used
-- **AWS IoT Core**: Ingests MQTT data from 5 stations, scalable to 15.
-- **AWS Lambda**: Processes data and triggers Glue jobs (two functions).
-- **Amazon API Gateway**: Facilitates web app communication.
-- **Amazon S3**: Stores raw data in a data lake and processed outputs (two buckets).
-- **AWS Glue**: Crawlers catalog data, and ETL jobs transform and load it.
-- **AWS Amplify**: Hosts the Next.js web interface.
-- **Amazon Cognito**: Secures access for lab users.
+| Component | Choice and rationale |
+|---|---|
+| AWS Lambda / Function URL | Same-origin API/web, usage-based execution and application authentication; AuthType NONE does not authorize every API request. |
+| Amazon DynamoDB | Account/company/JD/application metadata, on-demand capacity, scope/secondary GSIs and Streams. |
+| Amazon S3 | Private CVs/logos, Block Public Access and SSE-S3; a separate deployment artifact bucket. |
+| AWS IAM | Separate API/worker execution roles scoped to required table/index/prefix operations. |
+| Amazon CloudWatch | Seven-day logs, metrics and three alarms; alarms currently have no notification actions. |
+| Amazon SQS | Failure metadata after stream mapping retries/event age; not the incoming CV queue. |
+| AWS CloudFormation / AWS SAM | Reviewable infrastructure templates, artifacts, and change sets. |
+| AWS Budgets | Account-wide USD 5 monthly alert, not an automatic spending cutoff. |
 
-### Component Design
-- **Edge Devices**: Raspberry Pi collects and filters sensor data, sending it to IoT Core.
-- **Data Ingestion**: AWS IoT Core receives MQTT messages from the edge devices.
-- **Data Storage**: Raw data is stored in an S3 data lake; processed data is stored in another S3 bucket.
-- **Data Processing**: AWS Glue Crawlers catalog the data, and ETL jobs transform it for analysis.
-- **Web Interface**: AWS Amplify hosts a Next.js app for real-time dashboards and analytics.
-- **User Management**: Amazon Cognito manages user access, allowing up to 5 active accounts.
+The browser calls the Function URL. The API checks sessions/company scope and writes S3 documents and DynamoDB metadata. Matching application INSERT events trigger the stream review worker, which reads PDFs and rubric snapshots and conditionally stores results. CloudWatch observes processing; SQS receives unhandled failure metadata. This deployed architecture has no API Gateway, CloudFront, VPC, or NAT Gateway.
 
 ### 4. Technical Implementation
-**Implementation Phases**
-This project has two parts—setting up weather edge stations and building the weather platform—each following 4 phases:
-- Build Theory and Draw Architecture: Research Raspberry Pi setup with ESP32 sensors and design the AWS serverless architecture (1 month pre-internship)
-- Calculate Price and Check Practicality: Use AWS Pricing Calculator to estimate costs and adjust if needed (Month 1).
-- Fix Architecture for Cost or Solution Fit: Tweak the design (e.g., optimize Lambda with Next.js) to stay cost-effective and usable (Month 2).
-- Develop, Test, and Deploy: Code the Raspberry Pi setup, AWS services with CDK/SDK, and Next.js app, then test and release to production (Months 2-3).
 
-**Technical Requirements**
-- Weather Edge Station: Sensors (temperature, humidity, rainfall, wind speed), a microcontroller (ESP32), and a Raspberry Pi as the edge device. Raspberry Pi runs Raspbian, handles Docker for filtering, and sends 1 MB/day per station via MQTT over Wi-Fi.
-- Weather Platform: Practical knowledge of AWS Amplify (hosting Next.js), Lambda (minimal use due to Next.js), AWS Glue (ETL), S3 (two buckets), IoT Core (gateway and rules), and Cognito (5 users). Use AWS CDK/SDK to code interactions (e.g., IoT Core rules to S3). Next.js reduces Lambda workload for the fullstack web app.
+React 19/TypeScript/Vite/CSS frontend; Node.js 22 ESM backend. Local storage is SQLite; the cloud adapter uses DynamoDB/S3. Local/cloud data are not automatically synchronized. ISO 8601 publication dates survive JD edits and display in Asia/Ho_Chi_Minh. CVs are versioned; applications retain JD/rubric snapshots.
+
+**Baseline:** Basic at backup/basic-before-intermediate, commit 46b4cdc. **Current local:** main 2390f68, including R54/R55 profiles/themes. **Current AWS:** W62 application code 5f3bf15, two Node22/x86_64 Lambdas; API 512 MB/30 s, worker 512 MB/60 s. **Target:** approved cloud E2E, cloud document worker and matching V2 remain incomplete. **Future:** OCR/NLP/semantic and CDN after demonstrated need and measurement. These are not implemented outcomes.
 
 ### 5. Timeline & Milestones
-**Project Timeline**
-- Pre-Internship (Month 0): 1 month for planning and old station review.
-- Internship (Months 1-3): 3 months.
-    - Month 1: Study AWS and upgrade hardware.
-    - Month 2: Design and adjust architecture.
-    - Month 3: Implement, test, and launch.
-- Post-Launch: Up to 1 year for research.
+
+| Stage | Period | Content |
+|---|---|---|
+| Program orientation and AWS foundations | Weeks 1–2 | Planned: FCAJ Portal, AWS Console, IAM, S3, Lambda and DynamoDB. |
+| Project scope and application development | Weeks 3–9 | Planned: business requirements, data design and JD Match CV development. |
+| Testing and deployment | 30/11/2026 | Recorded local checks, CI results and an AWS stack update. |
 
 ### 6. Budget Estimation
-You can find the budget estimation on the [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01).  
-Or you can download the [Budget Estimation File](../attachments/budget_estimation.pdf).
 
-### Infrastructure Costs
-- AWS Services:
-    - AWS Lambda: $0.00/month (1,000 requests, 512 MB storage).
-    - S3 Standard: $0.15/month (6 GB, 2,100 requests, 1 GB scanned).
-    - Data Transfer: $0.02/month (1 GB inbound, 1 GB outbound).
-    - AWS Amplify: $0.35/month (256 MB, 500 ms requests).
-    - Amazon API Gateway: $0.01/month (2,000 requests).
-    - AWS Glue ETL Jobs: $0.02/month (2 DPUs).
-    - AWS Glue Crawlers: $0.07/month (1 crawler).
-    - MQTT (IoT Core): $0.08/month (5 devices, 45,000 messages).
+#### MVP Cost Estimate via AWS Pricing Calculator (30/11/2026)
 
-Total: $0.7/month, $8.40/12 months
+| AWS Service | Key Configuration | Estimated Monthly Cost (USD) |
+|---|---|---:|
+| AWS Lambda (API + Review Worker) | Node.js 22, 512 MB, x86_64 | 0.21 |
+| Amazon DynamoDB | On-Demand, main table + 2 GSIs + Streams | 0.42 |
+| Amazon S3 | Standard, 2 private buckets (CV/logo & artifacts) | 0.08 |
+| Amazon CloudWatch | Standard Logs, Metrics & 3 Alarms | 0.77 |
+| Amazon SQS | Stream mapping failure destination queue | 0.00 |
+| Data Transfer | Singapore (`ap-southeast-1`) → Internet (5 GB) | 0.60 |
+| **Total Estimate (On-Demand, before Free Tier)** | **Upfront: 0.00 USD · 12-Month: 24.96 USD** | **2.08** |
 
-- Hardware: $265 one-time (Raspberry Pi 5 and sensors).
+- Public share link: [AWS Pricing Calculator — JD Match CV (Singapore MVP)](https://calculator.aws/#/estimate?id=29d1ac87c73803a97c602642ba601f9f97988ba8) *(full planning assumptions and exported CSV/JSON files are detailed in Section 5.5)*.
+
+#### AWS-Recorded Usage in Cost Explorer
+
+AWS Cost Explorer was queried directly on **30 November 2026** for **29 November–1 December 2026 (exclusive), UTC**, filtered to **ap-southeast-1**. The response currently contains usage for **29 November 2026**, corresponding to 07:00 on 29 November–07:00 on 30 November in Vietnam. AWS marks these results **Estimated**; usage for 30 November has not appeared in this response.
+
+| Service | AWS-recorded usage in Singapore | Unblended cost (USD) |
+|---|---|---:|
+| AWS Lambda | 242 requests; 17.023 GB-s | 0.00 |
+| Amazon DynamoDB | 838 read request units; 719 write request units; 1 Streams request | 0.00 |
+| Amazon S3 | 31 Tier 1 requests; 189 Tier 2 requests | 0.00 |
+| Amazon SQS | 17 requests | 0.00 |
+| Amazon CloudWatch | Recorded alarm usage and log ingestion | 0.00 |
+| AWS CloudFormation | 42 resource operations | 0.00 |
+
+USD 0.00 is the amount currently recorded by AWS, displayed to two decimal places. It is neither a finalized invoice nor the operating cost before benefits. The stack has Project=JDMatchCv, but Cost Explorer returns an unallocated Project group. This table therefore describes account usage in Singapore, without isolating project resources. DynamoDB table/GSI usage and individual S3 buckets are not separated. Values may change as AWS updates billing, applies benefits, or adjusts rounding.
+
+Lambda charges depend on requests and execution time, DynamoDB uses on-demand capacity, and S3 depends on storage and requests. Logs are retained for seven days and artifacts for thirty days; the three alarms and retained data can incur charges while the site is idle. The USD 5 monthly budget is an alert, not a spending cutoff. Infrastructure changes and load tests require estimates for their own workloads.
+
+- [Cost Explorer service and usage-type response](https://github.com/HauTrungThanh/fcj-internship-report/blob/main/docs/verification/2026-11-30-singapore-service-usage-daily.json)
+- [Project tag allocation response](https://github.com/HauTrungThanh/fcj-internship-report/blob/main/docs/verification/2026-11-30-singapore-project-tag-cost.json)
+- [AWS Cost Explorer data updates](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
+- [Cost Explorer GetCostAndUsage API](https://docs.aws.amazon.com/aws-cost-management/latest/APIReference/API_GetCostAndUsage.html)
 
 ### 7. Risk Assessment
-#### Risk Matrix
-- Network Outages: Medium impact, medium probability.
-- Sensor Failures: High impact, low probability.
-- Cost Overruns: Medium impact, low probability.
 
-#### Mitigation Strategies
-- Network: Local storage on Raspberry Pi with Docker.
-- Sensors: Regular checks and spares.
-- Cost: AWS budget alerts and optimization.
-
-#### Contingency Plans
-- Revert to manual methods if AWS fails.
-- Use CloudFormation for cost-related rollbacks.
+| Risk | Mitigation / current limit |
+|---|---|
+| False claims or context-poor keywords | Show evidence and manual review; HR verifies/interviews, no automatic hiring/rejection. |
+| Cross-company access | Backend session/role/ownership and per-CV checks; not all branches accepted on cloud. |
+| Rubric edits after receipt | Lock versions after first submission; snapshots and conditional transactions address races. |
+| Duplicate events, worker failures, stream retention expiry | Idempotency/conditional updates, finite retries, alarms and failure destination; verify source records before replay. |
+| Concurrency quota and lengthy parsing | Last observed account quota was 10; no load test; cloud document parsing remains synchronous in the API. |
+| Request/image/storage costs | Alerts, asset optimization and bounded measurement; no automatic cost ceiling promised. |
+| Data loss or incorrect rollback | No DB resets; separate data backups; code rollback does not restore data. W62 records PITR disabled. |
 
 ### 8. Expected Outcomes
-#### Technical Improvements: 
-Real-time data and analytics replace manual processes.  
-Scalable to 10-15 stations.
-#### Long-term Value
-1-year data foundation for AI research.  
-Reusable for future projects.
+
+A recruitment system with clear guest/candidate/HR workflows, private CVs, consistent criteria and forward-only status. Local lint/types/77 tests/build are recorded; W62 public canary exists, while authenticated cloud/worker E2E remains pending. Remaining outputs include demo/video, Calculator, a personally completed diagram, authentic daily records, and EN/VI documentation. No unmeasured savings, large-load performance, or model accuracy is promised.
+
+### References
+
+- [R55: lint, types, 77 tests, build](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/verification/2026-11-30-r55-check.txt)
+- [W62: AWS rollout and limits](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/AWS_ROLLOUT_2026-11-30.md)
+- [CI main](https://github.com/HauTrungThanh/JD-Match-Cv/actions/runs/46308106292)
+- [Worklog evidence index](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/worklog/EVIDENCE_INDEX.md)
+- [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+- [Lambda pricing](https://aws.amazon.com/lambda/pricing/)
+- [DynamoDB pricing](https://aws.amazon.com/dynamodb/pricing/on-demand/)
+- [S3 pricing](https://aws.amazon.com/s3/pricing/)
+- [CloudWatch pricing](https://aws.amazon.com/cloudwatch/pricing/)
+- [FCAJ standards](https://hcm-rules.awsfcaj.com/project/standard)

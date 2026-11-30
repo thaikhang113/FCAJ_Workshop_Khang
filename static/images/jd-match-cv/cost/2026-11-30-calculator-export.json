@@ -1,0 +1,136 @@
+{
+	"Name": "JD Match CV - Singapore MVP - 2026-11-30",
+	"Total Cost": {
+		"monthly": "2.08",
+		"upfront": "0.00",
+		"12 months": "24.96"
+	},
+	"Metadata": {
+		"Currency": "USD",
+		"Locale": "en_US",
+		"Created On": "11/30/2026",
+		"Legal Disclaimer": "AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.",
+		"Share Url": "https://calculator.aws/#/estimate?id=4b9541ee401cb59065b573b44abc5edb70f4e999"
+	},
+	"Groups": {
+		"Services": [
+			{
+				"Service Name": "AWS Lambda",
+				"Description": "JD Match CV - API - 100000 requests - 200 ms planning assumption",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.19",
+					"upfront": "0.00",
+					"12 months": "2.28"
+				},
+				"Properties": {
+					"Architecture": "x86",
+					"Amount of ephemeral storage allocated": "512 MB",
+					"Invoke Mode": "Buffered",
+					"Number of requests": "100000 per month"
+				}
+			},
+			{
+				"Service Name": "AWS Lambda",
+				"Description": "JD Match CV - review worker - 1000 invocations - 2000 ms planning assumption",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.02",
+					"upfront": "0.00",
+					"12 months": "0.24"
+				},
+				"Properties": {
+					"Architecture": "x86",
+					"Amount of ephemeral storage allocated": "512 MB",
+					"Invoke Mode": "Buffered",
+					"Number of requests": "1000 per month"
+				}
+			},
+			{
+				"Service Name": "DynamoDB on-demand capacity",
+				"Description": "JD Match CV - table plus 2 GSIs - normalized 500000 RRU and 100000 WRU",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.42",
+					"upfront": "0.00",
+					"12 months": "5.04"
+				},
+				"Properties": {
+					"Table class": "Standard",
+					"Average item size (all attributes)": "1 KB",
+					"Data storage size": "1 GB"
+				}
+			},
+			{
+				"Service Name": "S3 Standard",
+				"Description": "JD Match CV - private CV/logo 2 GB plus artifact 0.1 GB",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.08",
+					"upfront": "0.00",
+					"12 months": "0.96"
+				},
+				"Properties": {
+					"S3 Standard storage": "2.1 GB per month",
+					"PUT, COPY, POST, LIST requests to S3 Standard": "5000",
+					"GET, SELECT, and all other requests from S3 Standard": "10000"
+				}
+			},
+			{
+				"Service Name": "Amazon CloudWatch",
+				"Description": "JD Match CV - 3 alarms - 0.5 GB logs - calculator one-month archive upper bound",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.77",
+					"upfront": "0.00",
+					"12 months": "9.23"
+				},
+				"Properties": {
+					"Number of mobile OTEL events and spans or spans per visit": "70",
+					"Mobile sampling rate": "1",
+					"Standard Logs: Data Ingested": "0.5 GB",
+					"Expected Logs Data scanned": "1 GB",
+					"Number of Standard Resolution Alarm Metrics": "3",
+					"GetMetricData: Number of metrics requested": "10000",
+					"Number of other API requests": "1000"
+				}
+			},
+			{
+				"Service Name": "Amazon Simple Queue Service (SQS)",
+				"Description": "JD Match CV - failure destination only - 30 request units below 64 KB",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {
+					"Standard queue requests": "0.00003 million per month"
+				}
+			},
+			{
+				"Service Name": "AWS Data Transfer",
+				"Description": "JD Match CV - Function URL outbound 5 GB - no free allowance deducted",
+				"Region": "Asia Pacific (Singapore)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.60",
+					"upfront": "0.00",
+					"12 months": "7.20"
+				},
+				"Properties": {
+					"DT Inbound: Not selected": "0 TB per month",
+					"DT Outbound: Internet": "5 GB per month",
+					"DT Intra-Region:": "0 TB per month",
+					"Data transfer cost": "0.6"
+				}
+			}
+		]
+	}
+}

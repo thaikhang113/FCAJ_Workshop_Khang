@@ -1,0 +1,427 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "scope": "One fictional application on the existing deployment; no infrastructure mutation",
+  "applicationId": "7b1e26306ffeac86417dc03f24bbbb02b0e1467faf2d5068762318490cec0fb0",
+  "jobId": "demo-machso-frontend-intern",
+  "candidateName": "Workshop Candidate E2E",
+  "fileKey": "cv/a8bd87d0-acf5-49a7-beb7-5fc42353248d.pdf",
+  "fileBytes": 2925,
+  "submittedAt": "2026-11-30T04:32:19.595Z",
+  "reviewedAt": "2026-11-30T04:32:21.891Z",
+  "reviewState": "completed",
+  "criteriaVersion": 1,
+  "hrScoreObserved": "0/100; four evidence quotes require HR confirmation",
+  "hrStatus": "Đang xem xét",
+  "hrStatusChangedAt": "2026-11-30T06:31:08.464Z",
+  "workerRequestId": "de1ee79c-5491-4f67-8bbd-0f2e616e7751",
+  "workerCorrelation": "Time window plus application state; success logs do not contain applicationId",
+  "checksums": {
+    "bytes": 2925,
+    "sha256": "732dfc77ea6611518ab4656a5ae43ef09a47adef197a2dd6c5f00842e3442f39",
+    "md5": "30f3fd7a63279d33cf9ceffaca83daa7",
+    "crc32Base64": "zzO+/w==",
+    "s3ConsoleEtag": "30f3fd7a63279d33cf9ceffaca83daa7",
+    "s3ConsoleChecksumCRC32": "zzO+/w==",
+    "downloadByteComparison": "not_completed",
+    "etagMatchesLocalMD5": true,
+    "crc32MatchesLocal": true
+  },
+  "hrDownload": "FAIL: visible authentication error, HTTP status not captured",
+  "candidateStatusAfterHr": "NOT VERIFIED: candidate session unavailable",
+  "crossAccountAuthorization": "NOT VERIFIED",
+  "failureRecoveryDrill": "NOT RUN",
+  "alarms": "Three OK at capture; No actions",
+  "dynamoDbPitr": "Off",
+  "infrastructureChange": false,
+  "fullE2e": "INCOMPLETE",
+  "images": [
+    {
+      "file": "13-stack-overview.jpg",
+      "sha256": "fe8491f39a7acad4afcf92777a09ee5b0cd4317a263c8b5d92208fe817010ddd",
+      "redactionRectangles": 1,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "14-stack-outputs.jpg",
+      "sha256": "59e89531aa9e1f551ab33a23c2f0444349d14ab0e8d8a46f695f13302559c0ee",
+      "redactionRectangles": 0,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "15-stack-resources.jpg",
+      "sha256": "4d04d9d0547996a758a764c16820ba2fa1a6afe7da8e478172a1a8f5962648a5",
+      "redactionRectangles": 0,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "16-stack-events.jpg",
+      "sha256": "0998c7bbdccc625242f8b7ced716cfa7ae60cf06dcc011357f9c463f6f04b09b",
+      "redactionRectangles": 0,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "17-last-executed-change-set.jpg",
+      "sha256": "297285b44abea0d75c66f57acd4ae5068ac909f53794dca83e048956511bcd20",
+      "redactionRectangles": 1,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "18-dynamodb-settings.jpg",
+      "sha256": "015f3283797e11e4cd19e3e51c76fb4c23fc3cbcb88c17ed33b8453a7f9e2c53",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "19-dynamodb-indexes.jpg",
+      "sha256": "54081dbff99ad272d6836be2cfd461c76e9e3ab990bbf22adc69f62b843d6083",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "20-dynamodb-stream.jpg",
+      "sha256": "97c2ae0aa04f40e96426c27cf7d167cee765edc24ab0ae7ea47ce2c709423a79",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "21-synthetic-application-query.jpg",
+      "sha256": "74971d9c578158473e87864fb411ec466dd135117ca770365ce744875dd69cf5",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "22-s3-filtered-object.jpg",
+      "sha256": "80f2c972c566a0e9601a6765fd709db69081ac5784924756ffcefe1c6d2fafbf",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "23-s3-object-overview.jpg",
+      "sha256": "5f0380db4a1996791edcdcf8159173f3d092ed8a271ddc259c2ec714a33b6837",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "24-s3-object-encryption.jpg",
+      "sha256": "d53307ede220e9deb5da7d2a51b34f4a467f738d9c083df116d4bef0a505539e",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "25-s3-block-public-access.jpg",
+      "sha256": "b2c465b7fdd9e5ef221d56d2e86f451c5b136303b0d8d21255338090f8765c7c",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "26-worker-runtime.jpg",
+      "sha256": "513ae7d0bd461329f24d1620f39b0eea5f77dc8a911a12d8c96c02980d9abc96",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "27-worker-general-configuration.jpg",
+      "sha256": "5b85f0ca65a17e0e7e19a75a60d1948819343a5b48040a7bb86d20644559ca63",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "28-worker-trigger.jpg",
+      "sha256": "a4c5af53eedaa2cff67f1f05cd99dbdfec42008c7c32515fc90e02ae2fc58fda",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "29-worker-retry-destination.jpg",
+      "sha256": "9cab19a88c036467a49601ec30489942a48bb45b5d6c468ea6d76923764567e6",
+      "redactionRectangles": 5,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "30-worker-log-streams.jpg",
+      "sha256": "483fa3c8b0cafca5ae9b5ffbb3b7c44b7fa7f01e6d801429a19dd8f098e22e03",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "31-worker-invocation-log.jpg",
+      "sha256": "d0f76d4ff5fe25465d9b2f389fbe2585fe8e12ced897c46e96361ff9b982fece",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "32-api-runtime.jpg",
+      "sha256": "a191a3f5dc21188f9a2beed6d9657a24bb6fa4c5c8b4c1a8d5ca6a4637a405ec",
+      "redactionRectangles": 3,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "33-api-general-configuration.jpg",
+      "sha256": "0f10dca2e7e77abe1a892c3ed1b7836d5206e6514749ed61f9e6208364887703",
+      "redactionRectangles": 2,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "34-api-function-url.jpg",
+      "sha256": "c22b521170ef95523177b392353da0aa576bf9f13463c3d6a4eb5dbcac18941a",
+      "redactionRectangles": 2,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "35-api-iam-policy.jpg",
+      "sha256": "c879929bf982ad583eb7a824766980aa2eb181c5f505ce1db27ca165f6a3bd5c",
+      "redactionRectangles": 6,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "36-sqs-queue-list.jpg",
+      "sha256": "054e46d0d5b38ecef8cf9298cb24c9870e256f43c95ca3b470a90f22934cc41b",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "37-sqs-configuration.jpg",
+      "sha256": "a04d9254aa7003b6b6992952dc5b814b3bdb07730816b2d2a27244e59353704f",
+      "redactionRectangles": 4,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "38-cloudwatch-error-alarm.jpg",
+      "sha256": "7ae31009409db1f7e321d3adf45d4c3c6e3bb15a7c15d6544a6a56021263b3c4",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "39-cloudwatch-three-alarms.jpg",
+      "sha256": "ca9e350baf3be40c52d239c062df20929f86cbb71ac4e232b849c4d486f3b5e7",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "40-artifact-lifecycle.jpg",
+      "sha256": "9abd68f658b3a7b70a5616b5e19f0badb8f5d418e8b40f6942f7a186427c37d4",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "41-artifact-public-access.jpg",
+      "sha256": "898ae1daa5a306c1a380204fb657fe9ffb996ec4bec175a39065b68d1b0e7e30",
+      "redactionRectangles": 2,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "42-artifact-encryption.jpg",
+      "sha256": "cc4240d9388af6e12370117bb3bc95f04ca583a33f365ca1bf8c77c42d94a599",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "43-synthetic-application-json.jpg",
+      "sha256": "5a912bc39b764b09d79e5e6aa473cfcf05e87ff19d85843af7a731d2c8d90de0",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "44-hr-synthetic-review.jpg",
+      "sha256": "a3eeaee4c7017d14d4982db018bff7f934ad5c082a424674c50a65856643f78d",
+      "redactionRectangles": 0,
+      "dimensions": [
+        1264,
+        1744
+      ]
+    },
+    {
+      "file": "45-hr-under-review.jpg",
+      "sha256": "c4a38c5ace286aad51aaec46d7ff9ddaf3837ea7cffa0718a05ea6b6a1b442cd",
+      "redactionRectangles": 0,
+      "dimensions": [
+        1264,
+        1798
+      ]
+    },
+    {
+      "file": "46-hr-download-auth-error.jpg",
+      "sha256": "04ac443a2dd572ff0dc2d0aae5e751dd07f5a7651e6f995a4dd172d0be976986",
+      "redactionRectangles": 0,
+      "dimensions": [
+        998,
+        720
+      ]
+    },
+    {
+      "file": "47-dynamodb-status-history.jpg",
+      "sha256": "46ab6c1235f8a5489dc5eb1fc4b1f8c581acb8a0491c100b576f579e212243cc",
+      "redactionRectangles": 0,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "48-executed-change-set-details.jpg",
+      "sha256": "79a7fe6d9168c9c9bdb3746c600b17d8f844716ef405842d0c129a1142279479",
+      "redactionRectangles": 1,
+      "dimensions": [
+        466,
+        744
+      ]
+    },
+    {
+      "file": "49-change-set-two-lambdas.jpg",
+      "sha256": "e202918a796d5d2109189eff56275d4220f79856ddfa0a823c4d11b24f321c73",
+      "redactionRectangles": 1,
+      "dimensions": [
+        466,
+        744
+      ]
+    },
+    {
+      "file": "50-stack-list.jpg",
+      "sha256": "a6d732f73d59a37b14e35cb6c6a559b66b6a456867a32c32133b58bda9226753",
+      "redactionRectangles": 0,
+      "dimensions": [
+        466,
+        744
+      ]
+    },
+    {
+      "file": "51-artifact-stack-overview.jpg",
+      "sha256": "fd3fd9f2acc94773372a9d99f8baa1c32fa348600fddcb61cc05df911865c734",
+      "redactionRectangles": 1,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "52-artifact-stack-output.jpg",
+      "sha256": "2f4c34eab6d57660bbfbc96306588a7a7d44d1e8972f993fed42d0475e7c55d9",
+      "redactionRectangles": 0,
+      "dimensions": [
+        481,
+        768
+      ]
+    },
+    {
+      "file": "53-worker-iam-policy.jpg",
+      "sha256": "2e639d5c8fd9c8cb2d6e9bd42592b777407016cc95394665fc60a4e21f1b6f7d",
+      "redactionRectangles": 6,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "54-dynamodb-status-console.jpg",
+      "sha256": "46ab6c1235f8a5489dc5eb1fc4b1f8c581acb8a0491c100b576f579e212243cc",
+      "redactionRectangles": 1,
+      "dimensions": [
+        987,
+        712
+      ]
+    },
+    {
+      "file": "55-worker-policy-statements.jpg",
+      "sha256": "32d52c6d761514185cf838032cd5943f55af1aa13c87dd39f9d823f0ca04a229",
+      "redactionRectangles": 6,
+      "dimensions": [
+        987,
+        712
+      ]
+    }
+  ]
+}
