@@ -1,126 +1,82 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Kickoff FCAJ Buildrathon 2026 (Season 01) – Code the Future with CMC Global”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Launch the 6-month FCAJ Buildrathon 2026 (Season 01) challenge for the Cloud & AI community
+- Share practical enterprise AI Agent design thinking through the talkshow *"The Thinking Behind Building The Bot"*
+- Break down real-world technical test cases with specialists
+- Connect FCAJ interns with engineering experts from CMC Global
 
 ### Speakers
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Huynh Hoang Long** – Host / Representative of AWS Study Group (First Cloud AI Journey)
+- **Technical Experts from CMC Global** – Speakers for *"The Thinking Behind Building The Bot"*
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Practical AI Agent Design Mindset (“The Thinking Behind Building The Bot”)
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **From Chatbot to AI Agent**: Moving from stateless Q&A to context-aware Agents with conversation memory and tool/API execution
+- **Prompt Engineering**: Structuring clear instructions to guide bot behavior and output format
+- **RAG & Knowledge Base**: Connecting the bot to verified internal documents to prevent AI hallucination
 
-#### Transitioning to modern application architecture – Microservices
+#### Bot Deployment Architecture on AWS
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **Serverless Backend**: Combining Amazon API Gateway, AWS Lambda, and databases to scale automatically with user traffic
+- **Amazon Bedrock**: Accessing foundation models securely on AWS without managing GPU infrastructure
+- **Security & Guardrails**: Enforcing strict IAM permissions and output filters to protect enterprise data
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Breaking Down Technical Challenges (AI Agent Mini-Challenge)
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **Problem analysis**: Clarifying inputs, outputs, and edge cases before writing code
+- **Performance & cost optimization**: Choosing the right service and model size for the problem
+- *(Note: The event also included a 1-on-1 HR networking activity with CMC Global, which I did not join as I focused on the technical sessions in the hall)*
 
 ### Key Takeaways
 
 #### Design Mindset
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Problem-first approach**: Understand the business problem and data flow before coding
+- **Data grounding**: Always ground AI responses in verified data sources (Knowledge Base)
 
 #### Technical Architecture
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Serverless for AI/Web Apps**: Leverage S3, API Gateway, Lambda, and DynamoDB to optimize cost
+- **Security first**: Apply IAM Least Privilege to every system component
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **12-week study roadmap**: Master foundational AWS services (IAM, VPC, EC2, S3, Lambda, DynamoDB) on First Cloud Journey
+- **Proposal & Workshop preparation**: Design clear architecture diagrams and data flows before deployment
+- **Cost control**: Estimate operating expenses using the AWS Pricing Calculator
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending the **“Kickoff FCAJ Buildrathon 2026 (Season 01)”** with over 300 builders at the 26th-floor Bitexco office was a great start to my internship:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning from industry speakers
+- Speakers from AWS Study Group and CMC Global shared practical insights on designing production bots.
+- Watching experts break down technical test problems on stage helped me learn how to analyze requirements systematically.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+#### Energetic community atmosphere
+- Connected with fellow interns under the *"Pay It Forward"* spirit.
+- Gained clear direction for studying AWS services and preparing our final project.
 
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- Building a real application or AI Agent requires solid cloud foundations, data grounding, security, and cost planning rather than simple API calls.
+- Always analyze requirements carefully before coding.
 
 #### Some event photos
-*Add your event photos here*  
+* Because the photo was cropped from a 300+ attendee hall group photo, my face appears slightly blurry; I have included the original Facebook event photo link for verification: [Original Event Photo on Facebook](https://www.facebook.com/photo?fbid=3259874814401506&set=pcb.2291343874963905)
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Event 1 check-in photo](/images/event1-checkin.png)
+
+> Overall, the Kickoff event gave me a clear understanding of FCAJ's hands-on approach and strong motivation for my 12-week internship.

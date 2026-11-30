@@ -1,59 +1,27 @@
 ---
 title: "Worklog Tuần 11"
-date: 2024-01-01
+date: 2026-11-30
 weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+*(Ghi chú: Tuần 11 bắt đầu từ ngày **30/11/2026** — thời gian chưa diễn ra xong nên em chỉ ghi nhận kế hoạch dự kiến học tập các dịch vụ được hỗ trợ trên Free Plan tại `ap-southeast-2` và công việc trong tuần).*
 
-### Mục tiêu tuần 11:
+### Mục tiêu dự kiến tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Dự kiến tìm hiểu dịch vụ xác thực người dùng **Amazon Cognito** và bộ nhớ đệm **Amazon ElastiCache (`cache.t3.micro`)** (đều được hỗ trợ trên tài khoản Free Plan tại `ap-southeast-2`).
+* Dự kiến vẽ sơ đồ kiến trúc AWS trên `draw.io` và cùng nhóm triển khai bài **Workshop**.
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc dự kiến triển khai trong tuần này:
+| Thứ | Công việc dự kiến | Ngày dự kiến | Nguồn tài liệu |
+| --- | --- | --- | --- |
+| 2 | - Dự kiến tìm hiểu và thực hành xác thực người dùng (User Pool) với Amazon Cognito tại `ap-southeast-2` | 30/11/2026 | <https://000081.awsfcaj.com/vi/> |
+| 3 | - Dự kiến tìm hiểu bộ nhớ đệm trong bộ nhớ với Amazon ElastiCache (dòng `cache.t3.micro` được Free Plan hỗ trợ) | 01/12/2026 | <https://000061.awsfcaj.com/vi/> |
+| 4 | - Dự kiến xem bài lab tổng hợp xây dựng ứng dụng web có tính sẵn sàng cao | 02/12/2026 | <https://000101.awsfcaj.com/vi/> |
+| 5 | - Dự kiến vẽ sơ đồ kiến trúc AWS cho đề tài Workshop bằng `draw.io` (xuất file `.xml`) | 03/12/2026 | <https://hcm-rules.awsfcaj.com/project/standard> |
+| 6 | - Dự kiến cùng nhóm dựng và cấu hình các dịch vụ AWS tại `ap-southeast-2` cho bài Workshop | 04/12/2026 | <https://cloudjourney.awsfcaj.com/vi/> |
 
+### Kết quả dự kiến tuần 11:
 
-### Kết quả đạt được tuần 11:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Vì thời gian tuần 11 mới bắt đầu từ ngày 30/11/2026 nên em sẽ cập nhật kết quả thực tế sau khi hoàn thành các nội dung dự kiến trên.

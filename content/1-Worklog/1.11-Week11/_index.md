@@ -1,57 +1,27 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
+date: 2026-11-30
 weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+*(Note: Since Week 11 starts on **30/11/2026** and has not concluded yet, this page records my planned study of Free Plan supported services in `ap-southeast-2` and project tasks for the week).*
 
-### Week 11 Objectives:
+### Planned Week 11 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Plan to learn user authentication with **Amazon Cognito** and in-memory caching with **Amazon ElastiCache (`cache.t3.micro`)** (both supported on the Free Plan in `ap-southeast-2`).
+* Plan to draw the AWS Architecture diagram in `draw.io` and deploy our team **Workshop**.
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+### Planned Tasks for This Week:
+| Day | Planned Task | Planned Date | Reference Material |
+| --- | --- | --- | --- |
+| 2 | - Plan to study and practice user authentication (User Pools) with Amazon Cognito in `ap-southeast-2` | 30/11/2026 | <https://000081.awsfcaj.com/> |
+| 3 | - Plan to learn in-memory caching with Amazon ElastiCache (`cache.t3.micro` supported on Free Plan) | 01/12/2026 | <https://000061.awsfcaj.com/> |
+| 4 | - Plan to review the Highly Available Web Application workshop | 02/12/2026 | <https://000101.awsfcaj.com/> |
+| 5 | - Plan to draw our Workshop's AWS Architecture diagram in `draw.io` (exporting `.xml`) | 03/12/2026 | <https://hcm-rules.awsfcaj.com/project/standard> |
+| 6 | - Plan to work with the team to deploy and configure AWS services in `ap-southeast-2` for our Workshop | 04/12/2026 | <https://cloudjourney.awsfcaj.com/> |
 
+### Planned Week 11 Achievements:
 
-### Week 11 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Because Week 11 starts on 30/11/2026, actual outcomes will be updated after completing the planned tasks above.

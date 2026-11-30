@@ -17,13 +17,13 @@ chapter: false
 
 &emsp; **Ngành:** Công nghệ thông tin
 
-&emsp; **Lớp:** AWS082025
+&emsp; **Lớp:** IT2307V
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 19/10/2026 đến ngày 21/12/2026
+&emsp; **Thời gian thực tập:** Từ ngày 21/09/2026 đến ngày 21/12/2026
 
 ![Ảnh đại diện của bạn](/images/avatar.jpeg)  
 

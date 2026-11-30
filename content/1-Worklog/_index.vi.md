@@ -1,40 +1,33 @@
 ---
 title: "Nhật ký công việc"
-date: 2024-01-01
+date: 2026-09-21
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Trong quá trình thực tập **12 tuần** (từ ngày **21/09/2026** đến ngày **21/12/2026**) tại chương trình **First Cloud AI Journey (AWS Việt Nam)**, em sử dụng tài khoản AWS Free Tier (gói **Free Plan** cố định tại khu vực **Asia Pacific - Sydney `ap-southeast-2`**) để học tập các dịch vụ được hỗ trợ trên hệ thống [Hành trình đầu tiên lên Mây](https://cloudjourney.awsfcaj.com/vi/), tham gia các sự kiện tại văn phòng và chuẩn bị đề tài Workshop với nội dung từng tuần như sau:
 
-**Trong trang này** bạn sẽ cần giới thiệu worklog của bạn **như thế nào**? Bạn hoàn thành chương trình trong vòng **bao nhiêu tuần**? Bạn **đã làm gì** trong các tuần đó?
+**Tuần 1:** [Làm quen với FCAJ, tạo tài khoản AWS Free Plan (`ap-southeast-2`), quản lý chi phí và AWS CLI](1.1-week1/)
 
+**Tuần 2:** [Tìm hiểu và thực hành quản lý quyền truy cập với AWS IAM và Resource Tags](1.2-week2/)
 
-Thông thường và cũng là tiêu chuẩn, một worklog được thực hiện trong khoảng 3 tháng (trong suốt thời gian thực tập) với nội dung các tuần như sau:
+**Tuần 3:** [Tìm hiểu kiến thức mạng cơ bản và thiết lập mạng ảo Amazon VPC](1.3-week3/)
 
-**Tuần 1:** [Làm quen với AWS và các dịch vụ cơ bản trong AWS](1.1-week1/)
+**Tuần 4:** [Thực hành máy chủ ảo Amazon EC2 (`t3.micro`), ổ cứng EBS và cấp quyền IAM Role cho EC2](1.4-week4/)
 
-**Tuần 2:** [Làm công việc A...](1.2-week2/)
+**Tuần 5:** [Cài đặt AWS Toolkit for VS Code và tự động mở rộng máy chủ với ALB & EC2 Auto Scaling](1.5-week5/)
 
-**Tuần 3:** [Làm công việc B...](1.3-week3/)
+**Tuần 6:** [Lưu trữ website tĩnh trên Amazon S3, bảo mật S3 và phân phối nội dung với CloudFront](1.6-week6/)
 
-**Tuần 4:** [Làm công việc C...](1.4-week4/)
+**Tuần 7:** [Thực hành cơ sở dữ liệu với Amazon RDS (`db.t3.micro`), Amazon DynamoDB và AWS Backup](1.7-week7/)
 
-**Tuần 5:** [Làm công việc D...](1.5-week5/)
+**Tuần 8:** [Giám sát hệ thống với Amazon CloudWatch, VPC Flow Logs và truy cập EC2 qua Systems Manager](1.8-week8/)
 
-**Tuần 6:** [Làm công việc E...](1.6-week6/)
+**Tuần 9:** [Làm quen với kiến trúc Serverless cơ bản: AWS Lambda, API Gateway, SQS và SNS](1.9-week9/)
 
-**Tuần 7:** [Làm công việc G...](1.7-week7/)
+**Tuần 10:** [Làm quen với Docker, Amazon ECR, Amazon ECS và chuẩn bị Proposal, Blog nhóm](1.10-week10/)
 
-**Tuần 8:** [Làm công việc H...](1.8-week8/)
+**Tuần 11:** [Kế hoạch dự kiến: Tìm hiểu xác thực người dùng với Amazon Cognito, bảo mật cơ bản và dựng bài Workshop](1.11-week11/)
 
-**Tuần 9:** [Làm công việc I...](1.9-week9/)
-
-**Tuần 10:** [Làm công việc L...](1.10-week10/)
-
-**Tuần 11:** [Làm công việc M...](1.11-week11/)
-
-**Tuần 12:** [Làm công việc N...](1.12-week12/)
+**Tuần 12:** [Kế hoạch dự kiến: Tìm hiểu AWS CloudFormation cơ bản, kiểm thử Workshop, dọn dẹp tài nguyên và hoàn thiện báo cáo](1.12-week12/)

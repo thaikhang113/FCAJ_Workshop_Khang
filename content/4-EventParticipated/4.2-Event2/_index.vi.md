@@ -1,125 +1,73 @@
 ---
 title: "Event 2"
-date: 2024-01-01
+date: 2026-10-26
 weight: 1
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “Smart Plushies for Children”
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Phối hợp cùng tổ chức **Operation Smile Vietnam** lắp ráp gấu bông thông minh tặng trẻ em
+- Tích hợp mạch chip cảm biến vào thú nhồi bông để hỗ trợ các em nhỏ tiếp cận và học tập STEM
+- Mang lại hoạt động thực hành gắn kết cộng đồng cho thực tập sinh tại văn phòng AWS
 
-### Danh Sách Diễn Giả
+### Đơn Vị Tổ Chức & Đồng Hành
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **FCAJ Team / AWS Vietnam** - Đơn vị tổ chức tại phòng EC2, Tầng 36, tòa nhà Bitexco
+- **Operation Smile Vietnam** - Tổ chức thiện nguyện đồng hành tiếp nhận và trao tặng gấu bông cho trẻ em
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Cấu tạo của gấu bông thông minh (Smart Plushie)
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- **Thú nhồi bông kết hợp phần cứng**: Bên trong gấu bông được gắn bo mạch vi điều khiển, cảm biến chuyển động/chạm và loa nhỏ
+- **Hỗ trợ phát triển STEM**: Giúp trẻ em vừa chơi vừa tò mò tìm hiểu về phản hồi âm thanh và công nghệ
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Kết nối Laptop và nạp chương trình cho mạch chip
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- **Cấu hình trên máy tính cá nhân**: Kết nối bo mạch với laptop để kiểm tra và nạp chương trình điều khiển âm thanh
+- **Xử lý tín hiệu từ cảm biến**: Lập trình để mạch nhận biết các tác động vật lý khác nhau từ bên ngoài
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Cơ chế phản hồi âm thanh theo từng hành động
 
-#### Domain-Driven Design (DDD)
-
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
-
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Nhận diện chuyển động**: Mỗi thao tác tác động lên gấu bông sẽ kích hoạt một tín hiệu sự kiện khác nhau
+- **Phát âm thanh tương ứng**: Khi ấn, nghiêng hoặc lắc người chú gấu bông thì loa sẽ phát ra những tiếng kêu khác nhau (ví dụ khi **lắc người chú gấu bông thì nó sẽ kêu *"wohhhh"***)
 
 ### Những Gì Học Được
 
-#### Tư Duy Thiết Kế
+#### Nguyên Lý Kỹ Thuật Cơ Bản
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- **Cảm biến & Sự kiện (Event-driven)**: Hiểu cách cảm biến gia tốc/chuyển động bắt thao tác vật lý (như động tác lắc) để gọi hàm phát âm thanh tương ứng
+- **Kiểm thử phần cứng**: Cách kiểm tra kết nối mạch, pin và loa trước khi khâu/lắp hoàn chỉnh vào trong gấu bông
 
-#### Kiến Trúc Kỹ Thuật
+#### Giá Trị Cộng Đồng
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- **Công nghệ phục vụ cộng đồng**: Những mạch điện tử đơn giản khi đặt đúng chỗ có thể tạo ra món đồ chơi học tập STEM rất ý nghĩa cho trẻ em
 
 ### Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- **Tư duy Event-Driven**: Liên hệ trực quan giữa cơ chế *"tác động → mạch phát tiếng kêu"* với cơ chế *"Event Trigger → AWS Lambda xử lý"* trong các bài lab Cloud
+- **Làm việc cẩn thận, tỉ mỉ**: Kiểm tra kỹ từng bước từ lúc nạp chương trình đến lúc chạy thử sản phẩm hoàn chỉnh
 
 ### Trải nghiệm trong event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Tham gia sự kiện **“Smart Plushies for Children”** tại phòng EC2 tầng 36 là một buổi chiều rất vui và ý nghĩa trong kỳ thực tập của em:
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+#### Trực tiếp lắp ráp và thử nghiệm trên gấu bông
+- Tự tay kết nối mạch chip với laptop, lắp vào gấu bông và thử lắc để nghe gấu phát ra tiếng kêu *"wohhhh"* rất thú vị.
+- Hiểu được cách lập trình để gấu bông phản hồi lại bằng nhiều âm thanh khác nhau tùy theo cách trẻ em tương tác.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+#### Hoạt động thiện nguyện cùng Operation Smile Vietnam
+- Cùng các anh chị và các bạn thực tập sinh hoàn thiện những chú gấu bông chỉn chu để gửi tặng các em nhỏ.
 
 #### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+- Hiểu rõ cơ chế kết nối giữa cảm biến phần cứng và chương trình điều khiển âm thanh phục vụ giáo dục STEM.
+- Công nghệ không chỉ là những dòng code trên màn hình mà còn có thể mang lại niềm vui trực tiếp cho cộng đồng.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+![Ảnh check-in tham gia sự kiện Smart Plushies for Children](/images/event2-checkin.jpg)
+
+> Tổng thể, sự kiện vừa giúp em biết thêm về cách làm đồ chơi STEM tích hợp chip cảm biến, vừa mang lại kỷ niệm rất đẹp khi đóng góp một phần nhỏ cho các em nhỏ của Operation Smile Vietnam.

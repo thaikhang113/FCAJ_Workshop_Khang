@@ -1,59 +1,27 @@
 ---
 title: "Worklog Tuần 8"
-date: 2024-01-01
+date: 2026-11-09
 weight: 1
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 8:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Biết cách theo dõi hệ thống, xem log và cài đặt cảnh báo với **Amazon CloudWatch** và **VPC Flow Logs** tại khu vực `ap-southeast-2`.
+* Thực hành quản lý và truy cập máy chủ EC2 từ xa an toàn bằng **AWS Systems Manager (Session Manager)**.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu dịch vụ giám sát Amazon CloudWatch (hạn mức Always Free 10 custom metrics & 1M API requests): <br>&emsp; + CloudWatch Metrics & Logs <br>&emsp; + CloudWatch Dashboards <br>&emsp; + CloudWatch Alarms | 09/11/2026 | 09/11/2026 | <https://000008.awsfcaj.com/vi/> |
+| 3 | - **Thực hành Amazon CloudWatch tại `ap-southeast-2`:** <br>&emsp; + Tạo CloudWatch Dashboard theo dõi thông số CPU và mạng của EC2 <br>&emsp; + Cấu hình CloudWatch Alarm kết hợp Amazon SNS gửi cảnh báo email khi CPU vượt ngưỡng | 10/11/2026 | 10/11/2026 | <https://000008.awsfcaj.com/vi/> |
+| 4 | - Tìm hiểu dịch vụ quản trị hệ thống AWS Systems Manager (SSM) <br> - Tìm hiểu cơ chế kết nối vào EC2 không cần mở cổng SSH hay dùng Bastion Host | 11/11/2026 | 11/11/2026 | <https://000031.awsfcaj.com/vi/> |
+| 5 | - **Thực hành SSM Session Manager:** <br>&emsp; + Gắn IAM Role `AmazonSSMManagedInstanceCore` cho EC2 `t3.micro` <br>&emsp; + Kết nối thẳng vào cửa sổ terminal của EC2 trên trình duyệt qua **Session Manager** | 12/11/2026 | 12/11/2026 | <https://000058.awsfcaj.com/vi/> |
+| 6 | - Tìm hiểu giám sát lưu lượng mạng với VPC Flow Logs <br> - **Thực hành:** Bật VPC Flow Logs đẩy log về CloudWatch Logs để kiểm tra các gói tin `ACCEPT` / `REJECT`, sau đó tắt và dọn dẹp tài nguyên lab | 13/11/2026 | 13/11/2026 | <https://000074.awsfcaj.com/vi/> |
 
 ### Kết quả đạt được tuần 8:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Sử dụng thành công **Amazon CloudWatch** (nằm trong danh mục Always Free trên tài khoản Free Plan) để tạo bảng theo dõi (Dashboard) và thiết lập cảnh báo tự động (Alarms) qua email.
+* Biết cách bật và đọc **VPC Flow Logs** trên CloudWatch Logs để kiểm tra kết nối mạng và gỡ lỗi Security Group / NACL tại `ap-southeast-2`.
+* Hiểu cách vận hành của **AWS Systems Manager** và thực hành kết nối thẳng vào terminal của EC2 trên trình duyệt bằng **SSM Session Manager** mà không cần mở port 22 hay giữ file khóa SSH.

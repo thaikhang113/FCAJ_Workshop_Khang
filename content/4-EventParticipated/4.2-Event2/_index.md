@@ -1,126 +1,73 @@
 ---
 title: "Event 2"
-date: 2024-01-01
+date: 2026-10-26
 weight: 1
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Smart Plushies for Children”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Collaborate with **Operation Smile Vietnam** to assemble smart plushies for children
+- Integrate sensor microchips into plush toys to help children explore and learn STEM concepts
+- Provide a hands-on community activity for interns at the AWS office
 
-### Speakers
+### Organizers & Partners
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **FCAJ Team / AWS Vietnam** – Event host at Room EC2, Level 36, Bitexco Tower
+- **Operation Smile Vietnam** – Partner charity receiving and delivering the smart plushies to children
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Structure of a Smart Plushie
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **Plush toy with embedded hardware**: Equipped inside with a microcontroller board, motion/touch sensors, and a compact speaker
+- **STEM learning support**: Helps children play while exploring interactive audio feedback and basic technology
 
-#### Transitioning to modern application architecture – Microservices
+#### Laptop Connection and Chip Programming
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **Configuration via personal laptop**: Connecting the chip board to a laptop to test and flash audio control logic
+- **Sensor signal handling**: Programming the board to recognize different physical actions from the user
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Interactive Sound Response Mechanism
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **Motion detection**: Each physical interaction on the plushie triggers a distinct event signal
+- **Action-specific audio output**: Pressing, tilting, or shaking the plushie makes the speaker play different sounds (for example, **when you shake the plushie, it cries out *"wohhhh"***)
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Basic Hardware & Event Logic
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Sensors & Event-driven triggers**: Understood how an accelerometer/motion sensor detects physical actions (like shaking) to trigger the corresponding sound function
+- **Hardware testing**: Checking circuit connections, power, and speaker output before installing the module inside the plushie
 
-#### Technical Architecture
+#### Community Value
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Technology for social good**: Simple embedded electronics can turn a plush toy into a meaningful STEM learning gift for children
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Event-Driven mindset**: Connected the *"physical action → chip plays sound"* mechanism to *"Event Trigger → AWS Lambda execution"* in our cloud labs
+- **Attention to detail**: Testing each step carefully from flashing the program to verifying the finished product
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Joining the **“Smart Plushies for Children”** workshop at Room EC2 (Level 36) was a fun and meaningful afternoon during my internship:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Hands-on assembly and testing
+- Connected the chip board to my laptop, installed it inside the plushie, and tested shaking it to hear the *"wohhhh"* sound response.
+- Learned how the plushie is programmed to react with different sounds depending on how a child interacts with it.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+#### Volunteering with Operation Smile Vietnam
+- Worked alongside mentors and fellow interns to complete the smart plushies as gifts for children.
 
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- Understood how hardware sensors and programmed audio triggers work together in STEM educational toys.
+- Saw firsthand how technology can bring joy and learning opportunities to the community.
 
 #### Some event photos
-*Add your event photos here*  
+![Event 2 check-in photo](/images/event2-checkin.jpg)
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+> Overall, the event taught me how sensor-integrated STEM plushies work while giving me a memorable opportunity to contribute to Operation Smile Vietnam.

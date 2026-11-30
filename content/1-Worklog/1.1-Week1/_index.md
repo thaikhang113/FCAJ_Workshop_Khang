@@ -1,57 +1,31 @@
 ---
 title: "Week 1 Worklog"
-date: 2024-01-01
+date: 2026-09-21
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 1 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Connect and get acquainted with members and internship rules at First Cloud AI Journey (FCAJ).
+* Understand basic AWS service groups, create an **AWS Free Tier 2026 (Free Plan)** account in the **Sydney (`ap-southeast-2`)** Region, complete the 5 credit-earning tasks, configure AWS Budgets, and use the AWS CLI.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Get acquainted with FCAJ members <br> - Read and take note of internship rules, working hours, dress code, and Portal attendance | 21/09/2026 | 21/09/2026 | <https://hcm-rules.awsfcaj.com/internship> |
+| 3 | - Learn about Cloud Computing, AWS Infrastructure (Regions, AZs), and service groups: <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database | 22/09/2026 | 22/09/2026 | <https://cloudjourney.awsfcaj.com/1-explore/> |
+| 4 | - Learn how AWS Free Tier 2026 works (Free Plan vs Paid Plan) <br> - **Practice:** <br>&emsp; + Create an AWS Free Plan account (signing in via AWS Builder ID, assigned to `ap-southeast-2` Sydney) <br>&emsp; + Complete the 5 `Explore AWS` activities on Console Home to earn up to $200 in Free Tier credits | 23/09/2026 | 23/09/2026 | <https://000001.awsfcaj.com/> |
+| 5 | - Learn cost management and technical support on AWS <br> - **Practice:** <br>&emsp; + Set up credit-tracking cost alerts with AWS Budgets <br>&emsp; + Learn how to create support cases with AWS Support | 24/09/2026 | 24/09/2026 | <https://000007.awsfcaj.com/> <br> <https://000009.awsfcaj.com/> |
+| 6 | - Explore AWS Management Console & AWS CLI <br> - **Practice:** <br>&emsp; + Install AWS CLI on computer <br>&emsp; + Configure connection to Region `ap-southeast-2` and run basic verification commands | 25/09/2026 | 25/09/2026 | <https://000011.awsfcaj.com/> |
+| 7 | - Attend the **Kickoff FCAJ Buildrathon 2026 (Season 01) – Code the Future with CMC Global** event at the 26th-floor Bitexco AWS office | 26/09/2026 | 26/09/2026 | |
 
 ### Week 1 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Understood Bitexco office regulations and how to register office schedules and check in/check out on the FCAJ Portal.
+* Understood what AWS is, distinguished between Regions and Availability Zones, and mastered the core service groups (Compute, Storage, Networking, Database).
+* Created an **AWS Free Tier 2026 (Free Plan)** account locked to the **Asia Pacific - Sydney (`ap-southeast-2`)** Region and completed the onboarding tasks on Console Home (EC2 `t3.micro`, Bedrock `Nova 2 Lite`, AWS Budgets, Lambda HTTP Function URL, Aurora/RDS) to receive practice credits.
+* Understood the guardrails of the **Free Plan** in `ap-southeast-2`: it allows core services within the single assigned Region (`ap-southeast-2`) and blocks high-risk paid services to prevent unexpected charges.
+* Installed and configured **AWS CLI** targeting the default Region `ap-southeast-2`.
+* Attended the **Kickoff FCAJ Buildrathon 2026 (Season 01)** event on 26/09/2026.

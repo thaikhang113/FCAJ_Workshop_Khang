@@ -20,13 +20,13 @@ chapter: false
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** IT2307V
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 19/10/2026 to 21/12/2026
+&emsp; **Internship Duration:** From 21/09/2026 to 21/12/2026
 
 ![Your profile picture](/images/avatar.jpeg)
 

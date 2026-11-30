@@ -1,57 +1,29 @@
 ---
 title: "Week 5 Worklog"
-date: 2024-01-01
+date: 2026-10-19
 weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 5 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Set up a local development environment connected directly to `ap-southeast-2` using **AWS Toolkit for VS Code**.
+* Understand and configure load balancing with **Application Load Balancer (ALB)** and automatic scaling with **EC2 Auto Scaling** (using `t3.micro`).
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Learn about AWS Toolkit for VS Code (replacing AWS Cloud9, which is discontinued for new AWS accounts) <br> - **Practice:** Install VS Code, the AWS Toolkit extension, and connect to `ap-southeast-2` | 19/10/2026 | 19/10/2026 | <https://000087.awsfcaj.com/> |
+| 3 | - Study High Availability and Elastic Load Balancing (ALB, NLB) <br> - Learn about Target Groups and Health Checks | 20/10/2026 | 20/10/2026 | <https://000006.awsfcaj.com/> |
+| 4 | - Study Amazon EC2 Auto Scaling: <br>&emsp; + Launch Templates (`t3.micro`) <br>&emsp; + Auto Scaling Groups (Min, Max, Desired Capacity) <br>&emsp; + Scaling Policies | 21/10/2026 | 21/10/2026 | <https://000006.awsfcaj.com/> |
+| 5 | - **Practice EC2 Auto Scaling lab in `ap-southeast-2`:** <br>&emsp; + Create a Launch Template (`t3.micro`) with a pre-installed Web Server <br>&emsp; + Configure a Target Group and Application Load Balancer across 2 AZs (`ap-southeast-2a`, `ap-southeast-2b`) <br>&emsp; + Create an Auto Scaling Group attached to the ALB | 22/10/2026 | 22/10/2026 | <https://000006.awsfcaj.com/> <br> <https://000101.awsfcaj.com/> |
+| 6 | - **Practice fault-tolerance testing:** <br>&emsp; + Stop 1 EC2 instance to verify automatic replacement by Auto Scaling <br>&emsp; + Delete the Auto Scaling Group, ALB, and Target Group after the lab to preserve credits | 23/10/2026 | 23/10/2026 | <https://000006.awsfcaj.com/> |
 
 ### Week 5 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Installed and configured **AWS Toolkit for VS Code** to manage AWS resources in `ap-southeast-2` directly from the local IDE.
+* Deployed and integrated an **Application Load Balancer (ALB)** with an **EC2 Auto Scaling Group** (using `t3.micro` supported on the Free Plan):
+  * Distributed web traffic evenly across EC2 instances in multiple Availability Zones in Sydney (`ap-southeast-2a`, `ap-southeast-2b`).
+  * Verified **Health Checks** and automatic instance replacement when an instance fails.
+* Cleaned up all Load Balancers and Auto Scaling Groups immediately after completing the lab.

@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 5"
-date: 2024-01-01
+date: 2026-10-19
 weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+* Thiết lập môi trường phát triển trên máy tính kết nối trực tiếp tới khu vực `ap-southeast-2` bằng **AWS Toolkit for VS Code**.
+* Hiểu và cấu hình được cân bằng tải **Application Load Balancer (ALB)** kết hợp tự động mở rộng với **EC2 Auto Scaling** (sử dụng dòng `t3.micro`).
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu công cụ lập trình tích hợp AWS Toolkit for VS Code (thay thế cho AWS Cloud9 đã ngừng cấp cho tài khoản mới) <br> - **Thực hành:** Cài đặt VS Code, extension AWS Toolkit và kết nối với tài khoản tại Region `ap-southeast-2` | 19/10/2026 | 19/10/2026 | <https://000087.awsfcaj.com/vi/> |
+| 3 | - Tìm hiểu lý thuyết về tính sẵn sàng cao (High Availability) và cân bằng tải Elastic Load Balancing (ALB, NLB) <br> - Tìm hiểu cơ chế Target Group và Health Check | 20/10/2026 | 20/10/2026 | <https://000006.awsfcaj.com/vi/> |
+| 4 | - Tìm hiểu dịch vụ tự động co giãn máy chủ Amazon EC2 Auto Scaling: <br>&emsp; + Launch Template (`t3.micro`) <br>&emsp; + Auto Scaling Group (Min, Max, Desired Capacity) <br>&emsp; + Scaling Policies | 21/10/2026 | 21/10/2026 | <https://000006.awsfcaj.com/vi/> |
+| 5 | - **Thực hành bài lab EC2 Auto Scaling tại `ap-southeast-2`:** <br>&emsp; + Tạo Launch Template (`t3.micro`) cài sẵn Web Server <br>&emsp; + Cấu hình Target Group và Application Load Balancer trải trên 2 AZ (`ap-southeast-2a`, `ap-southeast-2b`) <br>&emsp; + Tạo Auto Scaling Group gắn với ALB | 22/10/2026 | 22/10/2026 | <https://000006.awsfcaj.com/vi/> <br> <https://000101.awsfcaj.com/vi/> |
+| 6 | - **Thực hành kiểm thử khả năng chịu lỗi:** <br>&emsp; + Tắt thử 1 EC2 instance để kiểm tra Auto Scaling Group tự động bật máy mới thay thế <br>&emsp; + Xóa hoàn toàn Auto Scaling Group, ALB và Target Group sau khi hoàn thành lab để bảo toàn credit | 23/10/2026 | 23/10/2026 | <https://000006.awsfcaj.com/vi/> |
 
 ### Kết quả đạt được tuần 5:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Cài đặt và sử dụng thành công **AWS Toolkit for VS Code** để quản lý tài nguyên tại khu vực `ap-southeast-2` trực tiếp từ trình soạn thảo code trên máy tính.
+* Triển khai và kết nối thành công **Application Load Balancer (ALB)** với **EC2 Auto Scaling Group** (dùng dòng máy `t3.micro` được Free Plan hỗ trợ):
+  * Phân phối lưu lượng truy cập web đồng đều qua các máy chủ EC2 ở nhiều Availability Zone thuộc Region Sydney (`ap-southeast-2a`, `ap-southeast-2b`).
+  * Kiểm chứng được cơ chế **Health Check** và khả năng tự phục hồi khi có máy chủ gặp sự cố.
+* Thực hiện dọn dẹp đầy đủ Load Balancer và Auto Scaling Group ngay sau buổi lab.

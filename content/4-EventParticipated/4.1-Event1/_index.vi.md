@@ -1,125 +1,82 @@
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “Kickoff FCAJ Buildrathon 2026 (Season 01) – Code the Future with CMC Global”
 
 ### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Khởi động hành trình FCAJ Buildrathon 2026 (Season 01) kéo dài 6 tháng cho cộng đồng Cloud & AI
+- Chia sẻ tư duy thiết kế và xây dựng AI Agent thực chiến trong doanh nghiệp qua Talkshow *"The Thinking Behind Building The Bot"*
+- Phân tích, giải mã các bài test kỹ thuật thực tế cùng chuyên gia
+- Kết nối cộng đồng sinh viên thực tập FCAJ với các chuyên gia từ CMC Global
 
 ### Danh Sách Diễn Giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Huỳnh Hoàng Long** - Host / Đại diện cộng đồng AWS Study Group (First Cloud AI Journey)
+- **Các chuyên gia kỹ thuật từ CMC Global** - Diễn giả Talkshow *"The Thinking Behind Building The Bot"*
 
 ### Nội Dung Nổi Bật
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Tư duy xây dựng AI Agent thực chiến (“The Thinking Behind Building The Bot”)
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- **Từ Chatbot sang AI Agent**: Chuyển từ hỏi – đáp đơn lẻ (stateless) sang Agent có khả năng giữ ngữ cảnh (Memory) và gọi API thực thi tác vụ
+- **Prompt Engineering**: Cấu trúc câu lệnh rõ ràng để định hướng hành vi và đầu ra của Bot
+- **RAG & Knowledge Base**: Kết nối Bot với kho tài liệu nội bộ để trả lời chính xác, tránh lỗi AI tự suy diễn (Hallucination)
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Kiến trúc triển khai Bot trên AWS
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- **Serverless Backend**: Kết hợp Amazon API Gateway, AWS Lambda và cơ sở dữ liệu để tự động co giãn theo lượng người dùng
+- **Amazon Bedrock**: Tích hợp các mô hình ngôn ngữ lớn (LLM) trên AWS an toàn, không cần tự quản lý hạ tầng GPU
+- **Security & Guardrails**: Phân quyền IAM chặt chẽ và kiểm soát nội dung đầu ra để bảo vệ dữ liệu doanh nghiệp
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Giải mã thử thách kỹ thuật (AI Agent Mini-Challenge)
 
-#### Domain-Driven Design (DDD)
-
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
-
-#### Event-Driven Architecture
-
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Phân tích đề bài**: Làm rõ yêu cầu đầu vào, đầu ra và các trường hợp lỗi (edge cases) trước khi viết code
+- **Tối ưu hiệu năng & chi phí**: Lựa chọn dịch vụ và mô hình phù hợp với bài toán thực tế
+- *(Lưu ý: Trong sự kiện có phần kết nối 1-1 với HR CMC Global nhưng em không tham gia phần HR mà chỉ tập trung theo dõi nội dung chuyên môn tại hội trường)*
 
 ### Những Gì Học Được
 
 #### Tư Duy Thiết Kế
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+- **Problem-first approach**: Hiểu rõ bài toán nghiệp vụ và luồng dữ liệu trước khi bắt tay vào code
+- **Kiểm soát dữ liệu**: Luôn dùng dữ liệu xác thực (Knowledge Base) làm căn cứ cho hệ thống trả lời
 
 #### Kiến Trúc Kỹ Thuật
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- **Kết hợp Serverless cho AI/Web App**: Tận dụng S3, API Gateway, Lambda và DynamoDB để tối ưu chi phí
+- **Bảo mật từ đầu**: Áp dụng IAM Least Privilege cho từng thành phần trong hệ thống
 
 ### Ứng Dụng Vào Công Việc
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+- **Lộ trình học 12 tuần**: Học chắc các dịch vụ nền tảng (IAM, VPC, EC2, S3, Lambda, DynamoDB) trên First Cloud Journey
+- **Chuẩn bị Proposal & Workshop**: Vẽ sơ đồ kiến trúc và xác định luồng dữ liệu rõ ràng trước khi triển khai
+- **Kiểm soát chi phí**: Ước tính chi phí vận hành bằng AWS Pricing Calculator
 
 ### Trải nghiệm trong event
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Tham gia buổi **“Kickoff FCAJ Buildrathon 2026 (Season 01)”** cùng hơn 300 builders tại văn phòng AWS tầng 26 Bitexco là trải nghiệm mở đầu kỳ thực tập rất bổ ích:
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+#### Học hỏi từ các diễn giả doanh nghiệp
+- Các anh chị diễn giả từ AWS Study Group và CMC Global chia sẻ góc nhìn rất thực tế về cách thiết kế một con Bot hoàn chỉnh.
+- Qua phần phân tích bài test kỹ thuật trên sân khấu, em hiểu thêm cách tiếp cận và gỡ lỗi hệ thống bài bản.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+#### Không khí học tập sôi nổi của cộng đồng
+- Được giao lưu, làm quen với các bạn thực tập sinh cùng kỳ theo tinh thần *"Pay It Forward"*.
+- Có thêm định hướng rõ ràng cho việc học các dịch vụ AWS và làm đề tài cuối khóa.
 
 #### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+- Thiết kế một ứng dụng hay AI Agent thực tế cần chú trọng vào kiến trúc nền tảng, dữ liệu, bảo mật và chi phí chứ không chỉ gọi API đơn thuần.
+- Luôn phân tích kỹ yêu cầu bài toán trước khi triển khai kỹ thuật.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+* Do ảnh chụp tập thể hơn 300 người tại hội trường nên ảnh cắt cận mặt em hơi mờ, em xin đính kèm thêm link ảnh gốc trên Facebook của sự kiện: [Link ảnh gốc sự kiện trên Facebook](https://www.facebook.com/photo?fbid=3259874814401506&set=pcb.2291343874963905)
+
+![Ảnh tham gia sự kiện Kickoff FCAJ Buildrathon 2026](/images/event1-checkin.png)
+
+> Tổng thể, sự kiện Kickoff đã giúp em hiểu rõ định hướng thực hành thực tế của chương trình FCAJ và tiếp thêm nhiều động lực cho 12 tuần thực tập.

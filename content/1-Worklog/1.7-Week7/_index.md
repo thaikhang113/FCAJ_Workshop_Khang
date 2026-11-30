@@ -1,57 +1,28 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
+date: 2026-11-02
 weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 7 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Understand and practice relational databases with **Amazon RDS** (using **`db.t3.micro`** supported on the Free Plan) and NoSQL databases with **Amazon DynamoDB** in `ap-southeast-2`.
+* Learn how to configure automated data backups with **AWS Backup**.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Learn about Amazon RDS relational databases: <br>&emsp; + DB Instances (`db.t3.micro`) & DB Engines (MySQL, PostgreSQL, Aurora) <br>&emsp; + Multi-AZ & Read Replicas | 02/11/2026 | 02/11/2026 | <https://000005.awsfcaj.com/> |
+| 3 | - **Practice Amazon RDS in `ap-southeast-2`:** <br>&emsp; + Create a DB Subnet Group and launch RDS (`db.t3.micro`) in a Private Subnet <br>&emsp; + Configure Security Groups to allow only EC2 to connect to RDS (never opening `0.0.0.0/0`) | 03/11/2026 | 03/11/2026 | <https://000005.awsfcaj.com/> |
+| 4 | - Learn about Amazon DynamoDB NoSQL databases (Always Free service): <br>&emsp; + Tables, Items, Attributes <br>&emsp; + Partition Keys & Sort Keys <br>&emsp; + On-Demand vs Provisioned Capacity (25 GB + 25 RCU/WCU free) | 04/11/2026 | 04/11/2026 | <https://000060.awsfcaj.com/> |
+| 5 | - **Practice Amazon DynamoDB:** <br>&emsp; + Create a DynamoDB table in the Console in `ap-southeast-2` <br>&emsp; + Insert, update, delete, and query items (`Query`, `Scan`) via Console & AWS CLI | 05/11/2026 | 05/11/2026 | <https://000060.awsfcaj.com/> |
+| 6 | - Learn centralized backup management with AWS Backup <br> - **Practice:** <br>&emsp; + Create a Backup Vault and scheduled Backup Plan <br>&emsp; + Delete the test RDS Instance after practice (unchecking *Create final snapshot* to avoid hidden storage costs) | 06/11/2026 | 06/11/2026 | <https://000013.awsfcaj.com/> |
 
 ### Week 7 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Distinguished use cases between relational databases (**Amazon RDS**) and non-relational databases (**Amazon DynamoDB**).
+* Launched and connected from an application EC2 server to **Amazon RDS (`db.t3.micro`)** in a Private Subnet in `ap-southeast-2`; remembered to uncheck *Create final snapshot* when deleting lab databases to avoid draining storage credits.
+* Designed **Amazon DynamoDB** tables (within the 25 GB Always Free allowance) with primary keys (Partition Key, Sort Key) and performed CRUD and query operations.
+* Configured **AWS Backup** to schedule automated backups across storage and database services.
