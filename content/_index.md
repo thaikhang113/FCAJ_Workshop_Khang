@@ -20,7 +20,7 @@ chapter: false
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** IT2307V
+&emsp; **Class:** FCAJ - UMT - Season 1
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
