@@ -6,57 +6,58 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-During my internship, I participated in 5 events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+During my internship, I participated in 6 events at the AWS Vietnam office in Ho Chi Minh City. Each event provided practical insights into Cloud, AI, and security, as well as great opportunities to connect with speakers and fellow FCAJ interns.
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** Kickoff FCAJ Buildrathon 2026 (Season 01) – Code the Future with CMC Global  
+### [Event 1](4.1-Event1/)
+&emsp;**Event Name:** Kickoff FCAJ Buildrathon 2026 (Season 01) – Code the Future with CMC Global
 
-&emsp;**Date & Time:** 09:00, September 26, 2026  
+&emsp;**Time:** 09:00 – 12:00, Saturday, 26/09/2026
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu St., Saigon Ward, Ho Chi Minh City
 
-&emsp;**Role:** Attendee  
+&emsp;**Role:** Attendee
 
----
+### [Event 2](4.2-Event2/)
+&emsp;**Event Name:** AWS Cloud and AI Day Hanoi 2026 (Livestream Watch Party at AWS HCMC Office)
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** Smart Plushies for Children (Operation Smile Vietnam)  
+&emsp;**Time:** 09:00 – 12:00, Tuesday, 29/09/2026
 
-&emsp;**Date & Time:** 13:30, October 26, 2026  
+&emsp;**Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu St., Saigon Ward, Ho Chi Minh City
 
-&emsp;**Location:** Room EC2, 36th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Role:** Attendee
 
-&emsp;**Role:** Attendee  
+### [Event 3](4.3-Event3/)
+&emsp;**Event Name:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam
 
----
+&emsp;**Time:** 08:30 – 10:30, Friday, 02/10/2026
 
-### [Event 3](4.3-Event3/)  
-&emsp;**Event Name:** AWS Cloud and AI Day Hanoi 2026 (Livestream at AWS HCMC Office)  
+&emsp;**Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu St., Saigon Ward, Ho Chi Minh City
 
-&emsp;**Date & Time:** 09:00, September 29, 2026  
+&emsp;**Role:** Attendee
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+### [Event 4](4.4-Event4/)
+&emsp;**Event Name:** First Cloud AI Journey Meetup (24/10/2026)
 
-&emsp;**Role:** Attendee  
+&emsp;**Time:** 09:00 – 12:00, Saturday, 24/10/2026
 
----
+&emsp;**Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu St., Saigon Ward, Ho Chi Minh City
 
-### [Event 4](4.4-Event4/)  
-&emsp;**Event Name:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam  
+&emsp;**Role:** Attendee
 
-&emsp;**Date & Time:** 08:30, October 2, 2026  
+### [Event 5](4.5-Event5/)
+&emsp;**Event Name:** Smart Plushies for Children (Operation Smile Vietnam)
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Time:** 13:30 – 16:30, Monday, 26/10/2026
 
-&emsp;**Role:** Attendee  
+&emsp;**Location:** EC2 Room, Floor 36, Bitexco Financial Tower, 02 Hai Trieu St., Saigon Ward, Ho Chi Minh City
 
----
+&emsp;**Role:** Attendee
 
-### [Event 5](4.5-Event5/)  
-&emsp;**Event Name:** AWS Student Community Day Vietnam 2026  
+### [Event 6](4.6-Event6/)
+&emsp;**Event Name:** AWS Student Community Day Vietnam 2026
 
-&emsp;**Date & Time:** 09:00, November 21, 2026  
+&emsp;**Time:** 09:00 – 12:00, Saturday, 21/11/2026
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Location:** Floor 26, Bitexco Financial Tower, 02 Hai Trieu St., Saigon Ward, Ho Chi Minh City
 
-&emsp;**Role:** Attendee  
+&emsp;**Role:** Attendee

@@ -1,85 +1,37 @@
 ---
-title: "Event 4"
-date: 2026-10-02
-weight: 1
+title: "Sự kiện 4"
+date: 2026-10-24
+weight: 4
 chapter: false
 pre: " <b> 4.4. </b> "
 ---
 
-# Bài thu hoạch “Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam”
+## Thông tin sự kiện
 
-### Mục Đích Của Sự Kiện
+| Nội dung | Thông tin |
+| --- | --- |
+| Tên sự kiện | Meetup First Cloud AI Journey (24/10/2026) |
+| Thời gian | 09:00 – 12:00, Thứ Bảy ngày 24/10/2026 |
+| Địa điểm / Hình thức | Tầng 26, tòa nhà Bitexco Financial Tower, số 02 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh (Trực tiếp) |
+| Đơn vị tổ chức | Cộng đồng AWS Study Group / First Cloud AI Journey (FCAJ) |
+| Vai trò tham gia | Người tham dự |
 
-- Giao lưu trực tiếp cùng CTO của Amazon về tương lai của Cloud & AI tại Việt Nam
-- Chia sẻ văn hóa kỹ thuật và kinh nghiệm xây dựng hệ thống quy mô toàn cầu tại Amazon
-- Định hướng kỹ năng cần thiết cho sinh viên và kỹ sư trẻ trong thời đại AI
-- Kết nối cộng đồng sinh viên, builders của FCAJ với chuyên gia công nghệ thế giới
+## Nội dung và hoạt động
 
-### Danh Sách Diễn Giả
+- **Session 1 – Hear, Think, Speak: Building a Vietnamese voice-AI contact center on AWS** *(Anh Kiệt Trần – Revve AI)*: Trình bày kiến trúc Voice AI tối ưu độ trễ xuống khoảng 1.8s cùng phần live demo AI gọi điện phỏng vấn sơ tuyển vị trí Cloud Engineer bằng tiếng Việt.
+- **Session 2 – AWS Resource Access Manager** *(Anh Long Huỳnh – Styl Solution)*: Chia sẻ cách chia sẻ tài nguyên an toàn giữa nhiều tài khoản trong AWS Organization, kết hợp IAM Policy với SCP để giới hạn trần quyền hạn.
+- **Session 3 – AWS Pentest with AWS Continuum / Security Agent** *(Anh Thịnh Nguyễn – Styl Solution)*: Giới thiệu giải pháp rà soát hạ tầng sớm bằng cách review code Terraform trên GitLab/GitHub PR và cho Security Agent tự động pentest trên môi trường SIT/UAT trước khi deploy.
+- **Session 4 – Amazon Bedrock AgentCore** *(Anh Xuân An – Leader AWS Student Builder Group HCMUTE)*: Giới thiệu cách đưa AI Agent lên production với Agent Runtime (chạy MicroVM trên EC2 Spot tối ưu chi phí) và hệ thống Memory (Short-term đồng bộ, Long-term bất đồng bộ).
+- **Session 5 – Kiro Crew** *(Anh Khoa Kiều – Tech Lead ACB & Anh Nghi Danh – AWS Community Builder)*: Chia sẻ cách vận hành AI Agent chạy 24/7 hỗ trợ review code và kiểm tra hệ thống, tạo Artifacts, quản trị Context Window (Auto Compact 70–90%, Break down context) và thiết lập Guardrails tránh xóa hạ tầng hoặc lộ secret/credential.
 
-- **Dr. Werner Vogels** - Vice President & Chief Technology Officer (CTO), Amazon.com
-- **Huỳnh Hoàng Long & Moderators** - Đại diện cộng đồng AWS Study Group / First Cloud AI Journey (FCAJ)
+## Kiến thức và bài học
 
-### Nội Dung Nổi Bật
+- **Xử lý âm thanh & Voice AI (Session 1):** Tiếp cận cách thiết kế luồng xử lý giọng nói giảm độ trễ trên AWS; nội dung này có liên quan trực tiếp đến dự án riêng của em cũng làm về xử lý âm thanh.
+- **Phân quyền đa tài khoản IAM / RAM (Session 2):** Phần này đi sâu vào quản trị IAM và AWS Organization ở quy mô doanh nghiệp nên ở buổi meetup em chưa tiếp thu được nhiều, cần củng cố kỹ nền tảng IAM trước.
+- **Hệ thống kiểm thử bảo mật (Session 3):** Biết thêm về cách vận hành hệ thống Security tự động, rà soát hạ tầng ngay từ bước tạo PR và chạy pentest trước khi đưa lên môi trường thật.
+- **Làm quen với Amazon Bedrock (Session 4):** Nhờ phiên chia sẻ này mà em biết đến Amazon Bedrock cùng cách tổ chức Runtime và bộ nhớ (Memory) cho AI Agent.
+- **Cách ứng dụng AI mới (Session 5):** Biết thêm một cách sử dụng AI rất hay và thực tế thông qua Kiro Crew, đặc biệt là tư duy kiểm soát Context Window, dọn dẹp Memory và đặt Guardrails bảo vệ hạ tầng.
 
-#### Văn hóa kỹ thuật và tổ chức nhóm tại Amazon
+## Hình ảnh tham gia
 
-- **Two-pizza team**: Giữ quy mô nhóm nhỏ (10–12 người) để giao tiếp nhanh và tự chủ
-- **You build it, you run it**: Nhóm phát triển tự chịu trách nhiệm từ khâu thiết kế, viết code đến vận hành thực tế
-- **Design for failure**: Luôn thiết kế hệ thống sẵn sàng chịu lỗi và tự phục hồi
-
-#### Sự dịch chuyển vai trò kỹ sư trong thời đại AI (Polymath / Renaissance Developer)
-
-- **AI coding assistants**: Công cụ AI giúp tăng tốc độ viết code và tự động hóa tác vụ lặp lại
-- **Systems Thinking**: Kỹ sư cần hiểu bức tranh tổng thể của hệ thống thay vì chỉ bó hẹp ở một khâu viết code
-- **Tối ưu chi phí (The Frugal Architect)**: Thiết kế kiến trúc gắn liền với hiệu quả chi phí vận hành
-
-#### Automated Reasoning, Bảo mật và Kiểm chứng hệ thống
-
-- **Automated Reasoning**: Ứng dụng kiểm chứng tự động để đảm bảo code và cấu hình an toàn
-- **Security by design**: Đưa bảo mật và bảo vệ dữ liệu người dùng vào ngay từ bước thiết kế kiến trúc
-
-#### Tiềm năng Cloud & AI tại Việt Nam
-
-- **Cộng đồng builders trẻ**: Lợi thế về tinh thần học hỏi nhanh và sự hỗ trợ từ cộng đồng AWS Study Group
-- **Ứng dụng thực tế**: Tận dụng hạ tầng AWS và AI để giải quyết bài toán thực tế tại địa phương
-
-### Những Gì Học Được
-
-#### Tư Duy Hệ Thống (Systems Thinking)
-
-- **Hiểu bản chất hệ thống**: Dù dùng AI hỗ trợ vẫn phải nắm rõ kiến trúc, luồng dữ liệu và bảo mật bên dưới
-- **Mở rộng kỹ năng**: Kết hợp kiến thức lập trình với hạ tầng Cloud, Database và vận hành
-- **Cost & Reliability**: Luôn cân đối giữa chi phí và độ tin cậy của hệ thống
-
-#### Làm Việc Nhóm & Thực Hành
-
-- **Chia nhỏ công việc**: Phối hợp nhóm gọn gàng, phân chia rõ trách nhiệm từng thành viên
-- **Kiểm chứng kỹ trước khi triển khai**: Kiểm tra phân quyền IAM và bảo mật mạng VPC cẩn thận
-
-### Ứng Dụng Vào Công Việc
-
-- **Học chắc nền tảng AWS**: Nắm vững IAM, VPC, EC2, S3, Database trong lộ trình 12 tuần tại FCAJ
-- **Phối hợp nhóm làm Workshop**: Áp dụng cách chia việc rõ ràng và cùng kiểm tra chéo kiến trúc của nhóm
-- **Kiểm soát bảo mật & chi phí**: Phân quyền Least Privilege và dự toán chi phí bằng AWS Pricing Calculator
-
-### Trải nghiệm trong event
-
-Tham gia buổi **“Fireside Chat with Dr. Werner”** trực tiếp tại văn phòng AWS tầng 26 Bitexco là trải nghiệm rất đáng nhớ trong kỳ thực tập của em:
-
-#### Lắng nghe trực tiếp CTO của Amazon
-- Được nghe Tiến sĩ Werner Vogels chia sẻ trực tiếp về văn hóa *Two-pizza team* và tư duy hệ thống trong thời đại AI.
-- Hiểu rõ hơn những kỹ năng mà một sinh viên công nghệ cần chuẩn bị khi ra trường.
-
-#### Giao lưu và kết nối cộng đồng
-- Theo dõi phần hỏi đáp (Q&A) trực tiếp giữa các bạn sinh viên, kỹ sư với diễn giả.
-- Giao lưu và chụp ảnh lưu niệm tại khu vực logo AWS trong văn phòng Bitexco.
-
-#### Bài học rút ra
-- Công cụ AI giúp làm việc nhanh hơn, nhưng tư duy hệ thống (*Systems Thinking*) và nền tảng Cloud mới là yếu tố cốt lõi của người kỹ sư.
-- Làm việc nhóm hiệu quả và thiết kế hệ thống an toàn, tối ưu chi phí ngay từ đầu.
-
-#### Một số hình ảnh khi tham gia sự kiện
-![Ảnh check-in tham gia sự kiện Fireside Chat with Dr. Werner](/images/event4-checkin.jpg)
-
-> Tổng thể, buổi trò chuyện giúp em định hình rõ hơn cách học Cloud & AI bài bản và tiếp thêm nhiều động lực trong kỳ thực tập tại FCAJ.
+![Ảnh check-in tham gia Meetup First Cloud AI Journey ngày 24/10/2026](/images/event6-checkin.jpg)

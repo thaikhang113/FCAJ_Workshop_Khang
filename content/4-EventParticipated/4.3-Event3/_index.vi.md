@@ -1,74 +1,33 @@
 ---
-title: "Event 3"
-date: 2026-09-29
-weight: 1
+title: "Sự kiện 3"
+date: 2026-10-02
+weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# Bài thu hoạch “AWS Cloud and AI Day Hanoi 2026”
+## Thông tin sự kiện
 
-### Mục Đích Của Sự Kiện
+| Nội dung | Thông tin |
+| --- | --- |
+| Tên sự kiện | Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam |
+| Thời gian | 08:30 – 10:30, Thứ Sáu ngày 02/10/2026 |
+| Địa điểm / Hình thức | Tầng 26, tòa nhà Bitexco Financial Tower, TP. Hồ Chí Minh (Trực tiếp) |
+| Đơn vị tổ chức | Amazon Web Services (AWS Vietnam) & First Cloud AI Journey (FCAJ) |
+| Vai trò tham gia | Người tham dự |
 
-- Giới thiệu các xu hướng mới nhất của AWS về Agentic AI, phân tích dữ liệu, di chuyển lên đám mây và phát triển ứng dụng hiện đại
-- Chia sẻ kinh nghiệm chuyển đổi số và kiến trúc hệ thống quy mô lớn từ CTO Amazon và các doanh nghiệp hàng đầu Việt Nam
-- Tạo điều kiện cho thực tập sinh tại TP.HCM theo dõi trực tiếp qua sóng Livestream tại văn phòng AWS tầng 26 Bitexco
+## Nội dung và hoạt động
 
-### Danh Sách Diễn Giả
+- Tham dự trực tiếp buổi trò chuyện cùng Tiến sĩ Werner Vogels (VP & CTO Amazon.com) do cộng đồng AWS Study Group / FCAJ điều phối tại văn phòng AWS TP.HCM.
+- Lắng nghe chia sẻ về văn hóa kỹ thuật tại Amazon (*Two-pizza team*, *You build it, you run it*, *Design for failure*) và tương lai của Cloud & AI tại Việt Nam.
+- Theo dõi phiên hỏi đáp (Q&A) trực tiếp giữa sinh viên, kỹ sư trẻ với diễn giả về vai trò của lập trình viên trong kỷ nguyên AI và kiểm chứng bảo mật tự động (*Automated Reasoning*).
 
-- **Dr. Werner Vogels** - Vice President & CTO, Amazon.com
-- **Eric Yeo** - Country General Manager (Vietnam, Malaysia, Indochina), AWS
-- **Dr. Jens Lottner** - CEO, Techcombank
-- **Mai Lê** - Director of Product Management, Katalon
+## Kiến thức và bài học
 
-### Nội Dung Nổi Bật
+- Dù công cụ AI giúp tăng tốc viết code, người kỹ sư vẫn cần nắm vững tư duy hệ thống (*Systems Thinking*), hiểu rõ kiến trúc, luồng dữ liệu và bảo mật bên dưới.
+- Học được cách tổ chức nhóm gọn nhẹ (*Two-pizza team*) để giao tiếp nhanh, phân chia trách nhiệm rõ ràng và cùng chịu trách nhiệm khi triển khai thực tế.
+- Ghi nhớ nguyên tắc thiết kế gắn liền với bảo mật (*Security by design*) và tối ưu chi phí vận hành ngay từ đầu.
 
-#### Keynote: Giải quyết các bài toán quy mô lớn (“What does it take to solve problems everyone says are impossible?”)
+## Hình ảnh tham gia
 
-- **Kiến trúc chịu lỗi**: Thiết kế hệ thống phân tán luôn sẵn sàng trước các sự cố hạ tầng
-- **Đổi mới từ các giới hạn**: Tận dụng các ràng buộc kỹ thuật và chi phí để tối ưu kiến trúc
-- **Chiến lược AI-first tại doanh nghiệp**: Case study thực tế từ Techcombank và Katalon khi chuẩn hóa dữ liệu trên AWS
-
-#### Đưa Agentic AI từ bản chạy thử lên thực tế (“From Demo to Deployment”)
-
-- **Khoảng cách giữa Demo và Production**: Làm bản demo thì nhanh nhưng chạy thực tế cần giải quyết bài toán bảo mật, độ trễ và độ tin cậy
-- **AI-ready Data Foundation**: Muốn AI hoạt động chính xác phải xây dựng nền tảng dữ liệu sạch và đồng bộ trên Cloud trước
-
-#### Tối ưu chi phí và chọn đúng quy mô dịch vụ (“Don't use a Ferrari to Get Phở”)
-
-- **Right-sizing**: Không dùng hạ tầng hoặc mô hình AI quá lớn, đắt đỏ cho những tác vụ đơn giản
-- **Cost Optimization**: Chọn đúng dịch vụ AWS vừa khớp với nhu cầu thực tế của bài toán
-
-### Những Gì Học Được
-
-#### Tư Duy Kiến Trúc
-
-- **The Frugal Architect**: Luôn đặt bài toán tối ưu chi phí song hành với thiết kế kỹ thuật
-- **Data-first for AI**: Hạ tầng Cloud và dữ liệu là nền móng bắt buộc trước khi tích hợp AI
-
-#### Vận Hành Hệ Thống
-
-- **Sẵn sàng cho Production**: Chú trọng phân quyền IAM, bảo mật mạng VPC và giám sát hệ thống (CloudWatch) ngay từ đầu
-
-### Ứng Dụng Vào Công Việc
-
-- **Chọn dịch vụ vừa sức cho Workshop**: Lựa chọn các dịch vụ AWS phù hợp với quy mô đề tài nhóm, tránh lãng phí tài nguyên
-- **Chú trọng phần Cost Estimation**: Lập bảng dự toán chi phí rõ ràng trên AWS Pricing Calculator
-- **Thực hành chuẩn nền tảng**: Làm kỹ các bài lab về IAM, VPC, EC2, S3 và Database trong lộ trình thực tập
-
-### Trải nghiệm trong event
-
-Tham gia theo dõi trực tiếp phiên Livestream hội nghị **“AWS Cloud and AI Day Hanoi 2026”** tại văn phòng AWS tầng 26 Bitexco mang lại cho em nhiều kiến thức thực tế:
-
-#### Check-in và theo dõi Keynote cùng cộng đồng tại Bitexco
-- Thực hiện check-in bằng máy để nhận thẻ đeo tham dự sự kiện (*Khang Cao – UMT – Attendee*) và cùng các bạn thực tập sinh theo dõi sóng trực tiếp từ Hà Nội.
-- Lắng nghe phần chia sẻ từ Tiến sĩ Werner Vogels và đại diện các doanh nghiệp lớn như Techcombank, Katalon.
-
-#### Bài học rút ra
-- Không nên chọn công nghệ hay cấu hình vượt quá nhu cầu thực tế (*"Đừng dùng xe Ferrari chỉ để đi mua phở"*).
-- Để đưa một ứng dụng từ bản Demo lên chạy thật cần nắm thật chắc nền tảng Cloud, dữ liệu và bảo mật.
-
-#### Một số hình ảnh khi tham gia sự kiện
-![Ảnh thẻ check-in bằng máy tại sự kiện AWS Cloud and AI Day Hanoi 2026](/images/event3-checkin.jpg)
-
-> Tổng thể, hội nghị giúp em có cái nhìn rõ ràng hơn về cách các doanh nghiệp tại Việt Nam đang ứng dụng AWS Cloud & AI cũng như tầm quan trọng của việc tối ưu chi phí hệ thống.
+![Ảnh check-in tham gia sự kiện Fireside Chat with Dr. Werner](/images/event4-checkin.jpg)

@@ -19,6 +19,7 @@ pre: " <b> 1.5. </b> "
 | 4 | - Study Amazon EC2 Auto Scaling: <br>&emsp; + Launch Templates (t3.micro) <br>&emsp; + Auto Scaling Groups (Min, Max, Desired Capacity) <br>&emsp; + Scaling Policies | 21/10/2026 | 21/10/2026 | <https://000006.awsfcaj.com/> |
 | 5 | - **Practice EC2 Auto Scaling lab in ap-southeast-2:** <br>&emsp; + Create a Launch Template (t3.micro) with a pre-installed Web Server <br>&emsp; + Configure a Target Group and Application Load Balancer across 2 AZs (ap-southeast-2a, ap-southeast-2b) <br>&emsp; + Create an Auto Scaling Group attached to the ALB | 22/10/2026 | 22/10/2026 | <https://000006.awsfcaj.com/> <br> <https://000101.awsfcaj.com/> |
 | 6 | - **Practice fault-tolerance testing:** <br>&emsp; + Stop 1 EC2 instance to verify automatic replacement by Auto Scaling <br>&emsp; + Delete the Auto Scaling Group, ALB, and Target Group after the lab to preserve credits | 23/10/2026 | 23/10/2026 | <https://000006.awsfcaj.com/> |
+| 7 | - **Attend event:** First Cloud AI Journey Meetup (24/10/2026) at Bitexco Floor 26 (5 sessions on Voice AI, AWS RAM, AWS Pentest / Security Agent, Amazon Bedrock AgentCore, and Kiro Crew) | 24/10/2026 | 24/10/2026 | FCAJ Community Event |
 
 ### Week 5 Achievements:
 
@@ -27,3 +28,4 @@ pre: " <b> 1.5. </b> "
   * Distributed web traffic evenly across EC2 instances in multiple Availability Zones in Sydney (ap-southeast-2a, ap-southeast-2b).
   * Verified **Health Checks** and automatic instance replacement when an instance fails.
 * Cleaned up all Load Balancers and Auto Scaling Groups immediately after completing the lab.
+* Attended the **First Cloud AI Journey Meetup (24/10/2026)**, gaining new insights into Voice AI audio processing, automated security testing, Amazon Bedrock, and applying AI Agents with Kiro Crew.
