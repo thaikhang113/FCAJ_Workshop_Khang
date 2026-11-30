@@ -23,7 +23,7 @@ pre: " <b> 4.5. </b> "
 
 #### Các phương pháp bảo mật cho Amazon EC2
 
-- **Nguyên tắc cấu hình Security Group**: Tuyệt đối không mở `0.0.0.0/0` (cho phép mọi IP truy cập) đối với các cổng quản trị như SSH (port 22) hoặc RDP (port 3389)
+- **Nguyên tắc cấu hình Security Group**: Tuyệt đối không mở 0.0.0.0/0 (cho phép mọi IP truy cập) đối với các cổng quản trị như SSH (port 22) hoặc RDP (port 3389)
 - **Giới hạn phạm vi truy cập**: Chỉ mở đúng port dịch vụ cần thiết và giới hạn theo địa chỉ IP cụ thể hoặc Security Group nội bộ
 - **Quản lý truy cập an toàn**: Kết hợp dùng Private Subnet, IAM Role cho EC2 và kết nối qua SSM Session Manager thay vì mở port công khai ra Internet
 
@@ -36,7 +36,7 @@ pre: " <b> 4.5. </b> "
 
 #### Bảo Mật Hạ Tầng EC2
 
-- **Không để `0.0.0.0/0` bừa bãi**: Luôn kiểm tra kỹ Inbound Rules của Security Group để tránh lộ máy chủ ra Internet
+- **Không để 0.0.0.0/0 bừa bãi**: Luôn kiểm tra kỹ Inbound Rules của Security Group để tránh lộ máy chủ ra Internet
 - **Least Privilege cho mạng và quyền hạn**: Chỉ cấp quyền và mở kết nối tối thiểu vừa đủ cho ứng dụng hoạt động
 
 #### Mở Rộng Mối Quan Hệ (Networking)
@@ -45,7 +45,7 @@ pre: " <b> 4.5. </b> "
 
 ### Ứng Dụng Vào Công Việc
 
-- **Rà soát Security Group khi làm lab & Workshop**: Luôn kiểm tra không để rule `0.0.0.0/0` ở các cổng nhạy cảm của EC2 và RDS
+- **Rà soát Security Group khi làm lab & Workshop**: Luôn kiểm tra không để rule 0.0.0.0/0 ở các cổng nhạy cảm của EC2 và RDS
 - **Học hỏi từ cộng đồng**: Giữ kết nối với các bạn và các anh chị quen được tại sự kiện để trao đổi khi làm bài Workshop
 
 ### Trải nghiệm trong event
@@ -53,13 +53,13 @@ pre: " <b> 4.5. </b> "
 Tham gia **“AWS Student Community Day Vietnam 2026”** ngày 21/11/2026 tại tầng 26 Bitexco là buổi giao lưu cuối tuần rất vui và gần gũi:
 
 #### Học về bảo mật EC2 dễ nhớ, thực tế
-- Nắm được các cách bảo mật cho máy chủ EC2, nhớ kỹ nguyên tắc không cấu hình `0.0.0.0/0` tùy tiện trong Security Group.
+- Nắm được các cách bảo mật cho máy chủ EC2, nhớ kỹ nguyên tắc không cấu hình 0.0.0.0/0 tùy tiện trong Security Group.
 
 #### Giao lưu với mọi người và các Lead đại học
 - Phần chính của sự kiện có không khí giao lưu rất cởi mở, giúp em làm quen được thêm nhiều bạn mới và nhiều anh chị/bạn Lead đến từ các trường đại học khác nhau.
 
 #### Bài học rút ra
-- Bảo mật EC2 bắt đầu từ những thói quen cơ bản nhất như kiểm soát chặt địa chỉ IP (`không để 0.0.0.0/0`) trên Security Group.
+- Bảo mật EC2 bắt đầu từ những thói quen cơ bản nhất như kiểm soát chặt địa chỉ IP (không để 0.0.0.0/0) trên Security Group.
 - Tham gia cộng đồng giúp mở rộng mối quan hệ và có thêm nhiều người bạn cùng đam mê Cloud.
 
 #### Một số hình ảnh khi tham gia sự kiện

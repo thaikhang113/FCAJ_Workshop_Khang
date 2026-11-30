@@ -23,7 +23,7 @@ pre: " <b> 4.5. </b> "
 
 #### Security Best Practices for Amazon EC2
 
-- **Security Group configuration rule**: Never leave `0.0.0.0/0` (allowing all IP addresses) open on management ports such as SSH (port 22) or RDP (port 3389)
+- **Security Group configuration rule**: Never leave 0.0.0.0/0 (allowing all IP addresses) open on management ports such as SSH (port 22) or RDP (port 3389)
 - **Restricting access scope**: Open only required service ports and restrict access to specific IPs or internal Security Groups
 - **Safe server access**: Combine Private Subnets, IAM Roles for EC2, and SSM Session Manager instead of exposing public management ports to the Internet
 
@@ -36,7 +36,7 @@ pre: " <b> 4.5. </b> "
 
 #### EC2 Infrastructure Security
 
-- **Avoid `0.0.0.0/0` on sensitive ports**: Always inspect Security Group Inbound Rules carefully to prevent exposing servers to the public Internet
+- **Avoid 0.0.0.0/0 on sensitive ports**: Always inspect Security Group Inbound Rules carefully to prevent exposing servers to the public Internet
 - **Least Privilege for networking and IAM**: Grant only the minimum required network paths and permissions for applications to function
 
 #### Community Networking
@@ -45,7 +45,7 @@ pre: " <b> 4.5. </b> "
 
 ### Applying to Work
 
-- **Reviewing Security Groups in labs & Workshop**: Double-check that `0.0.0.0/0` is never left open on sensitive EC2 or RDS ports
+- **Reviewing Security Groups in labs & Workshop**: Double-check that 0.0.0.0/0 is never left open on sensitive EC2 or RDS ports
 - **Learning from the community**: Stay connected with peers and university Leads met at the event while building our final Workshop
 
 ### Event Experience
@@ -53,13 +53,13 @@ pre: " <b> 4.5. </b> "
 Attending **“AWS Student Community Day Vietnam 2026”** on 21/11/2026 at the 26th-floor Bitexco office was an enjoyable and welcoming weekend session:
 
 #### Practical and memorable EC2 security lessons
-- Learned practical ways to secure EC2 instances, especially remembering never to leave `0.0.0.0/0` open indiscriminately in Security Groups.
+- Learned practical ways to secure EC2 instances, especially remembering never to leave 0.0.0.0/0 open indiscriminately in Security Groups.
 
 #### Networking with peers and university Leads
 - The main highlight of the event was the open networking session, where I met many new friends and student Leads from different universities.
 
 #### Lessons learned
-- EC2 security starts with fundamental habits like strictly controlling allowed IP ranges (avoiding `0.0.0.0/0`) in Security Groups.
+- EC2 security starts with fundamental habits like strictly controlling allowed IP ranges (avoiding 0.0.0.0/0) in Security Groups.
 - Joining community days helps expand connections with fellow students passionate about Cloud.
 
 #### Some event photos
