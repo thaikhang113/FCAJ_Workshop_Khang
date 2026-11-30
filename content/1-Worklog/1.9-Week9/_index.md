@@ -31,3 +31,4 @@ pre: " <b> 1.9. </b> "
   * **Amazon DynamoDB** (Data persistence)
 * Understood the roles of **Amazon SQS** (asynchronous message queuing) and **Amazon SNS** (event notifications).
 * Finalized our team Workshop topic direction; also stayed at the end of the day on 17/11 at the office to help mentors rearrange chairs neatly in the training hall.
+* Attended **AWS Student Community Day Vietnam 2026** on 21/11/2026 at the 26th-floor Bitexco office, learning EC2 security fundamentals (avoiding open 0.0.0.0/0 rules) and networking with peers and university Leads.

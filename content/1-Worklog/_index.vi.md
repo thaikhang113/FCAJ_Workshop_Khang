@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Trong quá trình thực tập **12 tuần** (từ ngày **21/09/2026** đến ngày **21/12/2026**) tại chương trình **First Cloud AI Journey (AWS Việt Nam)**, em sử dụng tài khoản AWS Free Tier (gói **Free Plan** cố định tại khu vực **Asia Pacific - Sydney ap-southeast-2**) để học tập các dịch vụ được hỗ trợ trên hệ thống [Hành trình đầu tiên lên Mây](https://cloudjourney.awsfcaj.com/vi/), tham gia các sự kiện tại văn phòng và chuẩn bị đề tài Workshop với nội dung từng tuần như sau:
+Trong quá trình thực tập **12 tuần** (từ ngày **21/09/2026** đến ngày **21/12/2026**) tại chương trình **First Cloud AI Journey (AWS Việt Nam)**, em sử dụng tài khoản AWS Free Tier tại khu vực **Asia Pacific - Sydney (ap-southeast-2)** để học tập các dịch vụ AWS trên hệ thống [Hành trình đầu tiên lên Mây](https://cloudjourney.awsfcaj.com/vi/), tham gia các sự kiện tại văn phòng và chuẩn bị đề tài Workshop với nội dung từng tuần như sau:
 
 **Tuần 1:** [Làm quen với FCAJ, tạo tài khoản AWS Free Plan (ap-southeast-2), quản lý chi phí và AWS CLI](1.1-week1/)
 
@@ -28,6 +28,6 @@ Trong quá trình thực tập **12 tuần** (từ ngày **21/09/2026** đến n
 
 **Tuần 10:** [Làm quen với Docker, Amazon ECR, Amazon ECS và chuẩn bị Proposal, Blog nhóm](1.10-week10/)
 
-**Tuần 11:** [Kế hoạch dự kiến: Tìm hiểu xác thực người dùng với Amazon Cognito, bảo mật cơ bản và dựng bài Workshop](1.11-week11/)
+**Tuần 11:** [Nộp Workshop (30/11) và kế hoạch dự kiến học Amazon Cognito, ElastiCache](1.11-week11/)
 
-**Tuần 12:** [Kế hoạch dự kiến: Tìm hiểu AWS CloudFormation cơ bản, kiểm thử Workshop, dọn dẹp tài nguyên và hoàn thiện báo cáo](1.12-week12/)
+**Tuần 12:** [Kế hoạch dự kiến: Tìm hiểu AWS CloudFormation cơ bản, ôn tập kiến thức và hoàn tất thực tập](1.12-week12/)

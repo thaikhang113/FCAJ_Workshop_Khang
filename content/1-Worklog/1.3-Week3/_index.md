@@ -27,4 +27,4 @@ pre: " <b> 1.3. </b> "
   * **Public Subnet**: Routed to the Internet Gateway for Web Servers / Load Balancers.
   * **Private Subnet**: Outbound-only Internet access via NAT Gateway to keep backend servers isolated.
 * Distinguished and configured the two network firewall layers (**Security Groups** and **Network ACLs**).
-* Connected two VPCs within ap-southeast-2 via **VPC Peering** (matching the single-Region rule of the Free Plan) and deleted the NAT Gateway and Elastic IPs right after the lab to save credits.
+* Connected two VPCs within ap-southeast-2 via **VPC Peering** and deleted the NAT Gateway and Elastic IPs right after the lab to avoid extra charges.

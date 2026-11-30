@@ -8,7 +8,7 @@ pre: " <b> 1.10. </b> "
 
 ### Mục tiêu tuần 10:
 
-* Tìm hiểu cơ bản về **Docker Container** và cách lưu trữ, điều phối Container trên AWS với **Amazon ECR** và **Amazon ECS** (các dịch vụ Container được hỗ trợ trên Free Plan tại ap-southeast-2).
+* Tìm hiểu cơ bản về **Docker Container** và cách lưu trữ, điều phối Container trên AWS với **Amazon ECR** và **Amazon ECS**.
 * Cùng nhóm hoàn thiện bản đề xuất dự án (**Proposal**), dự toán chi phí bằng **AWS Pricing Calculator** và viết **Blog** nhóm.
 
 ### Các công việc cần triển khai trong tuần này:
@@ -23,6 +23,6 @@ pre: " <b> 1.10. </b> "
 ### Kết quả đạt được tuần 10:
 
 * Hiểu sự khác biệt giữa Container và máy ảo, biết cách viết Dockerfile và đóng gói ứng dụng thành Docker Image.
-* Thực hành đẩy image lên **Amazon ECR** và chạy thử container trên **Amazon ECS** tại khu vực ap-southeast-2 (nằm trong danh mục dịch vụ Container được hỗ trợ trên Free Plan).
+* Thực hành đẩy image lên **Amazon ECR** và chạy thử container trên **Amazon ECS** tại khu vực ap-southeast-2.
 * Hoàn thiện nội dung bản **Proposal** của nhóm và lập được bảng ước tính chi phí hàng tháng trên **AWS Pricing Calculator**.
 * Hoàn tất biên soạn các bài **Blog** chia sẻ kiến thức của nhóm.

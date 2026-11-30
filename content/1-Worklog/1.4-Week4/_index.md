@@ -8,7 +8,7 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Objectives:
 
-* Master launching, connecting to, and managing **Amazon Elastic Compute Cloud (EC2)** virtual servers (using **t3.micro** supported on the Free Plan in ap-southeast-2).
+* Master launching, connecting to, and managing **Amazon Elastic Compute Cloud (EC2)** virtual servers using **t3.micro** in ap-southeast-2.
 * Practice attaching **Amazon EBS** volumes, taking Snapshots, and granting permissions securely using **IAM Roles for EC2**.
 
 ### Tasks to be carried out this week:
@@ -22,7 +22,7 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Achievements:
 
-* Mastered **Amazon EC2** configuration in ap-southeast-2 (selecting **t3.micro** and Amazon Linux 2023 AMI supported on the Free Plan).
+* Mastered **Amazon EC2** configuration in ap-southeast-2 using **t3.micro** and Amazon Linux 2023 AMI.
 * Launched and connected via SSH to EC2 instances in both Public and Private Subnets.
 * Managed **Amazon EBS** block storage:
   * Created and attached new EBS Volumes to EC2 instances in the same Availability Zone (ap-southeast-2a).

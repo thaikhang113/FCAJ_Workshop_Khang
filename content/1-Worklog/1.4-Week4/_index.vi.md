@@ -8,7 +8,7 @@ pre: " <b> 1.4. </b> "
 
 ### Mục tiêu tuần 4:
 
-* Nắm vững cách khởi tạo, kết nối và quản lý máy chủ ảo **Amazon Elastic Compute Cloud (EC2)** (sử dụng dòng **t3.micro** được hỗ trợ trên Free Plan tại ap-southeast-2).
+* Nắm vững cách khởi tạo, kết nối và quản lý máy chủ ảo **Amazon Elastic Compute Cloud (EC2)** sử dụng dòng **t3.micro** tại khu vực ap-southeast-2.
 * Thực hành gắn ổ cứng **Amazon EBS**, sao lưu Snapshot và cấp quyền an toàn cho ứng dụng thông qua **IAM Role for EC2**.
 
 ### Các công việc cần triển khai trong tuần này:
@@ -22,7 +22,7 @@ pre: " <b> 1.4. </b> "
 
 ### Kết quả đạt được tuần 4:
 
-* Nắm vững các thành phần cấu hình của **Amazon EC2** tại khu vực ap-southeast-2 (chọn đúng dòng máy **t3.micro** và Amazon Linux 2023 AMI được hỗ trợ cho tài khoản Free Plan).
+* Nắm vững các thành phần cấu hình của **Amazon EC2** tại khu vực ap-southeast-2 với dòng máy **t3.micro** và Amazon Linux 2023 AMI.
 * Thực hành khởi tạo và kết nối SSH thành công vào máy chủ EC2 ở cả Public Subnet và Private Subnet.
 * Biết cách quản lý ổ cứng **Amazon EBS**:
   * Tạo mới, gắn thêm EBS Volume vào EC2 nằm cùng Availability Zone (ví dụ ap-southeast-2a).

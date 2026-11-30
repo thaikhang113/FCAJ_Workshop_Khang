@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-During my **12-week** internship (from **21/09/2026** to **21/12/2026**) in the **First Cloud AI Journey (AWS Vietnam)** program, I used an AWS Free Tier (**Free Plan** account locked to the **Asia Pacific - Sydney ap-southeast-2** Region) to study supported AWS services on the [First Cloud Journey](https://cloudjourney.awsfcaj.com/) portal, attended events at the office, and prepared our Workshop project with weekly contents as follows:
+During my **12-week** internship (from **21/09/2026** to **21/12/2026**) in the **First Cloud AI Journey (AWS Vietnam)** program, I used an AWS Free Tier account in the **Asia Pacific - Sydney (ap-southeast-2)** Region to study AWS services on the [First Cloud Journey](https://cloudjourney.awsfcaj.com/) portal, attended events at the office, and prepared our Workshop project with weekly contents as follows:
 
 **Week 1:** [Getting acquainted with FCAJ, creating an AWS Free Plan account (ap-southeast-2), cost management, and AWS CLI](1.1-week1/)
 
@@ -28,6 +28,6 @@ During my **12-week** internship (from **21/09/2026** to **21/12/2026**) in the 
 
 **Week 10:** [Getting started with Docker, Amazon ECR, Amazon ECS, and preparing team Proposal & Blogs](1.10-week10/)
 
-**Week 11:** [Planned schedule: Learning user authentication with Amazon Cognito, ElastiCache, and building the Workshop](1.11-week11/)
+**Week 11:** [Workshop submission (30/11) and planned study of Amazon Cognito, ElastiCache](1.11-week11/)
 
-**Week 12:** [Planned schedule: Learning basic AWS CloudFormation, testing the Workshop, cleaning up resources, and finalizing the report](1.12-week12/)
+**Week 12:** [Planned schedule: Learning basic AWS CloudFormation, reviewing knowledge, and wrapping up the internship](1.12-week12/)

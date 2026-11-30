@@ -8,7 +8,7 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Objectives:
 
-* Learn the basics of **Docker Containers** and how to store and orchestrate containers on AWS with **Amazon ECR** and **Amazon ECS** (container services supported on the Free Plan in ap-southeast-2).
+* Learn the basics of **Docker Containers** and how to store and orchestrate containers on AWS with **Amazon ECR** and **Amazon ECS**.
 * Work with the team to complete our project **Proposal**, estimate costs with the **AWS Pricing Calculator**, and write our team **Blogs**.
 
 ### Tasks to be carried out this week:
@@ -23,6 +23,6 @@ pre: " <b> 1.10. </b> "
 ### Week 10 Achievements:
 
 * Understood the difference between Containers and virtual machines, wrote a Dockerfile, and packaged an application into a Docker Image.
-* Pushed container images to **Amazon ECR** and tested running containers on **Amazon ECS** in ap-southeast-2 (supported under the Free Plan container services).
+* Pushed container images to **Amazon ECR** and tested running containers on **Amazon ECS** in ap-southeast-2.
 * Completed our team **Proposal** and prepared a monthly cost breakdown using the **AWS Pricing Calculator**.
 * Finished drafting our team's technical **Blogs**.

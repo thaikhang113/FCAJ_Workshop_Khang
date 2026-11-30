@@ -27,4 +27,4 @@ pre: " <b> 1.3. </b> "
   * **Public Subnet**: Định tuyến ra ngoài qua Internet Gateway để đặt Web Server / Load Balancer.
   * **Private Subnet**: Đi ra Internet tải bản cập nhật một chiều qua NAT Gateway, bảo vệ máy chủ bên trong.
 * Phân biệt và cấu hình thành công hai lớp tường lửa mạng (**Security Group** và **Network ACL**).
-* Thực hành kết nối thông suốt giữa 2 mạng VPC trong cùng Region ap-southeast-2 thông qua **VPC Peering** (vì tài khoản Free Plan cố định trong 1 Region) và xóa ngay NAT Gateway, giải phóng Elastic IP sau khi làm lab để bảo toàn credit.
+* Thực hành kết nối thông suốt giữa 2 mạng VPC trong cùng Region ap-southeast-2 thông qua **VPC Peering** và xóa ngay NAT Gateway, giải phóng Elastic IP sau khi làm lab để tránh phát sinh phí.

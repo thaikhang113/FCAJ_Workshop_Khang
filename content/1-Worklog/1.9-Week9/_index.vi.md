@@ -31,3 +31,4 @@ pre: " <b> 1.9. </b> "
   * **Amazon DynamoDB** (Lưu trữ dữ liệu)
 * Nắm được vai trò của **Amazon SQS** (hàng đợi xử lý bất đồng bộ) và **Amazon SNS** (gửi thông báo).
 * Thống nhất hướng đề tài Workshop với nhóm; ngoài ra cuối giờ chiều ngày 17/11 trên văn phòng đã ở lại phụ các anh chị sắp xếp lại ghế gọn gàng trước khi ra về.
+* Tham dự sự kiện **AWS Student Community Day Vietnam 2026** ngày 21/11/2026 tại tầng 26 Bitexco, học về bảo mật máy chủ EC2 (không mở 0.0.0.0/0 bừa bãi) và giao lưu với các bạn, các Lead từ nhiều trường đại học.
