@@ -1,44 +1,49 @@
 ---
 title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+date: 2026-11-30
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
 
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+Môi trường làm việc tại văn phòng rất chuyên nghiệp nhưng vẫn tạo cảm giác thoải mái. Các anh chị mentor và các bạn trong cộng đồng FCAJ luôn sẵn sàng giúp đỡ mỗi khi em gặp khó khăn. Em cũng rất thích việc được gặp gỡ, giao lưu và làm việc chung với nhiều bạn bè FCAJ đến từ các trường đại học khác nhau.
 
 **2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Các anh chị mentor luôn hỗ trợ và phản hồi rất nhanh, kể cả vào lúc rất khuya. Em xin gửi lời cảm ơn chân thành đến các anh mentor như **anh Xuân An, anh Lữ Thiện, anh Triệu Quốc Hào, anh Hưng** cùng các anh chị trong team đã luôn nhiệt tình hướng dẫn và truyền rất nhiều động lực cho em trong suốt kỳ thực tập.
 
 **3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+Do em có định hướng theo đuổi mảng **Full-stack**, khi tiếp cận hệ thống tài liệu AWS rất đầy đủ của chương trình, em không chỉ củng cố lại được những kiến thức nền tảng đã bị mai một mà còn biết thêm nhiều dịch vụ và tính năng mới trên Cloud. Những kiến thức này rất sát và thiết thực cho định hướng nghề nghiệp của em.
 
 **4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Trong quá trình thực tập, em có cơ hội tiếp xúc trực tiếp với nhiều anh chị đi trước, giúp em học hỏi và tích lũy thêm rất nhiều kiến thức thực tế. Các anh chị luôn cởi mở, sẵn sàng và không ngại chia sẻ kinh nghiệm cho tụi em.
 
 **5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+Bên cạnh sự thân thiện và hỗ trợ lẫn nhau, em rất ấn tượng với văn hóa cạnh tranh lành mạnh tại FCAJ. Mọi người cùng cố gắng, thi đua học hỏi lẫn nhau để cùng tiến bộ và phát triển tốt hơn mỗi ngày.
 
 **6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
-
+AWS và chương trình đã hỗ trợ cho tụi em một không gian làm việc chung rất chuyên nghiệp và tiện nghi. Đặc biệt, quyền lợi lớn nhất đối với thực tập sinh tụi em là được rất nhiều anh chị mentor tận tình kèm cặp, giải đáp và định hướng trong suốt quá trình học tập.
 
 ### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
 
+- **Điều em hài lòng nhất trong thời gian thực tập:**  
+  Điều làm em hài lòng và trân quý nhất là em luôn được các anh chị mentor tiếp lửa, truyền rất nhiều cảm hứng và động lực để cố gắng mỗi ngày.
+
+- **Điều em nghĩ chương trình cần cải thiện cho các thực tập sinh khóa sau:**  
+  Em nghĩ chương trình nên có thêm một buổi giải đáp trực tiếp về các quy định (Rules) ngay từ lúc mới bắt đầu kỳ thực tập. Khi tự đọc tài liệu nội quy, đôi lúc vẫn có những điểm hơi khó hiểu; nếu được phổ biến và giải đáp ngay từ đầu thì các bạn mới vào sẽ nắm bắt rõ và tuân thủ tốt hơn mọi quy tắc khi lên văn phòng cũng như khi đi tham dự các buổi workshop, sự kiện.
+
+- **Nếu giới thiệu cho bạn bè, em có khuyên họ thực tập ở đây không? Vì sao?**  
+  Em **chắc chắn sẽ giới thiệu**. Thực tế là ngay từ lúc mới tiếp xúc và cảm nhận được văn hóa học tập, làm việc rất tích cực ở đây, em đã giới thiệu chương trình cho rất nhiều bạn bè của em ở khắp từ Bắc tới Nam.
 
 ### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+
+- **Đề xuất cải thiện trải nghiệm trong kỳ thực tập:**  
+  Em mong văn phòng có thể sắp xếp thêm bàn ghế để tụi em có thêm chỗ ngồi và được đăng ký lên văn phòng học tập nhiều buổi hơn. Bên cạnh đó, em hy vọng các khóa sau sẽ có một buổi hướng dẫn, giải đáp trực tiếp bộ nội quy ngay đầu kỳ để mọi người nắm chắc ngay từ ngày đầu.
+
+- **Mong muốn tiếp tục chương trình trong tương lai:**  
+  Em rất mong có cơ hội tiếp tục đồng hành, học hỏi cùng các anh chị mentor và cộng đồng FCAJ trong những chặng đường sắp tới.
+
+- **Góp ý khác:**  
+  Một lần nữa, em xin gửi lời cảm ơn chân thành đến các anh chị mentor và toàn thể cộng đồng FCAJ đã tạo ra một kỳ thực tập rất ý nghĩa và đáng nhớ cho em.

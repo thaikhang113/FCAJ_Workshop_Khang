@@ -1,39 +1,35 @@
 ---
 title: "Self-Assessment"
-date: 2024-01-01
+date: 2026-11-30
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During my internship at **Amazon Web Services Viet Nam Company Limited** (**Workforce Bootcamp - First Cloud AI Journey** program) from **21/09/2026** to **21/12/2026**, I had the opportunity to study, practice foundational AWS services, and apply them to a real team project.  
+I followed the hands-on lab roadmap on First Cloud Journey, published a technical blog post on the AWS Study Group community, attended 5 office/community events, and collaborated with my team on the **JD-Match-Cv** project on AWS—improving my cloud skills, technical documentation, and teamwork.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+In terms of work ethic, I strived to comply with office rules, complete assigned tasks on schedule, and maintain an open learning attitude toward mentors and teammates.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Below is my self-assessment across each criterion:
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
-
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+| No. | Criteria | Specific Remarks | Good | Fair | Average |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **Professional knowledge & skills** | Grasped core AWS services (IAM, VPC, EC2, S3, RDS, DynamoDB, CloudWatch, Lambda, Docker/ECS) and applied them to our team project; still need more practice on advanced architecture | ☐ | ✅ | ☐ |
+| 2 | **Self-learning & research** | Independently followed the 12-week lab roadmap and researched documentation to write a blog post on Amazon Bedrock AgentCore Harness | ✅ | ☐ | ☐ |
+| 3 | **Proactiveness** | Proactively registered for 5 community events, explored labs independently, and helped with general tasks at the office | ✅ | ☐ | ☐ |
+| 4 | **Sense of responsibility** | Maintained regular worklogs, remembered to clean up AWS resources after labs, and completed assigned tasks on time | ✅ | ☐ | ☐ |
+| 5 | **Discipline & rule compliance** | Strictly followed schedules, dress code, check-in/check-out procedures, and regulations at the Bitexco office | ✅ | ☐ | ☐ |
+| 6 | **Progressive mindset** | Listened to feedback from mentors and teammates to review and fix issues promptly | ✅ | ☐ | ☐ |
+| 7 | **Communication** | Communicated clearly within the team; still need to build more confidence when presenting technical topics to larger audiences | ☐ | ✅ | ☐ |
+| 8 | **Teamwork** | Collaborated effectively with teammates to complete our 3 technical Blogs, Proposal, and the JD-Match-Cv project | ✅ | ☐ | ☐ |
+| 9 | **Professional conduct** | Respected mentors, peers, and shared spaces (including helping rearrange chairs at the end of sessions) | ✅ | ☐ | ☐ |
+| 10 | **Problem-solving skills** | Resolved common lab errors independently (such as VPC networking, IAM permissions, API Gateway CORS); need more practice with larger multi-service issues | ☐ | ✅ | ☐ |
+| 11 | **Contribution to Workshop / Project** | Contributed a team blog post, reviewed report compliance, and worked with the team to finalize the JD-Match-Cv project | ☐ | ✅ | ☐ |
+| 12 | **Overall** | Made clear progress from being new to Cloud to deploying core AWS services and completing the internship report | ☐ | ✅ | ☐ |
 
 ### Needs Improvement
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+* Deepen understanding of AWS Well-Architected design patterns, Infrastructure as Code (IaC), and advanced security.
+* Improve troubleshooting and debugging speed when working across multiple interconnected cloud services.
+* Strengthen technical presentation clarity and reading speed for English technical documentation.
