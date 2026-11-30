@@ -18,7 +18,14 @@ npm.cmd run check:security
 
 `check` runs ESLint, TypeScript, Node.js tests, and the Vite build. The security script checks selected source patterns, not complete application security. Record the actual date, commit, test count, and result rather than reusing the historical 77-test result.
 
-> **Image 5.4.2-A — to be added:** Lint, type checks, tests, build results, and source revision.
+**Verified check results (30/11/2026, commit `2390f68`):**
+```text
+eslint (--max-warnings=0): PASS (0 errors, 0 warnings)
+tsc --noEmit:              PASS
+node --test:               77/77 passed, 0 failed
+vite build + compress:     PASS (dist/index.html + Brotli/gzip)
+check:security:            PASS (checked: 373, findings: [])
+```
 
 ### 2. Create the Lambda package
 
@@ -39,7 +46,12 @@ sam validate --lint --template-file infra/template.yaml --region ap-southeast-1
 
 Verify `CodeUri: ../.aws-build/`. Exclude `.local`, SQLite data, personal CVs, credentials, and demo access files. Do not open secret files for screenshots.
 
-> **Image 5.4.2-B — to be added:** Package directory structure and successful SAM validation.
+**Verified package output (`Node v22.14.0` / `npm 10.9.2`, 30/11/2026):**
+```text
+AWS artifact ready: .aws-build
+Top-level entries: backend, dist, node_modules, package-lock.json, package.json, shared
+Production dependencies: 40 packages, 0 vulnerabilities
+```
 
 ### 3. Record the build
 

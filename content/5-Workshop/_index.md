@@ -8,7 +8,7 @@ pre: " <b> 5. </b> "
 
 # JD Match CV
 
-This workshop covers an AWS recruitment system where visitors browse jobs, candidates submit and manage CVs, and recruiters review applications against job requirements. It covers architecture, setup, deployment, validation, cost monitoring and a production retirement plan.
+This workshop covers an AWS recruitment system where visitors browse jobs, candidates submit and manage CVs, and recruiters review applications against job requirements. It covers architecture, setup, deployment, validation, cost monitoring, and resource clean up.
 
 ### Contents
 
@@ -17,4 +17,4 @@ This workshop covers an AWS recruitment system where visitors browse jobs, candi
 3. [Local deployment]({{< relref "5-Workshop/5.3-Local" >}})
 4. [AWS deployment]({{< relref "5-Workshop/5.4-AWS" >}})
 5. [Testing, monitoring and cost]({{< relref "5-Workshop/5.5-Verification" >}})
-6. [Production retirement plan]({{< relref "5-Workshop/5.6-Cleanup" >}})
+6. [Clean up]({{< relref "5-Workshop/5.6-Cleanup" >}})

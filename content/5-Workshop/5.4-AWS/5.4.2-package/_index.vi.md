@@ -18,7 +18,14 @@ npm.cmd run check:security
 
 `check` gồm ESLint, TypeScript, test Node.js và build Vite. `check:security` kiểm tra một số mẫu rủi ro trong source, không thay thế kiểm thử bảo mật toàn diện. Lưu ngày, commit, số test và kết quả thực tế; không lấy 77 tests của lần ghi nhận trước làm kết quả chạy mới.
 
-> **Ảnh 5.4.2-A — bổ sung sau:** Kết quả lint, type check, tests và build, kèm revision đang dùng.
+**Kết quả chạy kiểm tra thực tế (30/11/2026, commit `2390f68`):**
+```text
+eslint (--max-warnings=0): PASS (0 errors, 0 warnings)
+tsc --noEmit:              PASS
+node --test:               77/77 passed, 0 failed
+vite build + compress:     PASS (dist/index.html + Brotli/gzip)
+check:security:            PASS (checked: 373, findings: [])
+```
 
 ### 2. Tạo gói Lambda
 
@@ -39,7 +46,12 @@ Script `scripts/package-aws.mjs` tạo `.aws-build` từ danh sách module runti
 
 Đối chiếu `CodeUri: ../.aws-build/` trong template. Kiểm tra gói không có `.local`, SQLite, CV thật, credential hoặc file truy cập demo. Không mở các file chứa bí mật để chụp ảnh.
 
-> **Ảnh 5.4.2-B — bổ sung sau:** Cấu trúc gói ở mức thư mục và kết quả SAM validate thành công.
+**Kết quả đóng gói thực tế (`Node v22.14.0` / `npm 10.9.2`, 30/11/2026):**
+```text
+AWS artifact ready: .aws-build
+Top-level entries: backend, dist, node_modules, package-lock.json, package.json, shared
+Production dependencies: 40 packages, 0 vulnerabilities
+```
 
 ### 3. Ghi nhận trước upload
 

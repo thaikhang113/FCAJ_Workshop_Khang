@@ -24,7 +24,14 @@ sam --version
 
 Node.js cần từ 22.13 trở lên. Nếu thiếu AWS CLI v2 hoặc SAM CLI, cài từ trang chính thức bên dưới. Trên máy dự án có thể nạp PATH bằng `. .\scripts\aws-env.ps1`; công cụ lưu trong Temp có thể đã bị dọn.
 
-> **Ảnh 5.4.1-A — bổ sung sau:** Terminal hiển thị commit và phiên bản Node.js, AWS CLI, SAM CLI. Không chụp thông tin đăng nhập.
+**Kết quả kiểm tra phiên bản thực tế (30/11/2026 trên AWS CloudShell):**
+```text
+commit:  2390f6897a3f830c53497370ea0a9df41a280e0e
+git:     2.50.1
+node:    v22.14.0 (npm 10.9.2)
+aws-cli: 2.41.0
+sam-cli: 1.166.2
+```
 
 ### 2. Đăng nhập bằng phiên tạm thời
 

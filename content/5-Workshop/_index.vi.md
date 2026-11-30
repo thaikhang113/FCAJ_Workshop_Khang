@@ -8,7 +8,7 @@ pre: " <b> 5. </b> "
 
 # JD Match CV
 
-Workshop hướng dẫn xây dựng hệ thống tuyển dụng trên AWS: khách tra cứu việc làm, ứng viên nộp và quản lý hồ sơ, nhà tuyển dụng theo dõi đơn và đối chiếu CV với JD. Nội dung gồm kiến trúc, cài đặt, triển khai, kiểm thử, giám sát chi phí và ghi chú kế hoạch dọn production.
+Workshop hướng dẫn xây dựng hệ thống tuyển dụng trên AWS: khách tra cứu việc làm, ứng viên nộp và quản lý hồ sơ, nhà tuyển dụng theo dõi đơn và đối chiếu CV với JD. Nội dung gồm kiến trúc, cài đặt, triển khai, kiểm thử, giám sát chi phí và dọn dẹp tài nguyên.
 
 ### Nội dung
 
@@ -17,4 +17,4 @@ Workshop hướng dẫn xây dựng hệ thống tuyển dụng trên AWS: khác
 3. [Triển khai local]({{< relref "5-Workshop/5.3-Local" >}})
 4. [Hướng dẫn triển khai AWS]({{< relref "5-Workshop/5.4-AWS" >}})
 5. [Kiểm thử, giám sát và chi phí]({{< relref "5-Workshop/5.5-Verification" >}})
-6. [Kế hoạch dọn production]({{< relref "5-Workshop/5.6-Cleanup" >}})
+6. [Dọn dẹp tài nguyên]({{< relref "5-Workshop/5.6-Cleanup" >}})

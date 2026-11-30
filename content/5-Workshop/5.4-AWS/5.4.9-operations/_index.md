@@ -63,7 +63,7 @@ Use **Billing and Cost Management → Budgets / Cost Explorer** after data refre
 
 If an update breaks acceptance checks, restore the preserved code/template through the reviewed rollback plan while retaining application data. Code rollback does not restore changed data. Verify old packages still exist despite the artifact bucket's 30-day lifecycle.
 
-Section [Production resource retirement]({{< relref "5-Workshop/5.6-Cleanup" >}}) documents a retirement sequence for `jd-match-cv-demo`; **it is a note only, and no resources were deleted for this workshop**. Proceed only after the owner approves the service shutdown window, data retention, and deletion scope. Retained buckets, objects, logs, and alarms can continue to incur charges.
+Section [Clean up]({{< relref "5-Workshop/5.6-Cleanup" >}}) documents and verifies removing the isolated lab stacks `jd-match-cv-workshop` and `jd-match-cv-workshop-artifacts` (including emptying `CvBucket` and deleting the retained `ArtifactBucket`) to avoid ongoing costs after lab testing, while keeping the `jd-match-cv-demo` environment intact for demo review.
 
 **Acceptance:** logs/metrics tied to the test, understood error and recovery limits, and recorded retained resources. Historical measurements and costs remain under [Verification, monitoring, and costs]({{< relref "5-Workshop/5.5-Verification" >}}).
 

@@ -63,7 +63,7 @@ Mở **Billing and Cost Management → Budgets / Cost Explorer** để theo dõi
 
 Nếu cập nhật code làm canary thất bại, quay về gói/template đã lưu theo change set rollback được duyệt, giữ bảng và CV. Rollback code không khôi phục dữ liệu đã sửa. Artifact lifecycle 30 ngày có thể làm mất gói cũ nên cần kiểm tra trước khi hứa có thể quay lại.
 
-Mục [Kế hoạch dọn production]({{< relref "5-Workshop/5.6-Cleanup" >}}) chỉ ghi trình tự dừng `jd-match-cv-demo`; **không phải lệnh thực hiện và không có tài nguyên nào được xóa trong workshop này**. Chỉ tiến hành sau khi chủ dự án duyệt thời điểm dừng dịch vụ, dữ liệu cần giữ và phạm vi xóa. Stack, bucket Retain, object, log và alarm còn tồn tại có thể tiếp tục phát sinh phí.
+Mục [Dọn dẹp tài nguyên]({{< relref "5-Workshop/5.6-Cleanup" >}}) hướng dẫn và ghi nhận quá trình xóa sạch stack lab `jd-match-cv-workshop` & `jd-match-cv-workshop-artifacts` (kèm làm rỗng `CvBucket` và xóa `ArtifactBucket` Retain) để tránh phát sinh chi phí sau thực hành; môi trường production `jd-match-cv-demo` vẫn giữ nguyên phục vụ demo.
 
 **Kết quả cần kiểm tra:** đủ log/metric gắn với lần thử, biết tín hiệu lỗi và giới hạn phục hồi, ghi rõ tài nguyên giữ lại. Số liệu chi phí và kết quả trước đây nằm tại [Kiểm thử, giám sát và chi phí]({{< relref "5-Workshop/5.5-Verification" >}}).
 

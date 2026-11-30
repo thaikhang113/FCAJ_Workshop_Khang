@@ -44,7 +44,7 @@ CloudFront, API Gateway, VPC, NAT Gateway, Cognito và NLP không thuộc phiên
 
 ### Cách đọc minh chứng
 
-Ảnh chụp production ngày **30/11/2026** minh họa trạng thái đã quan sát; ảnh không thay cho thao tác hướng dẫn hoặc kết quả của lần chạy mới. Các ghi chú **“bổ sung sau”** ở 5.4.1–5.4.2 là ảnh terminal chưa thu, nên chưa có hình chứng minh phiên bản công cụ và kết quả đóng gói. Ảnh hẹp/dọc được giữ đúng tỷ lệ; khung turquoise chỉ có ở một số ảnh có vùng cần nhấn mạnh rõ. Chụp lần mới ở viewport desktop, giữ ngữ cảnh, che dữ liệu nhạy cảm và dùng dữ liệu giả. Không đưa mật khẩu, access key, token, cookie hoặc CV cá nhân vào báo cáo.
+Ảnh chụp production ngày **30/11/2026** minh họa trạng thái đã quan sát; các kết quả kiểm tra phiên bản công cụ và đóng gói thực tế đã được ghi nhận tại mục 5.4.1–5.4.2. Ảnh hẹp/dọc được giữ đúng tỷ lệ; khung turquoise chỉ có ở một số ảnh có vùng cần nhấn mạnh rõ. Chụp lần mới ở viewport desktop, giữ ngữ cảnh, che dữ liệu nhạy cảm và dùng dữ liệu giả. Không đưa mật khẩu, access key, token, cookie hoặc CV cá nhân vào báo cáo.
 
 Bản ghi W62 ngày **30/11/2026** xác nhận stack `UPDATE_COMPLETE`, hai gói Lambda khớp hash và 16 kiểm tra công khai/quyền khách đạt. Lần thu ảnh tiếp theo đã ghi nhận PDF giả qua S3, DynamoDB, review worker và cập nhật HR; ca thứ hai xác nhận ứng viên nhìn thấy trạng thái mới cùng một thông báo trong ứng dụng. **Nghiệm thu E2E vẫn PARTIAL:** HR tải CV gốc bị lỗi yêu cầu đăng nhập. Chưa xác minh truy cập chéo công ty, email/SNS, thử tải, recovery hoặc code hash đang chạy so với gói mới.
 

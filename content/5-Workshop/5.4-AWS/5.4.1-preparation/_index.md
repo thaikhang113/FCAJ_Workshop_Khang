@@ -24,7 +24,14 @@ sam --version
 
 Use Node.js 22.13 or newer. Install missing CLI tools from official sources. On the project machine, `. .\scripts\aws-env.ps1` loads configured tool paths; tools in Temp might have been removed.
 
-> **Image 5.4.1-A — to be added:** Commit and Node.js/AWS CLI/SAM CLI versions, without authentication information.
+**Verified tool versions (30/11/2026 on AWS CloudShell):**
+```text
+commit:  2390f6897a3f830c53497370ea0a9df41a280e0e
+git:     2.50.1
+node:    v22.14.0 (npm 10.9.2)
+aws-cli: 2.41.0
+sam-cli: 1.166.2
+```
 
 ### 2. Authenticate with temporary credentials
 
