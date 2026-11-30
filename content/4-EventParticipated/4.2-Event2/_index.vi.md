@@ -30,4 +30,4 @@ pre: " <b> 4.2. </b> "
 
 ## Hình ảnh tham gia
 
-![Ảnh thẻ check-in tại sự kiện AWS Cloud and AI Day Hanoi 2026](/images/event3-checkin.jpg)
+![Ảnh thẻ check-in tại sự kiện AWS Cloud and AI Day Hanoi 2026](/images/4-EventParticipated/event2-cloud-ai-day-29-09.jpg)

@@ -16,7 +16,7 @@ pre: " <b> 1.2. </b> "
 | --- | --- | --- | --- | --- |
 | 2 | - Learn basic AWS IAM: <br>&emsp; + IAM Users, User Groups <br>&emsp; + IAM Roles, IAM Policies <br>&emsp; + Principle of Least Privilege and Sign up for AWS (new) rules (IAM Users are for programmatic/CLI access only, not Console sign-in) | 28/09/2026 | 28/09/2026 | <https://000002.awsfcaj.com/> <br> <https://000001.awsfcaj.com/> |
 | 3 | - Attend the **AWS Cloud and AI Day Hanoi 2026** event (watching the official Livestream at the 26th-floor Bitexco AWS office) | 29/09/2026 | 29/09/2026 | |
-| 4 | - Learn the JSON structure of an IAM Policy <br> - **Practice:** <br>&emsp; + Create IAM Users (for AWS CLI / SDK), User Groups, and IAM Roles for services <br>&emsp; + Write a Customer Managed Policy restricting permissions following Least Privilege | 30/09/2026 | 30/09/2026 | <https://000002.awsfcaj.com/> |
+| 4 | - **Onsite at AWS office (Bitexco Floor 26):** Study and practice labs onsite <br> - Learn the JSON structure of an IAM Policy <br> - **Practice:** <br>&emsp; + Create IAM Users (for AWS CLI / SDK), User Groups, and IAM Roles for services <br>&emsp; + Write a Customer Managed Policy restricting permissions following Least Privilege | 30/09/2026 | 30/09/2026 | <https://000002.awsfcaj.com/> |
 | 5 | - Learn resource management with Tags & Resource Groups <br> - **Practice:** <br>&emsp; + Tag resources in ap-southeast-2 and create a Resource Group <br>&emsp; + Configure tag-based IAM access control | 01/10/2026 | 01/10/2026 | <https://000027.awsfcaj.com/> <br> <https://000028.awsfcaj.com/> |
 | 6 | - Attend the **Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam** event at the 26th-floor Bitexco AWS office | 02/10/2026 | 02/10/2026 | |
 

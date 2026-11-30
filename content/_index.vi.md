@@ -25,7 +25,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 21/09/2026 đến ngày 21/12/2026
 
-![Ảnh đại diện của bạn](/images/avatar.jpeg)  
+![Cao Thái Khang](/images/avatar.jpeg)  
 
 
 

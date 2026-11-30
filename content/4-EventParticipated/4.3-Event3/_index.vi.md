@@ -30,4 +30,4 @@ pre: " <b> 4.3. </b> "
 
 ## Hình ảnh tham gia
 
-![Ảnh check-in tham gia sự kiện Fireside Chat with Dr. Werner](/images/event4-checkin.jpg)
+![Ảnh check-in tham gia sự kiện Fireside Chat with Dr. Werner](/images/4-EventParticipated/event3-dr-werner-02-10.jpg)

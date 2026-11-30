@@ -30,4 +30,4 @@ pre: " <b> 4.5. </b> "
 
 ## Hình ảnh tham gia
 
-![Ảnh check-in tham gia sự kiện Smart Plushies for Children](/images/event2-checkin.jpg)
+![Ảnh check-in tham gia sự kiện Smart Plushies for Children](/images/4-EventParticipated/event5-smart-plushies-26-10.jpg)

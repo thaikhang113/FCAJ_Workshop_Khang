@@ -30,4 +30,4 @@ pre: " <b> 4.5. </b> "
 
 ## Participation Photos
 
-![Check-in photo at Smart Plushies for Children](/images/event2-checkin.jpg)
+![Check-in photo at Smart Plushies for Children](/images/4-EventParticipated/event5-smart-plushies-26-10.jpg)

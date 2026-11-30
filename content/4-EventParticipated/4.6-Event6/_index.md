@@ -30,4 +30,4 @@ pre: " <b> 4.6. </b> "
 
 ## Participation Photos
 
-![Check-in photo at AWS Student Community Day Vietnam 2026](/images/event5-checkin.jpg)
+![Check-in photo at AWS Student Community Day Vietnam 2026](/images/4-EventParticipated/event6-student-day-21-11.jpg)

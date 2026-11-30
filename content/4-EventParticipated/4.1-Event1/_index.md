@@ -33,4 +33,4 @@ pre: " <b> 4.1. </b> "
 
 Because the original group photo included over 300 attendees, the cropped portrait is slightly blurry; the original event photo is linked here: [Original Facebook event photo](https://www.facebook.com/photo?fbid=3259874814401506&set=pcb.2291343874963905).
 
-![Kickoff FCAJ Buildrathon 2026 check-in photo](/images/event1-checkin.png)
+![Kickoff FCAJ Buildrathon 2026 check-in photo](/images/4-EventParticipated/event1-kickoff-26-09.png)

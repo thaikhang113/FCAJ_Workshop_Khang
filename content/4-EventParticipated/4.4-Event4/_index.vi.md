@@ -34,4 +34,4 @@ pre: " <b> 4.4. </b> "
 
 ## Hình ảnh tham gia
 
-![Ảnh check-in tham gia Meetup First Cloud AI Journey ngày 24/10/2026](/images/event6-checkin.jpg)
+![Ảnh check-in tham gia Meetup First Cloud AI Journey ngày 24/10/2026](/images/4-EventParticipated/event4-meetup-24-10.jpg)

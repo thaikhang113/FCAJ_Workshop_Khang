@@ -30,4 +30,4 @@ pre: " <b> 4.3. </b> "
 
 ## Participation Photos
 
-![Check-in photo at Fireside Chat with Dr. Werner](/images/event4-checkin.jpg)
+![Check-in photo at Fireside Chat with Dr. Werner](/images/4-EventParticipated/event3-dr-werner-02-10.jpg)

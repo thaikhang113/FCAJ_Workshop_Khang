@@ -15,7 +15,7 @@ pre: " <b> 1.9. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | - Tìm hiểu khái niệm Serverless và AWS Lambda <br> - **Thực hành:** Tạo hàm Lambda cơ bản kết hợp EventBridge tự động bật/tắt EC2 theo lịch | 16/11/2026 | 16/11/2026 | <https://000022.awsfcaj.com/vi/> |
-| 3 | - Tìm hiểu kết nối AWS Lambda với S3 và DynamoDB <br> - **Thực hành:** Viết hàm Lambda đọc/ghi bảng DynamoDB và xử lý sự kiện từ S3 <br> - Cuối giờ phụ sắp xếp lại ghế trong phòng học giúp các anh chị trước khi ra về | 17/11/2026 | 17/11/2026 | <https://000078.awsfcaj.com/vi/> |
+| 3 | - **Lên văn phòng AWS (tầng 26 Bitexco):** Học tập và thực hành bài lab trực tiếp tại văn phòng <br> - Tìm hiểu kết nối AWS Lambda với S3 và DynamoDB <br> - **Thực hành:** Viết hàm Lambda đọc/ghi bảng DynamoDB và xử lý sự kiện từ S3 <br> - Cuối giờ phụ sắp xếp lại ghế trong phòng học giúp các anh chị trước khi ra về | 17/11/2026 | 17/11/2026 | <https://000078.awsfcaj.com/vi/> |
 | 4 | - Tìm hiểu dịch vụ Amazon API Gateway <br> - **Thực hành:** Tạo REST API trên API Gateway tích hợp với hàm AWS Lambda | 18/11/2026 | 18/11/2026 | <https://000066.awsfcaj.com/vi/> |
 | 5 | - **Thực hành kết nối Frontend với Serverless Backend:** <br>&emsp; + Cấu hình CORS và Deploy API trên API Gateway <br>&emsp; + Kết nối giao diện web tĩnh trên S3 gọi vào API Gateway | 19/11/2026 | 19/11/2026 | <https://000079.awsfcaj.com/vi/> |
 | 6 | - Tìm hiểu hàng đợi tin nhắn Amazon SQS và dịch vụ thông báo Amazon SNS <br> - **Thực hành:** Tạo SNS Topic và SQS Queue gửi/nhận tin nhắn thử nghiệm; thảo luận nhóm chọn đề tài Workshop | 20/11/2026 | 20/11/2026 | <https://000077.awsfcaj.com/vi/> <br> <https://000083.awsfcaj.com/vi/> |

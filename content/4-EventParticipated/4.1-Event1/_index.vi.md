@@ -33,4 +33,4 @@ pre: " <b> 4.1. </b> "
 
 Do ảnh chụp tập thể đông người tại hội trường nên ảnh cắt cận mặt hơi mờ, em đính kèm thêm [link ảnh gốc sự kiện trên Facebook](https://www.facebook.com/photo?fbid=3259874814401506&set=pcb.2291343874963905).
 
-![Ảnh tham gia sự kiện Kickoff FCAJ Buildrathon 2026](/images/event1-checkin.png)
+![Ảnh tham gia sự kiện Kickoff FCAJ Buildrathon 2026](/images/4-EventParticipated/event1-kickoff-26-09.png)
