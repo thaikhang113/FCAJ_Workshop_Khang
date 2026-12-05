@@ -39,7 +39,7 @@ The browser calls the Function URL. The API checks sessions/company scope and wr
 
 React 19/TypeScript/Vite/CSS frontend; Node.js 22 ESM backend. Local storage is SQLite; the cloud adapter uses DynamoDB/S3. Local/cloud data are not automatically synchronized. ISO 8601 publication dates survive JD edits and display in Asia/Ho_Chi_Minh. CVs are versioned; applications retain JD/rubric snapshots.
 
-**Baseline:** Basic at backup/basic-before-intermediate, commit 46b4cdc. **Current local:** main 2390f68, including R54/R55 profiles/themes. **Current AWS:** W62 application code 5f3bf15, two Node22/x86_64 Lambdas; API 512 MB/30 s, worker 512 MB/60 s. **Target:** approved cloud E2E, cloud document worker and matching V2 remain incomplete. **Future:** OCR/NLP/semantic and CDN after demonstrated need and measurement. These are not implemented outcomes.
+**Current source:** project repository [Match-JD-CV](https://github.com/HauTrungThanh/Match-JD-CV), branch `main`, revision `d350ca3a4cb40bd83214fe92adc490ac27f6a663`. **AWS:** existing website stack `jd-match-cv-demo` was updated on 1 December 2026 through change set `match-jd-cv-main-d350ca3-20261201`. The change-set name and CloudFormation status do not independently verify the running package hash. **Verification:** E2E evidence dated 30 November predates this update; HR CV download had an authentication failure, so it does not establish that the updated revision passed E2E. Do not report unmeasured work as complete.
 
 ### 5. Timeline & Milestones
 
@@ -47,7 +47,7 @@ React 19/TypeScript/Vite/CSS frontend; Node.js 22 ESM backend. Local storage is 
 |---|---|---|
 | Program orientation and AWS foundations | Weeks 1–2 | Planned: FCAJ Portal, AWS Console, IAM, S3, Lambda and DynamoDB. |
 | Project scope and application development | Weeks 3–9 | Planned: business requirements, data design and JD Match CV development. |
-| Testing and deployment | 30/11/2026 | Recorded local checks, CI results and an AWS stack update. |
+| Testing and deployment | 30 Nov–1 Dec 2026 | Partial E2E evidence was recorded on 30 November; the existing stack was updated through a change set on 1 December. No post-update E2E evidence is available. |
 
 ### 6. Budget Estimation
 
@@ -101,14 +101,13 @@ Lambda charges depend on requests and execution time, DynamoDB uses on-demand ca
 
 ### 8. Expected Outcomes
 
-A recruitment system with clear guest/candidate/HR workflows, private CVs, consistent criteria and forward-only status. Local lint/types/77 tests/build are recorded; W62 public canary exists, while authenticated cloud/worker E2E remains pending. Remaining outputs include demo/video, Calculator, a personally completed diagram, authentic daily records, and EN/VI documentation. No unmeasured savings, large-load performance, or model accuracy is promised.
+A recruitment system with visitor/candidate/HR workflows, private CV storage, versioned criteria, and status history. The report records an AWS stack update; post-update E2E verification and the HR CV download flow still need evidence. Remaining outputs include demo/video, Calculator, a personally completed diagram, authentic daily records, and EN/VI documentation. No unmeasured savings, large-load performance, or model accuracy is promised.
 
 ### References
 
-- [R55: lint, types, 77 tests, build](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/verification/2026-11-30-r55-check.txt)
-- [W62: AWS rollout and limits](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/AWS_ROLLOUT_2026-11-30.md)
-- [CI main](https://github.com/HauTrungThanh/JD-Match-Cv/actions/runs/46308106292)
-- [Worklog evidence index](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/worklog/EVIDENCE_INDEX.md)
+- [Match-JD-CV project repository at the reported revision](https://github.com/HauTrungThanh/Match-JD-CV/tree/d350ca3a4cb40bd83214fe92adc490ac27f6a663)
+- [Application API and authorization](https://github.com/HauTrungThanh/Match-JD-CV/blob/d350ca3a4cb40bd83214fe92adc490ac27f6a663/backend/api.mjs)
+- [PDF review worker](https://github.com/HauTrungThanh/Match-JD-CV/blob/d350ca3a4cb40bd83214fe92adc490ac27f6a663/backend/review-worker.mjs)
 - [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
 - [Lambda pricing](https://aws.amazon.com/lambda/pricing/)
 - [DynamoDB pricing](https://aws.amazon.com/dynamodb/pricing/on-demand/)

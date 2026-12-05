@@ -1,56 +1,29 @@
 ---
-title: "AWS deployment guide"
-date: 2026-11-30T00:00:00+07:00
+title: "Deploy the website to AWS"
+date: 2026-12-01T00:00:00+07:00
 weight: 4
 chapter: false
+aliases: ["/5-workshop/5.4-aws/5.4.1-preparation/"]
 pre: " <b> 5.4. </b> "
 ---
 
-### Objective
+Use the **AWS Management Console** to create both stacks, upload the package to S3 and open the website. Local commands are only for cloning the source, running locally and preparing the package. Use **AWS CloudShell** in the console when you need to create sample listings and accounts.
 
-Deploy JD Match CV from source to an HTTPS website on AWS, then trace public job browsing, candidate CV submission, and HR application review. Each child page provides actions, configuration, expected checks, and spaces for real evidence screenshots.
+### Before you begin: account and Region
 
-The system uses **AWS SAM / CloudFormation** to provision resources from `infra/template.yaml`. Console pages are for observing and verifying stack-managed resources; do not manually create duplicate functions, tables, or buckets.
+Open the [AWS Management Console](https://console.aws.amazon.com/) and sign in to your assigned lab account. Check the account name in the top right. Open the Region menu next to it and choose **Asia Pacific (Singapore)**, **ap-southeast-1**. Use the same account and region in the console and CloudShell throughout the lab.
 
-### Walkthrough
+![AWS Console region menu showing Asia Pacific (Singapore)](../../images/jd-match-cv/workshop/annotated/5-4-1-console-singapore-region.png)
 
-| Section | Instructions | Required output |
+| Step | Task | Result |
 | --- | --- | --- |
-| 5.4.1 | [Prepare the environment and authenticate]({{< relref "5-Workshop/5.4-AWS/5.4.1-preparation" >}}) | Correct revision, identity, region, and lab boundary |
-| 5.4.2 | [Validate and package the application]({{< relref "5-Workshop/5.4-AWS/5.4.2-package" >}}) | Passing local checks and complete Lambda package |
-| 5.4.3 | [Prepare the artifact bucket]({{< relref "5-Workshop/5.4-AWS/5.4.3-artifacts" >}}) | Private deployment bucket, encryption, and lifecycle |
-| 5.4.4 | [Create and execute a change set]({{< relref "5-Workshop/5.4-AWS/5.4.4-deploy" >}}) | Reviewed change set, completed stack, and Outputs |
-| 5.4.5 | [Verify DynamoDB, S3, and IAM]({{< relref "5-Workshop/5.4-AWS/5.4.5-data-access" >}}) | Table/index/stream, private CVs, and scoped permissions |
-| 5.4.6 | [Initialize the lab and open the website]({{< relref "5-Workshop/5.4-AWS/5.4.6-application" >}}) | Lab accounts, Function URL, web and API on one origin |
-| 5.4.7 | [Inspect asynchronous review]({{< relref "5-Workshop/5.4-AWS/5.4.7-worker" >}}) | Mapping, retries, failure queue, and review state |
-| 5.4.8 | [Run end-to-end checks]({{< relref "5-Workshop/5.4-AWS/5.4.8-end-to-end" >}}) | A synthetic CV traced through the application and AWS |
-| 5.4.9 | [Monitor and troubleshoot]({{< relref "5-Workshop/5.4-AWS/5.4.9-operations" >}}) | Logs, alarms, limits, rollback, and production retirement reference |
+| 5.4.1 | [Build and package locally]({{< relref "5-Workshop/5.4-AWS/5.4.1-package" >}}) | ZIP with the Lambda code |
+| 5.4.2 | [Create the deployment bucket]({{< relref "5-Workshop/5.4-AWS/5.4.2-artifacts" >}}) | Artifact stack reaches CREATE_COMPLETE |
+| 5.4.3 | [Upload the ZIP and create the website stack]({{< relref "5-Workshop/5.4-AWS/5.4.3-deploy" >}}) | Application stack reaches CREATE_COMPLETE |
+| 5.4.4 | [Read Outputs]({{< relref "5-Workshop/5.4-AWS/5.4.4-data-access" >}}) | Your lab table, CV bucket and URL |
+| 5.4.5 | [Load data and open the site]({{< relref "5-Workshop/5.4-AWS/5.4.5-application" >}}) | Your website shows sample jobs |
+| 5.4.6 | [CV review flow]({{< relref "5-Workshop/5.4-AWS/5.4.6-worker" >}}) | Worker is connected to DynamoDB Streams |
+| 5.4.7 | [Run the scenario]({{< relref "5-Workshop/5.4-AWS/5.4.7-end-to-end" >}}) | Candidate submits a PDF and HR updates its status |
+| 5.4.8 | [Troubleshoot]({{< relref "5-Workshop/5.4-AWS/5.4.8-operations" >}}) | Find the relevant Events and logs |
 
-### Scope and configuration
-
-This guide uses **Asia Pacific (Singapore), `ap-southeast-1`**. A fresh lab is named `jd-match-cv-workshop`; the existing deployment is `jd-match-cv-demo`. Work only in the approved environment. Resource changes, IAM changes, seeding, and write tests require scope and cost review before execution.
-
-| Component | Template configuration |
-| --- | --- |
-| API Lambda and Function URL | Node.js 22, 512 MB, x86_64, 30-second timeout; `AuthType: NONE`, application session and authorization checks |
-| DynamoDB | On-demand, `key` partition key, `scope` and `secondary` GSIs, `expires` TTL |
-| CV/logo S3 | Private, Block Public Access, SSE-S3, BucketOwnerEnforced, TLS-only |
-| Review worker | `EnableAsyncReview=true`; 512 MB, x86_64, 60-second timeout; separate IAM role |
-| DynamoDB Streams | `KEYS_ONLY`; mapping filters application INSERT events with `application:` prefix |
-| SQS | Mapping failure destination, 14-day retention, SQS-managed encryption |
-| CloudWatch | Two log groups with seven-day retention; three alarms for errors, backlog, and failed records |
-
-CloudFront, API Gateway, VPC, NAT Gateway, Cognito, and NLP are outside this version. The API Lambda serves both frontend and API traffic.
-
-### Reading the evidence
-
-Production screenshots from **30 November 2026** document observed state; verified tool versions and packaging outputs are recorded in Sections 5.4.1–5.4.2. Narrow/portrait screenshots retain their original aspect ratio; turquoise rectangles appear only on selected images with clearly identifiable targets. Recapture at desktop viewport, retain context, redact sensitive data, and use synthetic data. Exclude passwords, access keys, tokens, cookies, and personal CVs.
-
-The **30 November 2026** record confirms the existing stack is `UPDATE_COMPLETE`, both Lambda package hashes match, and 16 public/guest checks passed. A later run recorded a synthetic PDF through S3, DynamoDB, the review worker and an HR status update; run 2 confirmed the candidate saw the update and one in-app notification. **E2E acceptance remains PARTIAL:** HR's original CV download returned a sign-in error. Cross-company access, email/SNS delivery, load, recovery and the running code hash versus the newer package remain unverified.
-
-### References
-
-- [Project AWS template](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/infra/template.yaml)
-- [Repository deployment guide](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/DEPLOY-AWS.md)
-- [30 November 2026 rollout record](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/AWS_ROLLOUT_2026-11-30.md)
-- [Deploying with AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/using-sam-cli-deploy.html)
+Screenshots from the team's AWS deployment show where to click. Always use resource names from your own stack.

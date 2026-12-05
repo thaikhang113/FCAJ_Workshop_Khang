@@ -1,54 +1,66 @@
 ---
-title: "Triển khai local"
-date: 2026-11-30T00:00:00+07:00
+title: "Clone, build và chạy local"
+date: 2026-12-01T00:00:00+07:00
 weight: 3
 chapter: false
 pre: " <b> 5.3. </b> "
 ---
 
-### Bước 1 — Lấy đúng phiên bản nguồn
+### 1. Tạo thư mục và clone
 
-Chạy trong thư mục cha trống. Clone tạo thư mục local, không triển khai AWS.
+Mở **PowerShell**. Chạy từng dòng. Có thể đổi **$HOME\workshops** thành thư mục có quyền ghi, như **D:\FCJ**. Mốc commit bên dưới là bản công khai dùng xuyên suốt workshop.
 
 ```powershell
-git clone https://github.com/HauTrungThanh/JD-Match-Cv.git
-cd JD-Match-Cv
-git checkout 2390f6897a3f830c53497370ea0a9df41a280e0e
-node --version
+New-Item -ItemType Directory -Path "$HOME\workshops" -Force
+```
+
+```powershell
+Set-Location "$HOME\workshops"
+```
+
+```powershell
+git clone https://github.com/HauTrungThanh/Match-JD-CV.git
+```
+
+```powershell
+Set-Location Match-JD-CV
+```
+
+```powershell
+git switch --detach 0dd11ef787d884475cca59b8dee3d38e0ce78331
+```
+
+```powershell
+git rev-parse HEAD
+```
+
+### 2. Cài thư viện và chạy demo
+
+Đứng trong **Match-JD-CV**, cạnh **package.json**:
+
+```powershell
 npm.cmd ci --ignore-scripts
-npm.cmd run check
+```
+
+```powershell
 npm.cmd run demo
 ```
 
-Mở [http://127.0.0.1:4175/](http://127.0.0.1:4175/). Demo tạo dữ liệu/tài khoản giả tại máy nhận; không chép DB/CV tác giả và không chứng minh phân quyền cloud. Kết quả kiểm tra tại phiên bản này gồm 77 tests thành công.
+Đợi PowerShell in địa chỉ [http://127.0.0.1:4175/](http://127.0.0.1:4175/). Giữ cửa sổ đó mở rồi mở địa chỉ trong trình duyệt. Chọn **Việc làm** để xem tin mẫu.
 
-### Bước 2 — Xem công khai
+### 3. Đăng nhập vào bản demo
 
-Thử tìm kiếm, lọc địa điểm/kinh nghiệm, phân trang và chi tiết công ty. Mở cùng JD từ card và kiểm tra ngày đăng/hạn nộp nhất quán. Payload công khai không được có rubric hoặc dữ liệu ứng viên.
+Trên website local, bấm **Đăng nhập** ở góc trên bên phải. Bên dưới form, tìm **Đăng nhập nhanh bản demo**, rồi chọn **Ứng viên demo** hoặc **Nhà tuyển dụng demo**. Cách này không cần mở tệp hoặc gõ mật khẩu.
 
-### Bước 3 — Luồng ứng viên
+Nếu muốn đăng nhập bằng form, mở **File Explorer → thư mục Match-JD-CV bạn vừa clone → .local → demo-ui**. Nếu clone vào **D:\FCJ**, đường dẫn là **D:\FCJ\Match-JD-CV\.local\demo-ui**.
 
-Dùng ứng viên demo local. Xem hồ sơ trước khi sửa; kiểm tra CV library riêng và gợi ý việc mặc định tắt. Nộp PDF giả vào JD, ghi application ID và kiểm tra snapshot JD/trạng thái. Upload thành công không chứng minh CV đúng sự thật hoặc mô hình semantic chính xác.
+| Tệp | Tài khoản |
+| --- | --- |
+| **candidate-access.txt** | Ứng viên demo |
+| **admin-access.txt** | Nhà tuyển dụng demo |
 
-### Bước 4 — Luồng HR
+Trong mỗi tệp, dòng đầu là email, dòng thứ hai là mật khẩu. Lệnh **npm.cmd run demo** tự tạo thư mục và các tệp trên máy bạn khi khởi động lần đầu. Chúng không có sẵn trong bản clone và không cần cài ChatGPT. Nếu chưa thấy thư mục hoặc nút đăng nhập nhanh, kiểm tra bạn đang ở đúng thư mục chứa **package.json**, demo đã khởi động thành công và trình duyệt đang mở đúng cổng **4175**.
 
-Chuyển HR demo local. Lọc danh sách tin dài, mở đơn, xem thông tin hồ sơ được phép và CV của chính đơn đó. Chuyển trạng thái tiến tới; quay về mốc cũ phải bị chặn. Tài khoản thật giữ company scope; demo nhiều tin không phải policy production.
+### 4. Chuyển sang AWS
 
-### Bước 5 — Lưu bằng chứng thật
-
-Ghi phiên bản mã nguồn, Node.js, thời gian chạy, kích thước PDF giả và kết quả từng bước. Lưu ảnh giao diện và log kiểm tra sau khi thực hiện, loại bỏ dữ liệu cá nhân trước khi chia sẻ.
-
-### Xử lý sự cố
-
-| Triệu chứng | Kiểm tra |
-|---|---|
-| Lỗi Node SQLite/module | Dùng Node >=22.13 và lockfile đã pin. |
-| Cổng bị chiếm | Xác minh process trước khi dừng; npm start hỗ trợ --port theo README. |
-| Cloud không có nút demo | Đúng thiết kế: shortcut bị tắt, dùng account được phép. |
-| PDF không có chữ đọc được | Scan/mã hóa/tệp lỗi cần xem thủ công; chưa có OCR. |
-| Cloud vẫn UI cũ | R54/R55 mới chỉ local theo biên bản, không tự đồng bộ. |
-
-### Tài liệu tham khảo
-
-- [README đã pin](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/README.md)
-- [Biên bản UI R55](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/verification/2026-11-30-r55-ui.md)
+Ấn **Ctrl+C** để dừng demo. Giữ nguyên thư mục **Match-JD-CV** và sang [5.4 — Triển khai website lên AWS]({{< relref "5-Workshop/5.4-AWS" >}}). Bạn sẽ build lại từ cùng source và tạo dữ liệu mẫu riêng trên AWS.

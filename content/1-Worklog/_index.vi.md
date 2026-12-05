@@ -28,6 +28,6 @@ Trong quá trình thực tập **12 tuần** (từ ngày **21/09/2026** đến n
 
 **Tuần 10:** [Làm quen với Docker, Amazon ECR, Amazon ECS và chuẩn bị Proposal, Blog nhóm](1.10-week10/)
 
-**Tuần 11:** [Nộp Workshop (30/11) và kế hoạch dự kiến học Amazon Cognito, ElastiCache](1.11-week11/)
+**Tuần 11:** [Kiểm thử AWS E2E, nộp Workshop (30/11), học Amazon Cognito, ElastiCache và cập nhật báo cáo](1.11-week11/)
 
 **Tuần 12:** [Kế hoạch dự kiến: Tìm hiểu AWS CloudFormation cơ bản, ôn tập kiến thức và hoàn tất thực tập](1.12-week12/)

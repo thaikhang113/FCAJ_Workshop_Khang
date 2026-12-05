@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900" role="img" aria-labelledby="title desc">
+  <title id="title">Gói Lambda và kết quả SAM validate</title>
+  <desc id="desc">Gói .aws-build được tạo từ nhánh feat/auth-profile-docs. SAM CLI xác nhận template hợp lệ; không có tài nguyên AWS nào được tạo hoặc cập nhật.</desc>
+  <defs><style>
+    .bg{fill:#f4f6f9}.term{fill:#1e2430}.navy{fill:#172b4d;font-family:Arial,sans-serif}.muted{fill:#53657d;font-family:Arial,sans-serif}.mono{font-family:Consolas,'Courier New',monospace}.cmd{font-size:21px;fill:#d6deeb}.out{font-size:23px;fill:#fff}.small{font-size:20px}.body{font-size:24px}.title{font-size:39px;font-weight:bold}.green{stroke:#15803d;fill:none;stroke-width:3}.blue{stroke:#2563a6;fill:none;stroke-width:3}.amber{stroke:#c47b00;fill:none;stroke-width:3}.badge{fill:#1e2430;stroke:#2563a6;stroke-width:3}.num{fill:#fff;font:bold 18px Arial,sans-serif;text-anchor:middle}
+  </style></defs>
+  <rect class="bg" width="1800" height="900"/>
+  <text x="70" y="76" class="navy title">5.4.2 — GÓI TRIỂN KHAI VÀ SAM</text>
+  <text x="70" y="118" class="muted body">Local artifact · feat/auth-profile-docs · f606681 · 01/12/2026</text>
+  <rect x="70" y="155" width="1660" height="625" rx="15" class="term"/>
+
+  <circle cx="120" cy="235" r="21" class="badge"/><text x="120" y="242" class="num">1</text>
+  <text x="162" y="228" class="cmd mono">npm.cmd run package:aws</text>
+  <rect x="150" y="248" width="1490" height="60" rx="8" class="green"/>
+  <text x="180" y="287" class="out mono">AWS artifact ready: .aws-build</text>
+
+  <circle cx="120" cy="365" r="21" class="badge"/><text x="120" y="372" class="num">2</text>
+  <text x="162" y="358" class="cmd mono">Top-level entries</text>
+  <rect x="150" y="378" width="1490" height="112" rx="8" class="blue"/>
+  <text x="180" y="421" class="out mono">backend  ·  dist  ·  node_modules  ·  shared</text>
+  <text x="180" y="462" class="out mono">package-lock.json  ·  package.json</text>
+
+  <circle cx="120" cy="548" r="21" class="badge"/><text x="120" y="555" class="num">3</text>
+  <text x="162" y="541" class="cmd mono">sam validate --lint --template-file infra/template.yaml --region ap-southeast-1</text>
+  <rect x="150" y="561" width="1490" height="72" rx="8" class="green"/>
+  <text x="180" y="607" class="out mono">infra/template.yaml is a valid SAM Template  ·  exit code 0</text>
+
+  <rect x="150" y="672" width="1490" height="68" rx="9" class="amber"/>
+  <text x="180" y="714" class="navy small">Template blob trùng main d350ca3 · ảnh này xác nhận package local, không chứng minh đã deploy.</text>
+  <text x="70" y="835" class="muted small">Output gói và kiểm tra SAM được ghi nhận từ nhánh f606681. Không tạo stack, không gọi Execute và không đổi tài nguyên AWS.</text>
+</svg>

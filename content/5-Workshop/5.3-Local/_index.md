@@ -1,54 +1,66 @@
 ---
-title: "Local implementation"
-date: 2026-11-30T00:00:00+07:00
+title: "Clone, build and run locally"
+date: 2026-12-01T00:00:00+07:00
 weight: 3
 chapter: false
 pre: " <b> 5.3. </b> "
 ---
 
-### Step 1 — Get the recorded source
+### 1. Create a folder and clone
 
-Run in an empty parent directory. Clone creates a local folder; it does not deploy AWS.
+In **PowerShell**, run each line separately. Replace **$HOME\workshops** with a writable directory such as **D:\FCJ** if preferred. The checkout below pins the public revision used throughout the workshop.
 
 ```powershell
-git clone https://github.com/HauTrungThanh/JD-Match-Cv.git
-cd JD-Match-Cv
-git checkout 2390f6897a3f830c53497370ea0a9df41a280e0e
-node --version
+New-Item -ItemType Directory -Path "$HOME\workshops" -Force
+```
+
+```powershell
+Set-Location "$HOME\workshops"
+```
+
+```powershell
+git clone https://github.com/HauTrungThanh/Match-JD-CV.git
+```
+
+```powershell
+Set-Location Match-JD-CV
+```
+
+```powershell
+git switch --detach 0dd11ef787d884475cca59b8dee3d38e0ce78331
+```
+
+```powershell
+git rev-parse HEAD
+```
+
+### 2. Install dependencies and start the demo
+
+From **Match-JD-CV**, next to **package.json**:
+
+```powershell
 npm.cmd ci --ignore-scripts
-npm.cmd run check
+```
+
+```powershell
 npm.cmd run demo
 ```
 
-Open [http://127.0.0.1:4175/](http://127.0.0.1:4175/). Demo generates fictional data and local accounts on the receiving machine. It does not copy the author's DB/CVs or prove cloud authorization. The recorded quality checks for this revision include 77 successful tests.
+Wait until PowerShell prints [http://127.0.0.1:4175/](http://127.0.0.1:4175/). Keep that window open and open the address in your browser. Choose **Việc làm** (Jobs) to browse sample listings.
 
-### Step 2 — Public browsing
+### 3. Sign in to the local demo
 
-Use search, location/experience filters, pagination and company details. Open the same JD from a card and verify publication/deadline consistency. Public payloads must omit private criteria and candidate data.
+On the local site, choose **Đăng nhập** (Sign in) in the top right. Below the form, find **Đăng nhập nhanh bản demo** (Quick demo sign-in), then choose **Ứng viên demo** (Demo candidate) or **Nhà tuyển dụng demo** (Demo recruiter). You do not need to open a file or type a password.
 
-### Step 3 — Candidate workflow
+To use the sign-in form instead, open **File Explorer → your Match-JD-CV clone → .local → demo-ui**. For example, if you cloned into **D:\FCJ**, the path is **D:\FCJ\Match-JD-CV\.local\demo-ui**.
 
-Use the local demo candidate. View the profile before editing; check the separate CV library and recommendation opt-in (off by default). Submit a synthetic PDF to a JD, retain its application ID, and inspect the JD snapshot/status. No CV truthfulness or semantic-model accuracy is established by a successful upload.
+| File | Account |
+| --- | --- |
+| **candidate-access.txt** | Demo candidate |
+| **admin-access.txt** | Demo recruiter |
 
-### Step 4 — HR workflow
+The first line of either file is the email and the second is the password. **npm.cmd run demo** creates the directory and files on your own computer on first startup. They are not part of the Git clone, and you do not need ChatGPT installed. If the folder or quick sign-in buttons are missing, check that you ran the demo next to **package.json**, that it started successfully and that your browser is on port **4175**.
 
-Switch to local HR demo. Filter the long demo job list, open an application, view authorized profile information and the CV for that application. Advance a status; attempting to return to a prior milestone must be rejected. A real HR account must remain company-scoped; demo breadth is not a production permission policy.
+### 4. Move on to AWS
 
-### Step 5 — Capture authentic evidence
-
-Record the source revision, Node.js version, execution time, synthetic PDF size and step results. Save screenshots and check logs after running the workflow, removing personal data before sharing.
-
-### Troubleshooting
-
-| Symptom | Check |
-|---|---|
-| Node SQLite/module errors | Use Node >=22.13 and the pinned lockfile. |
-| Port already used | Inspect the process before stopping it; use documented --port on npm start for another port. |
-| No demo shortcut on cloud | Expected: cloud demo bypass is disabled; use an authorized account. |
-| PDF has no usable text | A scanned/encrypted/malformed file may require manual review; OCR is not claimed. |
-| Old cloud UI | R54/R55 are local-only in the recorded cloud version; do not assume sync. |
-
-### References
-
-- [Pinned README](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/README.md)
-- [R55 UI record](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/verification/2026-11-30-r55-ui.md)
+Press **Ctrl+C** to stop the demo. Stay in **Match-JD-CV**, then go to [5.4 — Deploy the website to AWS]({{< relref "5-Workshop/5.4-AWS" >}}). You will rebuild the same source and create separate sample data on AWS.

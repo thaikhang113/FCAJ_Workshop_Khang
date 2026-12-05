@@ -28,6 +28,6 @@ During my **12-week** internship (from **21/09/2026** to **21/12/2026**) in the 
 
 **Week 10:** [Getting started with Docker, Amazon ECR, Amazon ECS, and preparing team Proposal & Blogs](1.10-week10/)
 
-**Week 11:** [Workshop submission (30/11) and planned study of Amazon Cognito, ElastiCache](1.11-week11/)
+**Week 11:** [AWS E2E verification, Workshop submission (30/11), studying Amazon Cognito, ElastiCache, and updating the report](1.11-week11/)
 
 **Week 12:** [Planned schedule: Learning basic AWS CloudFormation, reviewing knowledge, and wrapping up the internship](1.12-week12/)

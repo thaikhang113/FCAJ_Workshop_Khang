@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Chi phí theo số request đọc hàng ngày</title>
+  <desc id="desc">Mô hình On-Demand trước thuế và credit: một người, 500 người hoặc 1.000 người thực hiện một request đọc mỗi ngày trong 30 ngày.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fff}.ink{fill:#172b4d;font-family:Arial,sans-serif}.muted{fill:#53657d;font-family:Arial,sans-serif}.blue{stroke:#2563a6;fill:none}.orange{stroke:#d97706;fill:none}.rule{stroke:#d7dee8;stroke-width:2}.outline{stroke-width:3;fill:none}.badge{fill:#fff;stroke:#2563a6;stroke-width:3}.num{fill:#2563a6;font:bold 19px Arial,sans-serif;text-anchor:middle}.tiny{font:18px Arial,sans-serif}.small{font:21px Arial,sans-serif}.body{font:25px Arial,sans-serif}.head{font:bold 31px Arial,sans-serif}.title{font:bold 42px Arial,sans-serif}.cost{font:bold 43px Arial,sans-serif}.label{font:bold 22px Arial,sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1600" height="900"/>
+  <text x="70" y="80" class="ink title">CHI PHÍ THEO LƯỢT TRUY CẬP</text>
+  <text x="70" y="122" class="muted small">Mỗi người gửi 1 request đọc/ngày × 30 ngày · giá Singapore On-Demand · trước thuế, Free Tier và credit</text>
+
+  <rect x="70" y="165" width="1460" height="250" rx="18" fill="#f8fafc" stroke="#d7dee8" stroke-width="2"/>
+  <text x="105" y="212" class="ink head">Mỗi request đọc</text>
+  <circle cx="120" cy="272" r="22" class="badge"/><text x="120" y="279" class="num">1</text>
+  <text x="160" y="280" class="ink body">Lambda 512 MB · 200 ms</text>
+  <circle cx="490" cy="272" r="22" class="badge"/><text x="490" y="279" class="num">2</text>
+  <text x="530" y="280" class="ink body">DynamoDB: 1 strong read · 1 KB</text>
+  <circle cx="1010" cy="272" r="22" class="badge"/><text x="1010" y="279" class="num">3</text>
+  <text x="1050" y="280" class="ink body">Response 50 KB · log 5 KB</text>
+  <line x1="105" y1="318" x2="1495" y2="318" class="rule"/>
+  <text x="105" y="365" class="muted small">Chi phí biến đổi cho 1 request</text>
+  <rect x="475" y="331" width="395" height="58" rx="10" class="blue outline"/>
+  <text x="510" y="371" class="ink cost">$0.00001151442</text>
+  <text x="910" y="367" class="muted small">Phần nền mỗi tháng: 1 GB DynamoDB + 2,1 GB S3 = $0.3375</text>
+
+  <g>
+    <rect x="70" y="455" width="455" height="270" rx="16" fill="#fff" stroke="#2563a6" stroke-width="3"/>
+    <circle cx="112" cy="502" r="22" class="badge"/><text x="112" y="509" class="num">4</text>
+    <text x="152" y="511" class="ink head">1 người</text>
+    <text x="105" y="565" class="muted small">30 requests/tháng</text>
+    <text x="105" y="612" class="muted tiny">Phí request: $0.0003454326</text>
+    <rect x="105" y="637" width="385" height="63" rx="10" class="blue outline"/>
+    <text x="133" y="681" class="ink cost">$0.34/tháng</text>
+  </g>
+  <g>
+    <rect x="572" y="455" width="455" height="270" rx="16" fill="#fff" stroke="#2563a6" stroke-width="3"/>
+    <circle cx="614" cy="502" r="22" class="badge"/><text x="614" y="509" class="num">5</text>
+    <text x="654" y="511" class="ink head">500 người đồng thời</text>
+    <text x="607" y="565" class="muted small">15.000 requests/tháng</text>
+    <text x="607" y="612" class="muted tiny">Một đợt 500 requests: $0.00575721</text>
+    <rect x="607" y="637" width="385" height="63" rx="10" class="blue outline"/>
+    <text x="635" y="681" class="ink cost">$0.51/tháng</text>
+  </g>
+  <g>
+    <rect x="1075" y="455" width="455" height="270" rx="16" fill="#fff" stroke="#d97706" stroke-width="3"/>
+    <circle cx="1117" cy="502" r="22" class="badge"/><text x="1117" y="509" class="num">6</text>
+    <text x="1157" y="511" class="ink head">1.000 người đồng thời</text>
+    <text x="1110" y="565" class="muted small">30.000 requests/tháng</text>
+    <text x="1110" y="612" class="muted tiny">Một đợt 1.000 requests: $0.01151442</text>
+    <rect x="1110" y="637" width="385" height="63" rx="10" class="orange outline"/>
+    <text x="1138" y="681" class="ink cost">$0.68/tháng</text>
+  </g>
+
+  <line x1="70" y1="770" x2="1530" y2="770" class="rule"/>
+  <text x="70" y="814" class="ink small">Mô hình không gồm upload CV, request S3, worker, SQS, alarm, retry hoặc các request giao diện khác.</text>
+  <text x="70" y="850" class="muted tiny">Dự toán theo input Calculator và snapshot giá AWS; không phải hóa đơn, benchmark hay cam kết chịu tải. Xem JSON chi tiết trong report.</text>
+</svg>

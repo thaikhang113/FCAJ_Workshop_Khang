@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="980" viewBox="0 0 1800 980" role="img" aria-labelledby="title desc">
+  <title id="title">Kết quả kiểm tra phiên bản công cụ JD Match CV</title>
+  <desc id="desc">Bản dựng từ output lệnh thực tế ngày 1 tháng 12 năm 2026: revision main, Git, Node.js, npm, AWS CLI và SAM CLI.</desc>
+  <defs><style>
+    .bg{fill:#f4f6f9}.panel{fill:#fff;stroke:#d5dde8;stroke-width:2}.navy{fill:#172b4d;font-family:Arial,sans-serif}.muted{fill:#53657d;font-family:Arial,sans-serif}.mono{font-family:Consolas,'Courier New',monospace}.small{font-size:20px}.body{font-size:23px}.cmd{font-size:21px;fill:#d6deeb}.out{font-size:23px;fill:#fff}.head{font-size:31px;font-weight:bold}.title{font-size:40px;font-weight:bold}.green{stroke:#15803d;fill:none;stroke-width:3}.blue{stroke:#2563a6;fill:none;stroke-width:3}.amber{stroke:#c47b00;fill:none;stroke-width:3}.term{fill:#1e2430}.badge{fill:#1e2430;stroke:#2563a6;stroke-width:3}.num{fill:#fff;font:bold 18px Arial,sans-serif;text-anchor:middle}
+  </style></defs>
+  <rect class="bg" width="1800" height="980"/>
+  <text x="70" y="76" class="navy title">5.4.1 — PHIÊN BẢN CÔNG CỤ ĐÃ KIỂM TRA</text>
+  <text x="70" y="118" class="muted body">Windows · 01/12/2026 · nguồn mã: Match-JD-CV main · commit d350ca3</text>
+  <rect x="70" y="155" width="1660" height="670" rx="15" class="term"/>
+
+  <circle cx="113" cy="215" r="20" class="badge"/><text x="113" y="222" class="num">1</text>
+  <text x="155" y="207" class="cmd mono">git rev-parse main</text>
+  <rect x="145" y="222" width="1500" height="50" rx="7" class="green"/>
+  <text x="170" y="256" class="out mono">d350ca3a4cb40bd83214fe92adc490ac27f6a663</text>
+
+  <circle cx="113" cy="325" r="20" class="badge"/><text x="113" y="332" class="num">2</text>
+  <text x="155" y="318" class="cmd mono">git --version</text>
+  <rect x="145" y="333" width="720" height="50" rx="7" class="green"/>
+  <text x="170" y="367" class="out mono">git version 2.56.0.windows.4</text>
+
+  <circle cx="113" cy="435" r="20" class="badge"/><text x="113" y="442" class="num">3</text>
+  <text x="155" y="428" class="cmd mono">node --version</text>
+  <rect x="145" y="443" width="520" height="50" rx="7" class="green"/>
+  <text x="170" y="477" class="out mono">v26.13.0  ✓ yêu cầu ≥ 22.13.0</text>
+
+  <circle cx="913" cy="325" r="20" class="badge"/><text x="913" y="332" class="num">4</text>
+  <text x="955" y="318" class="cmd mono">npm.cmd --version</text>
+  <rect x="945" y="333" width="500" height="50" rx="7" class="green"/>
+  <text x="970" y="367" class="out mono">11.20.0</text>
+
+  <circle cx="913" cy="435" r="20" class="badge"/><text x="913" y="442" class="num">5</text>
+  <text x="955" y="428" class="cmd mono">AWS CLI executable --version</text>
+  <rect x="945" y="443" width="720" height="50" rx="7" class="green"/>
+  <text x="970" y="477" class="out mono">aws-cli/2.42.7 · Windows/11 · AMD64</text>
+
+  <circle cx="913" cy="545" r="20" class="badge"/><text x="913" y="552" class="num">6</text>
+  <text x="955" y="538" class="cmd mono">SAM CLI executable --version</text>
+  <rect x="945" y="553" width="720" height="50" rx="7" class="green"/>
+  <text x="970" y="587" class="out mono">SAM CLI, version 1.174.1</text>
+
+  <rect x="145" y="635" width="1520" height="120" rx="10" class="amber"/>
+  <text x="175" y="680" class="navy head">Lưu ý Path</text>
+  <text x="175" y="717" class="navy small">Shell ghi nhận không phân giải tên lệnh aws/sam; phiên bản đã xác minh bằng file cài đặt thực.</text>
+  <text x="175" y="746" class="navy small">Trên PowerShell dùng để triển khai, kiểm tra Path và mở cửa sổ mới nếu aws hoặc sam chưa chạy được.</text>
+  <text x="70" y="880" class="muted small">Bản trình bày vector từ output CLI đã ghi nhận; không phải ảnh chụp giao diện PowerShell. Không có thông tin đăng nhập trong hình.</text>
+</svg>

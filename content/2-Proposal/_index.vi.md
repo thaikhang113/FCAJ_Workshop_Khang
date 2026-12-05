@@ -6,17 +6,17 @@ chapter: false
 pre: " <b> 2. </b> "
 ---
 
-# JD Match CV — Nền tảng tuyển dụng serverless
+# JD Match CV — Nền tảng tuyển dụng không máy chủ (serverless)
 
-### 1. Executive Summary
+### 1. Tóm tắt đề xuất
 
-JD Match CV hỗ trợ khách tra cứu việc, ứng viên quản lý CV và nộp đơn, HR quản lý tuyển dụng theo công ty. Mục tiêu là tập trung JD, phiên bản hồ sơ, trạng thái và trao đổi để HR có đủ thông tin đối chiếu. Phương pháp đang hoạt động là rubric/từ khóa và bằng chứng văn bản, cần người tuyển dụng xác nhận. Không công bố mô hình NLP đã triển khai hoặc điểm chính xác chưa đo.
+JD Match CV hỗ trợ khách tra cứu việc, ứng viên quản lý CV và nộp đơn, nhân sự tuyển dụng quản lý hồ sơ theo công ty. Mục tiêu là tập trung JD, phiên bản hồ sơ, trạng thái và trao đổi để bộ phận nhân sự có đủ thông tin đối chiếu. Phương pháp hiện dùng bộ tiêu chí, từ khóa và bằng chứng văn bản; người tuyển dụng cần xác nhận kết quả. Báo cáo không tuyên bố đã triển khai mô hình NLP hoặc đạt độ chính xác chưa được đo.
 
-### 2. Problem Statement
+### 2. Vấn đề cần giải quyết
 
-CV và JD thường nằm ở nhiều nơi; thay tiêu chí khi đã nhận hồ sơ làm việc đánh giá mất nhất quán. Chia sẻ CV không đúng quyền gây rủi ro riêng tư. Điểm từ khóa cũng không xác minh được ứng viên khai đúng kinh nghiệm. Phạm vi đồ án giải quyết luồng dữ liệu, quyền và khả năng truy vết; HR quyết định tuyển dụng và xác minh thông tin.
+CV và JD thường nằm ở nhiều nơi; thay tiêu chí sau khi nhận hồ sơ khiến việc đánh giá thiếu nhất quán. Chia sẻ CV sai quyền gây rủi ro riêng tư. Điểm từ khóa không xác minh được ứng viên khai đúng kinh nghiệm. Đồ án tập trung giải quyết luồng dữ liệu, quyền truy cập và khả năng truy vết; bộ phận nhân sự xác minh thông tin và quyết định tuyển dụng.
 
-### 3. Solution Architecture
+### 3. Kiến trúc giải pháp
 
 ![JD Match CV — kiến trúc triển khai](../../images/jd-match-cv/current-architecture-draft.svg)
 
@@ -24,32 +24,32 @@ CV và JD thường nằm ở nhiều nơi; thay tiêu chí khi đã nhận hồ
 
 | Thành phần | Lựa chọn và lý do |
 |---|---|
-| AWS Lambda / Function URL | API và web chung origin; mô hình trả theo sử dụng, ứng dụng tự xác thực. AuthType NONE không có nghĩa mọi API đều được truy cập. |
-| Amazon DynamoDB | Metadata tài khoản, công ty, JD, đơn; hai GSI scope/secondary, on-demand và Streams. |
-| Amazon S3 | CV/logo private, Block Public Access và SSE-S3; gói triển khai ở bucket riêng. |
+| AWS Lambda / Function URL | API và web chung origin; chi phí tính theo mức sử dụng, ứng dụng tự xác thực. AuthType NONE không có nghĩa mọi API đều được truy cập. |
+| Amazon DynamoDB | Lưu siêu dữ liệu tài khoản, công ty, JD và đơn ứng tuyển; dùng hai GSI theo phạm vi và mục đích phụ, chế độ on-demand và DynamoDB Streams. |
+| Amazon S3 | CV/logo lưu riêng tư, Block Public Access và SSE-S3; gói triển khai ở bucket riêng. |
 | AWS IAM | API và worker có execution role riêng, quyền theo bảng/index/prefix cần dùng. |
-| Amazon CloudWatch | Logs giữ 7 ngày, metrics và ba alarm; alarm hiện chưa có action gửi thông báo. |
-| Amazon SQS | Nhận thông tin lỗi sau retry/tuổi event của stream mapping; không phải queue tiếp nhận toàn bộ CV. |
-| AWS CloudFormation / AWS SAM | Hạ tầng có template, artifact và change set có thể review. |
-| AWS Budgets | Cảnh báo account 5 USD/tháng, không tự ngắt chi tiêu. |
+| Amazon CloudWatch | Nhật ký lưu 7 ngày, chỉ số giám sát và ba cảnh báo; các cảnh báo hiện chưa có hành động gửi thông báo. |
+| Amazon SQS | Nhận thông tin lỗi sau các lần thử lại hoặc khi sự kiện vượt thời gian xử lý của stream mapping; đây không phải hàng đợi tiếp nhận toàn bộ CV. |
+| AWS CloudFormation / AWS SAM | Mẫu hạ tầng, gói triển khai và change set để xem xét trước khi áp dụng. |
+| AWS Budgets | Cảnh báo tài khoản 5 USD/tháng, không tự ngắt chi tiêu. |
 
-Luồng chính: trình duyệt gọi Function URL; API kiểm tra phiên và company scope, lưu tệp S3 và metadata DynamoDB. Application INSERT phù hợp bộ lọc làm Streams kích hoạt review worker. Worker đọc PDF và snapshot tiêu chí, cập nhật kết quả có điều kiện. CloudWatch quan sát; SQS nhận metadata lỗi không xử lý được. Không có API Gateway, CloudFront, VPC hoặc NAT Gateway trong kiến trúc triển khai này.
+Luồng chính: trình duyệt gọi Function URL; API kiểm tra phiên và phạm vi công ty, lưu tệp trong S3 cùng siêu dữ liệu trong DynamoDB. Bản ghi Application INSERT khớp bộ lọc sẽ kích hoạt DynamoDB Streams và worker xử lý. Worker đọc PDF cùng bản chụp tiêu chí tại thời điểm nộp, rồi cập nhật kết quả theo điều kiện. CloudWatch giám sát; SQS nhận siêu dữ liệu của lỗi không xử lý được. Kiến trúc đã triển khai không có API Gateway, CloudFront, VPC hoặc NAT Gateway.
 
-### 4. Technical Implementation
+### 4. Triển khai kỹ thuật
 
-Frontend React 19/TypeScript/Vite/CSS; backend Node.js 22 ESM. Local dùng SQLite, cloud dùng DynamoDB/S3 qua adapter. Dữ liệu local và cloud không tự đồng bộ. Ngày đăng ISO 8601 giữ nguyên khi sửa JD, định dạng theo Asia/Ho_Chi_Minh. CV gắn phiên bản; đơn giữ snapshot JD/tiêu chí để đối chiếu về sau.
+Giao diện dùng React 19/TypeScript/Vite/CSS; backend dùng Node.js 22 ESM. Môi trường local dùng SQLite; môi trường AWS dùng DynamoDB/S3 thông qua bộ chuyển đổi lưu trữ. Dữ liệu giữa hai môi trường không tự đồng bộ. Ngày đăng ISO 8601 giữ nguyên khi sửa JD và hiển thị theo Asia/Ho_Chi_Minh. CV được quản lý theo phiên bản; đơn ứng tuyển lưu bản chụp JD và tiêu chí tại thời điểm nộp để đối chiếu về sau.
 
-**Baseline:** Basic tại backup/basic-before-intermediate, commit 46b4cdc. **Current local:** main 2390f68, gồm R54/R55 hồ sơ và sáng/tối. **Current AWS:** W62 code 5f3bf15, hai Lambda Node22/x86_64, API 512 MB/30 giây, worker 512 MB/60 giây. **Target:** cloud E2E được duyệt, document-worker cloud và matching V2 còn thiếu. **Future:** OCR/NLP/semantic, CDN chỉ sau nhu cầu và đo đạc. Không coi các hướng này đã triển khai.
+**Mã nguồn hiện hành:** kho mã nguồn dự án [Match-JD-CV](https://github.com/HauTrungThanh/Match-JD-CV), nhánh `main`, commit `d350ca3a4cb40bd83214fe92adc490ac27f6a663`. **AWS:** stack website hiện có `jd-match-cv-demo` được cập nhật ngày 01/12/2026 qua change set `match-jd-cv-main-d350ca3-20261201`. Tên change set và trạng thái CloudFormation không tự xác minh mã băm của gói đang chạy. **Kiểm chứng:** minh chứng E2E ngày 30/11/2026 có trước lần cập nhật này; tài khoản nhân sự tải CV gặp lỗi xác thực, nên chưa thể kết luận commit mới đã qua E2E. Không tuyên bố hạng mục chưa đo là đã hoàn thành.
 
-### 5. Timeline & Milestones
+### 5. Tiến độ và các mốc
 
 | Giai đoạn | Thời gian | Nội dung |
 |---|---|---|
 | Làm quen chương trình và nền tảng AWS | Tuần 1–2 | Kế hoạch: tìm hiểu FCAJ Portal, AWS Console, IAM, S3, Lambda và DynamoDB. |
 | Xác định đề tài và phát triển ứng dụng | Tuần 3–9 | Kế hoạch: yêu cầu nghiệp vụ, thiết kế dữ liệu và xây dựng JD Match CV. |
-| Kiểm thử và triển khai | 30/11/2026 | Có kết quả kiểm thử local, CI và biên bản cập nhật stack AWS. |
+| Kiểm thử và triển khai | 30/11–01/12/2026 | Ghi nhận E2E một phần ngày 30/11; cập nhật stack hiện có qua change set ngày 01/12. Chưa có minh chứng E2E sau cập nhật. |
 
-### 6. Budget Estimation
+### 6. Ước tính chi phí
 
 #### Dự toán chi phí MVP trên AWS Pricing Calculator (30/11/2026)
 
@@ -67,7 +67,7 @@ Frontend React 19/TypeScript/Vite/CSS; backend Node.js 22 ESM. Local dùng SQLit
 
 #### Chi phí ghi nhận thực tế trên AWS Cost Explorer
 
-Đối chiếu trực tiếp AWS Cost Explorer ngày **30/11/2026**. Truy vấn từ 29/11 đến trước 01/12/2026 theo UTC, lọc region **ap-southeast-1**; dữ liệu trả về hiện có ngày **29/11/2026**, tương ứng từ 07:00 ngày 29/11 đến 07:00 ngày 30/11 theo giờ Việt Nam. AWS vẫn đánh dấu **Estimated**; số liệu ngày 30/11 chưa xuất hiện trong lần truy vấn này.
+Đối chiếu trực tiếp AWS Cost Explorer ngày **30/11/2026**. Truy vấn từ 29/11 đến trước 01/12/2026 theo UTC, lọc khu vực **ap-southeast-1**; dữ liệu trả về hiện có ngày **29/11/2026**, tương ứng từ 07:00 ngày 29/11 đến 07:00 ngày 30/11 theo giờ Việt Nam. AWS vẫn đánh dấu **Estimated (ước tính)**; số liệu ngày 30/11 chưa xuất hiện trong lần truy vấn này.
 
 | Dịch vụ | Loại sử dụng AWS ghi nhận tại Singapore | Unblended cost (USD) |
 |---|---|---:|
@@ -87,28 +87,27 @@ Hệ thống dùng Lambda theo request/thời gian thực thi, DynamoDB on-deman
 - [AWS Cost Explorer: thời gian cập nhật dữ liệu](https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html)
 - [Cost Explorer GetCostAndUsage API](https://docs.aws.amazon.com/aws-cost-management/latest/APIReference/API_GetCostAndUsage.html)
 
-### 7. Risk Assessment
+### 7. Đánh giá rủi ro
 
 | Rủi ro | Biện pháp / giới hạn hiện tại |
 |---|---|
 | CV khai sai hoặc từ khóa thiếu ngữ cảnh | Hiển thị bằng chứng, chuyển xem thủ công; HR phỏng vấn/xác minh, không tự động tuyển/loại. |
-| Truy cập chéo công ty | Kiểm tra phiên, role, ownership ở backend và quyền tải từng CV; chưa cloud E2E đủ mọi nhánh. |
+| Truy cập chéo công ty | Backend kiểm tra phiên, vai trò, quyền sở hữu và quyền tải từng CV; chưa có kiểm chứng end-to-end trên AWS cho mọi nhánh. |
 | Sửa tiêu chí sau khi nhận hồ sơ | Khóa phiên bản sau lần nộp đầu; snapshot/conditional transaction tránh race. |
 | Event trùng, worker lỗi, stream hết retention | Idempotency/conditional update, retry hữu hạn, alarm và failure destination; phải kiểm tra record nguồn trước replay. |
-| Giới hạn concurrency, xử lý PDF dài | Quota quan sát gần nhất 10, chưa thử tải; document parsing cloud còn synchronous trong API. |
+| Giới hạn số tác vụ đồng thời và xử lý PDF dài | Hạn mức tài khoản quan sát gần nhất là 10; chưa thử tải. Trên AWS, API vẫn phân tích tài liệu đồng bộ. |
 | Phí tăng do request/ảnh/storage | Ngân sách cảnh báo, tối ưu asset và kế hoạch đo có giới hạn; không hứa trần phí tự động. |
-| Mất dữ liệu/rollback nhầm | Không reset DB; backup dữ liệu riêng, code rollback không khôi phục dữ liệu. PITR chưa bật ở bản ghi W62. |
+| Mất dữ liệu hoặc khôi phục nhầm phiên bản | Không đặt lại DB; sao lưu dữ liệu riêng vì khôi phục mã nguồn không khôi phục dữ liệu. Bản ghi AWS ngày 30/11/2026 cho biết PITR chưa được bật. |
 
-### 8. Expected Outcomes
+### 8. Kết quả dự kiến
 
-Hệ thống tuyển dụng có luồng guest/candidate/HR rõ, CV private, tiêu chí nhất quán và trạng thái một chiều. Local có kết quả lint/types/77 tests/build; W62 có public canary, chưa nghiệm thu cloud E2E đăng nhập/worker. Các hạng mục tiếp theo gồm kiểm thử đầy đủ luồng ứng tuyển trên AWS và hoàn thiện tài liệu hướng dẫn EN/VI. Không cam kết mức tiết kiệm, hiệu năng tải lớn hoặc độ chính xác mô hình chưa đo.
+Hệ thống tuyển dụng cung cấp luồng khách/ứng viên/HR, lưu CV riêng tư, giữ phiên bản tiêu chí và truy vết trạng thái. Báo cáo có ghi nhận cập nhật stack AWS; kiểm chứng E2E sau cập nhật và luồng tải CV HR vẫn cần bổ sung minh chứng. Không cam kết mức tiết kiệm, hiệu năng tải lớn hoặc độ chính xác mô hình chưa đo.
 
 ### Tài liệu tham khảo
 
-- [R55: lint, types, 77 tests, build](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/verification/2026-11-30-r55-check.txt)
-- [W62: AWS rollout and limits](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/AWS_ROLLOUT_2026-11-30.md)
-- [CI main](https://github.com/HauTrungThanh/JD-Match-Cv/actions/runs/46308106292)
-- [Worklog evidence index](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/worklog/EVIDENCE_INDEX.md)
+- [Kho mã nguồn Match-JD-CV tại commit được báo cáo](https://github.com/HauTrungThanh/Match-JD-CV/tree/d350ca3a4cb40bd83214fe92adc490ac27f6a663)
+- [API và kiểm soát quyền](https://github.com/HauTrungThanh/Match-JD-CV/blob/d350ca3a4cb40bd83214fe92adc490ac27f6a663/backend/api.mjs)
+- [Worker xử lý CV PDF](https://github.com/HauTrungThanh/Match-JD-CV/blob/d350ca3a4cb40bd83214fe92adc490ac27f6a663/backend/review-worker.mjs)
 - [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
 - [Lambda pricing](https://aws.amazon.com/lambda/pricing/)
 - [DynamoDB pricing](https://aws.amazon.com/dynamodb/pricing/on-demand/)
